@@ -8,6 +8,11 @@ Robkas Playable Studio. Jede und jeder kann mithelfen. Wer mitmacht, wird im Spi
 
 ## Stand
 
+<!-- Pflege: bei jedem Abgleich mit einer neuen Spielversion die folgende Zeile anpassen
+     (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
+**Abgeglichen mit Spielversion 0.6.0** (Prototyp 6 „Dampfzeit“). Neue Texte einer Spielversion kommen als
+eigener Commit „Abgleich mit Spielversion …“ hierher.
+
 | Sprache | Datei | Status |
 |---|---|---|
 | Deutsch | (Quelltext im Spiel) | Original |
@@ -81,5 +86,7 @@ every contributor is credited by name in the game under “About”.
   translated and stay in Latin script. No real-world countries or institutions.
 - Use the terms in [GLOSSAR.md](GLOSSAR.md) consistently.
 - By contributing you accept the [contribution terms](BEITRAGSBEDINGUNGEN.md).
+
+The texts match game version **0.6.0** (prototype 6 “Steam Age”).
 
 Open a pull request; an automatic check reports broken placeholders.
