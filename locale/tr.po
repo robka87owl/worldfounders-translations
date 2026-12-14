@@ -10,13 +10,13 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Test version
-#: game/scripts/BuildInfo.cs:35 game/scripts/Main.cs:1101 game/scripts/TesterServices.cs:75
+#: game/scripts/BuildInfo.cs:39 game/scripts/Main.cs:1213 game/scripts/TesterServices.cs:79
 msgid "Testversion"
 msgstr "Test sürümü"
 
 # maschinell vorübersetzt
 #. EN: Developer build
-#: game/scripts/BuildInfo.cs:36
+#: game/scripts/BuildInfo.cs:40
 msgid "Entwicklerversion"
 msgstr "Geliştirici sürümü"
 
@@ -50,7 +50,7 @@ msgstr "Seviye {0}: {1} · {2:0} gün · {3} işçi"
 
 # maschinell vorübersetzt
 #. EN: Build
-#: game/scripts/BuildWindow.cs:43
+#: game/scripts/BuildWindow.cs:43 game/scripts/TrafficTab.cs:74
 msgid "Bauen"
 msgstr "İnşa et"
 
@@ -74,7 +74,7 @@ msgstr "Vali kapalı."
 
 # maschinell vorübersetzt
 #. EN: Close
-#: game/scripts/BuildWindow.cs:56 game/scripts/DiplomacyWindow.cs:155 game/scripts/EconomyWindow.cs:38 game/scripts/Feedback.cs:248 game/scripts/MainMenu.cs:658 game/scripts/ResearchWindow.cs:89 game/scripts/StateWindow.cs:47
+#: game/scripts/BuildWindow.cs:56 game/scripts/DiplomacyWindow.cs:155 game/scripts/EconomyWindow.cs:45 game/scripts/Feedback.cs:248 game/scripts/MainMenu.cs:722 game/scripts/ResearchWindow.cs:89 game/scripts/StateWindow.cs:47
 msgid "Schließen"
 msgstr "Kapat"
 
@@ -103,6 +103,7 @@ msgid "Diplomatische Anfrage"
 msgstr "Diplomatik talep"
 
 # maschinell vorübersetzt
+#. EN: Effect:
 #: game/scripts/DiplomacyWindow.cs:17 game/scripts/ResearchWindow.cs:95 game/scripts/StateWindow.cs:388 game/scripts/StateWindow.cs:410
 msgid "Wirkung: "
 msgstr "Etki: "
@@ -116,13 +117,13 @@ msgstr "Yanıt verilmezse talep {0} gün sonra sona erer (ret sayılır). Reddet
 
 # maschinell vorübersetzt
 #. EN: Accept
-#: game/scripts/DiplomacyWindow.cs:19 game/scripts/DiplomacyWindow.cs:73 game/scripts/EconomyWindow.cs:297 game/scripts/StateWindow.cs:414
+#: game/scripts/DiplomacyWindow.cs:19 game/scripts/DiplomacyWindow.cs:73 game/scripts/EconomyWindow.cs:304 game/scripts/StateWindow.cs:414
 msgid "Annehmen"
 msgstr "Kabul et"
 
 # maschinell vorübersetzt
 #. EN: Decline
-#: game/scripts/DiplomacyWindow.cs:22 game/scripts/DiplomacyWindow.cs:72 game/scripts/DiplomacyWindow.cs:81 game/scripts/DiplomacyWindow.cs:170 game/scripts/EconomyWindow.cs:296 game/scripts/GameUi.cs:495 game/scripts/StateWindow.cs:312
+#: game/scripts/DiplomacyWindow.cs:22 game/scripts/DiplomacyWindow.cs:72 game/scripts/DiplomacyWindow.cs:81 game/scripts/DiplomacyWindow.cs:170 game/scripts/EconomyWindow.cs:303 game/scripts/GameUi.cs:495 game/scripts/StateWindow.cs:312
 msgid "Ablehnen"
 msgstr "Reddet"
 
@@ -225,7 +226,7 @@ msgstr "Henüz başka devlet keşfedilmedi. Devletin otomatik olarak keşfe deva
 
 # maschinell vorübersetzt
 #. EN: Cancel treaty
-#: game/scripts/DiplomacyWindow.cs:115 game/scripts/EconomyWindow.cs:311
+#: game/scripts/DiplomacyWindow.cs:115 game/scripts/EconomyWindow.cs:318
 msgid "Kündigen"
 msgstr "Antlaşmayı feshet"
 
@@ -249,7 +250,7 @@ msgstr "Muhtemelen reddederler."
 
 # maschinell vorübersetzt
 #. EN: Offer
-#: game/scripts/DiplomacyWindow.cs:120 game/scripts/EconomyWindow.cs:339
+#: game/scripts/DiplomacyWindow.cs:120 game/scripts/EconomyWindow.cs:346
 msgid "Anbieten"
 msgstr "Teklif et"
 
@@ -325,7 +326,7 @@ msgstr "Savaşlar ve başka antlaşmalar (ittifak, haraç) ileride gelecek. Teda
 
 # maschinell vorübersetzt
 #. EN: The game is paused while this window is open.
-#: game/scripts/DiplomacyWindow.cs:154 game/scripts/EconomyWindow.cs:37 game/scripts/StateWindow.cs:46
+#: game/scripts/DiplomacyWindow.cs:154 game/scripts/EconomyWindow.cs:44 game/scripts/StateWindow.cs:46
 msgid "Das Spiel ist pausiert, solange dieses Fenster offen ist."
 msgstr "Bu pencere açıkken oyun duraklatılır."
 
@@ -555,7 +556,7 @@ msgstr "Kur"
 
 # maschinell vorübersetzt
 #. EN: Cancel
-#: game/scripts/DiplomacyWindow.cs:261 game/scripts/EmblemEditor.cs:101 game/scripts/Feedback.cs:211 game/scripts/MainMenu.cs:247 game/scripts/NameDialog.cs:40
+#: game/scripts/DiplomacyWindow.cs:261 game/scripts/EmblemEditor.cs:101 game/scripts/Feedback.cs:211 game/scripts/MainMenu.cs:309 game/scripts/NameDialog.cs:40
 msgid "Abbrechen"
 msgstr "İptal"
 
@@ -597,591 +598,595 @@ msgid "Lieferverträge"
 msgstr "Tedarik sözleşmeleri"
 
 # maschinell vorübersetzt
+#: game/scripts/EconomyWindow.cs:34
+msgid "Verkehr"
+msgstr "Ulaşım"
+
+# maschinell vorübersetzt
 #. EN: Key figures
-#: game/scripts/EconomyWindow.cs:80
+#: game/scripts/EconomyWindow.cs:87
 msgid "Kennzahlen"
 msgstr "Temel göstergeler"
 
 # maschinell vorübersetzt
 #. EN: Treasury
-#: game/scripts/EconomyWindow.cs:85
+#: game/scripts/EconomyWindow.cs:92
 msgid "Schatzkammer"
 msgstr "Hazine"
 
 # maschinell vorübersetzt
 #. EN: Annual balance
-#: game/scripts/EconomyWindow.cs:86
+#: game/scripts/EconomyWindow.cs:93
 msgid "Jahresbilanz"
 msgstr "Yıllık bakiye"
 
 # maschinell vorübersetzt
 #. EN: – (after the first month)
-#: game/scripts/EconomyWindow.cs:86 game/scripts/EconomyWindow.cs:90
+#: game/scripts/EconomyWindow.cs:93 game/scripts/EconomyWindow.cs:97
 msgid "– (nach dem ersten Monat)"
 msgstr "– (ilk aydan sonra)"
 
 # maschinell vorübersetzt
 #. EN: {0} / year
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:86
+#: game/scripts/EconomyWindow.cs:93
 msgid "{0} / Jahr"
 msgstr "{0} / yıl"
 
 # maschinell vorübersetzt
 #. EN: Debt
-#: game/scripts/EconomyWindow.cs:87
+#: game/scripts/EconomyWindow.cs:94
 msgid "Schulden"
 msgstr "Borç"
 
 # maschinell vorübersetzt
 #. EN: none
-#: game/scripts/EconomyWindow.cs:87 game/scripts/GameUi.cs:388 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
+#: game/scripts/EconomyWindow.cs:94 game/scripts/GameUi.cs:388 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
 msgid "keine"
 msgstr "yok"
 
 # maschinell vorübersetzt
 #. EN: {0}, interest {1} / month
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:87
+#: game/scripts/EconomyWindow.cs:94
 msgid "{0}, Zinsen {1} / Monat"
 msgstr "{0}, faiz {1} / ay"
 
 # maschinell vorübersetzt
 #. EN: Inflation (previous year)
-#: game/scripts/EconomyWindow.cs:88
+#: game/scripts/EconomyWindow.cs:95
 msgid "Teuerung (Vorjahr)"
 msgstr "Enflasyon (geçen yıl)"
 
 # maschinell vorübersetzt
 #. EN: Inhabitants
-#: game/scripts/EconomyWindow.cs:89 game/scripts/StateWindow.cs:122 game/scripts/StateWindow.cs:166 game/scripts/StateWindow.cs:467
+#: game/scripts/EconomyWindow.cs:96 game/scripts/StateWindow.cs:122 game/scripts/StateWindow.cs:166 game/scripts/StateWindow.cs:467
 msgid "Einwohner"
 msgstr "Nüfus"
 
 # maschinell vorübersetzt
 #. EN: {0:N0} in {1} settlements
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:89
+#: game/scripts/EconomyWindow.cs:96
 msgid "{0:N0} in {1} Siedlungen"
 msgstr "{1} yerleşimde {0:N0}"
 
 # maschinell vorübersetzt
 #. EN: Supplies last
-#: game/scripts/EconomyWindow.cs:90
+#: game/scripts/EconomyWindow.cs:97
 msgid "Vorräte reichen"
 msgstr "Erzak yeter"
 
 # maschinell vorübersetzt
 #. EN: {0:0} months
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:90
+#: game/scripts/EconomyWindow.cs:97
 msgid "{0:0} Monate"
 msgstr "{0:0} ay"
 
 # maschinell vorübersetzt
 #. EN: Cloth for clothing
-#: game/scripts/EconomyWindow.cs:91 src/Worldfounders.Core/Simulation/GameSession.Society.cs:397
+#: game/scripts/EconomyWindow.cs:98 src/Worldfounders.Core/Simulation/GameSession.Society.cs:397
 msgid "Tuch für Kleidung"
 msgstr "Giysilik kumaş"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % of demand covered
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:91
+#: game/scripts/EconomyWindow.cs:98
 msgid "{0:0} % des Bedarfs gedeckt"
 msgstr "Talebin %{0:0}'i karşılandı"
 
 # maschinell vorübersetzt
 #. EN: Contentment / order
-#: game/scripts/EconomyWindow.cs:92
+#: game/scripts/EconomyWindow.cs:99
 msgid "Zufriedenheit / Ordnung"
 msgstr "Memnuniyet / düzen"
 
 # maschinell vorübersetzt
 #. EN: Salt · household goods · beer
-#: game/scripts/EconomyWindow.cs:93
+#: game/scripts/EconomyWindow.cs:100
 msgid "Salz · Hausrat · Bier"
 msgstr "Tuz · ev eşyası · bira"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % · {1:0} % · {2:0} % covered
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:93
+#: game/scripts/EconomyWindow.cs:100
 msgid "{0:0} % · {1:0} % · {2:0} % gedeckt"
 msgstr "%{0:0} · %{1:0} · %{2:0} karşılandı"
 
 # maschinell vorübersetzt
 #. EN: Glass · paper
-#: game/scripts/EconomyWindow.cs:94
+#: game/scripts/EconomyWindow.cs:101
 msgid "Glas · Papier"
 msgstr "Cam · kâğıt"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % · {1:0} % covered
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:94
+#: game/scripts/EconomyWindow.cs:101
 msgid "{0:0} % · {1:0} % gedeckt"
 msgstr "%{0:0} · %{1:0} karşılandı"
 
 # maschinell vorübersetzt
 #. EN: GDP (year)
-#: game/scripts/EconomyWindow.cs:97
+#: game/scripts/EconomyWindow.cs:104
 msgid "BIP (Jahr)"
 msgstr "GSYH (yıl)"
 
 # maschinell vorübersetzt
 #. EN: Growth
-#: game/scripts/EconomyWindow.cs:98
+#: game/scripts/EconomyWindow.cs:105
 msgid "Wachstum"
 msgstr "Büyüme"
 
 # maschinell vorübersetzt
 #. EN: – (from the second year)
-#: game/scripts/EconomyWindow.cs:98
+#: game/scripts/EconomyWindow.cs:105
 msgid "– (ab dem zweiten Jahr)"
 msgstr "– (ikinci yıldan itibaren)"
 
 # maschinell vorübersetzt
 #. EN: Unemployment
-#: game/scripts/EconomyWindow.cs:99
+#: game/scripts/EconomyWindow.cs:106
 msgid "Arbeitslosigkeit"
 msgstr "İşsizlik"
 
 # maschinell vorübersetzt
 #. EN: Debt ratio / credit rating
-#: game/scripts/EconomyWindow.cs:100
+#: game/scripts/EconomyWindow.cs:107
 msgid "Schuldenquote / Bonität"
 msgstr "Borç oranı / kredi notu"
 
 # maschinell vorübersetzt
 #. EN: {0} of GDP / {1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:100
+#: game/scripts/EconomyWindow.cs:107
 msgid "{0} des BIP / {1}"
 msgstr "GSYH'nin {0}'i / {1}"
 
 # maschinell vorübersetzt
 #. EN: Around 1650 nobody knows economic indicators such as GDP, growth or unemployment yet. They are unlocked later through research ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:104
+#: game/scripts/EconomyWindow.cs:111
 msgid "Volkswirtschaftliche Kennzahlen wie BIP, Wachstum oder Arbeitslosigkeit kennt um 1650 noch niemand. Sie werden später über die Forschung ({0}) freigeschaltet."
 msgstr "1650 civarında henüz kimse GSYH, büyüme veya işsizlik gibi ekonomik göstergeleri bilmez. Bunlar daha sonra araştırmayla ({0}) açılır."
 
 # maschinell vorübersetzt
 #. EN: Tax rate
-#: game/scripts/EconomyWindow.cs:107
+#: game/scripts/EconomyWindow.cs:114
 msgid "Steuersatz"
 msgstr "Vergi oranı"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % levies on harvest, crafts and trade
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:110
+#: game/scripts/EconomyWindow.cs:117
 msgid "{0:0} % Abgaben auf Ernte, Handwerk und Handel"
 msgstr "Hasat, zanaat ve ticarete %{0:0} vergi"
 
 # maschinell vorübersetzt
 #. EN: Higher taxes fill the treasury but cost contentment (about 1.2 points per percentage point above 15 %).
-#: game/scripts/EconomyWindow.cs:116
+#: game/scripts/EconomyWindow.cs:123
 msgid "Höhere Steuern füllen die Kasse, kosten aber Zufriedenheit (je Prozentpunkt über 15 % etwa 1,2 Punkte)."
 msgstr "Yüksek vergiler hazineyi doldurur ama memnuniyeti düşürür (%15'in üzerindeki her puan için yaklaşık 1,2 puan)."
 
 # maschinell vorübersetzt
 #. EN: Budget last month
-#: game/scripts/EconomyWindow.cs:119
+#: game/scripts/EconomyWindow.cs:126
 msgid "Haushalt im letzten Monat"
 msgstr "Geçen ayın bütçesi"
 
 # maschinell vorübersetzt
 #. EN: Income
-#: game/scripts/EconomyWindow.cs:121
+#: game/scripts/EconomyWindow.cs:128
 msgid "Einnahmen"
 msgstr "Gelirler"
 
 # maschinell vorübersetzt
 #. EN: Expenses
-#: game/scripts/EconomyWindow.cs:123
+#: game/scripts/EconomyWindow.cs:130
 msgid "Ausgaben"
 msgstr "Giderler"
 
 # maschinell vorübersetzt
 #. EN: Total
-#: game/scripts/EconomyWindow.cs:134 game/scripts/EconomyWindow.cs:136
+#: game/scripts/EconomyWindow.cs:141 game/scripts/EconomyWindow.cs:143
 msgid "Summe"
 msgstr "Toplam"
 
 # maschinell vorübersetzt
 #. EN: The storehouses automatically buy what falls below the minimum stock and sell what is far above it. Trade only happens with states you have a trade agreement with, at market price; purchases go first to where freight is cheapest (close, with harbours). There is no overseas market: what nobody sells cannot be bought. You only set the direction.
-#: game/scripts/EconomyWindow.cs:146
+#: game/scripts/EconomyWindow.cs:153
 msgid "Die Magazine kaufen automatisch ein, was unter den Mindestvorrat fällt, und verkaufen, was weit darüber liegt. Gehandelt wird nur mit Staaten, mit denen ihr ein Handelsabkommen habt, zum Marktpreis; gekauft wird zuerst dort, wo die Fracht am billigsten ist (nah, mit Häfen). Einen Markt in Übersee gibt es nicht: Was niemand verkauft, kann man nicht kaufen. Du legst nur die Richtung fest."
 msgstr "Depolar asgari stokun altına düşeni otomatik olarak satın alır, çok üstünde olanı satar. Ticaret yalnızca ticaret anlaşman olan devletlerle, piyasa fiyatından yapılır; alımlar önce navlunun en ucuz olduğu yere (yakın, limanlı) gider. Denizaşırı pazar yoktur: kimsenin satmadığı şey satın alınamaz. Sen yalnızca yönü belirlersin."
 
 # maschinell vorübersetzt
 #. EN: Good
-#: game/scripts/EconomyWindow.cs:150 game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:157 game/scripts/EconomyWindow.cs:270
 msgid "Gut"
 msgstr "Mal"
 
 # maschinell vorübersetzt
 #. EN: Stock
-#: game/scripts/EconomyWindow.cs:150
+#: game/scripts/EconomyWindow.cs:157
 msgid "Bestand"
 msgstr "Stok"
 
 # maschinell vorübersetzt
 #. EN: Storage
-#: game/scripts/EconomyWindow.cs:150 game/scripts/ResearchWindow.cs:113
+#: game/scripts/EconomyWindow.cs:157 game/scripts/ResearchWindow.cs:113
 msgid "Lager"
 msgstr "Depolama"
 
 # maschinell vorübersetzt
 #. EN: Minimum stock
-#: game/scripts/EconomyWindow.cs:150
+#: game/scripts/EconomyWindow.cs:157
 msgid "Mindestvorrat"
 msgstr "Asgari stok"
 
 # maschinell vorübersetzt
 #. EN: Market price
-#: game/scripts/EconomyWindow.cs:150
+#: game/scripts/EconomyWindow.cs:157
 msgid "Marktpreis"
 msgstr "Piyasa fiyatı"
 
 # maschinell vorübersetzt
 #. EN: Purchase
-#: game/scripts/EconomyWindow.cs:150 game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:157 game/scripts/EconomyWindow.cs:246
 msgid "Einkauf"
 msgstr "Alım"
 
 # maschinell vorübersetzt
 #. EN: Sale
-#: game/scripts/EconomyWindow.cs:150 game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:157 game/scripts/EconomyWindow.cs:246
 msgid "Verkauf"
 msgstr "Satım"
 
 # maschinell vorübersetzt
 #. EN: very high
-#: game/scripts/EconomyWindow.cs:152
+#: game/scripts/EconomyWindow.cs:159
 msgid "sehr hoch"
 msgstr "çok yüksek"
 
 # maschinell vorübersetzt
 #. EN: Target: about {0:N0} units
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:163 game/scripts/EconomyWindow.cs:177
+#: game/scripts/EconomyWindow.cs:170 game/scripts/EconomyWindow.cs:184
 msgid "Ziel: etwa {0:N0} Einheiten"
 msgstr "Hedef: yaklaşık {0:N0} birim"
 
 # maschinell vorübersetzt
 #. EN: Buy automatically when stock falls below the target
-#: game/scripts/EconomyWindow.cs:170
+#: game/scripts/EconomyWindow.cs:177
 msgid "Automatisch einkaufen, wenn der Vorrat unter das Ziel fällt"
 msgstr "Stok hedefin altına düşünce otomatik satın al"
 
 # maschinell vorübersetzt
 #. EN: Sell surpluses (more than twice the target) automatically
-#: game/scripts/EconomyWindow.cs:171
+#: game/scripts/EconomyWindow.cs:178
 msgid "Überschüsse (mehr als das Doppelte des Ziels) automatisch verkaufen"
 msgstr "Fazlayı (hedefin iki katından fazlası) otomatik sat"
 
 # maschinell vorübersetzt
 #. EN: ⚒ = processed goods from workshops. Per partner state and good at most {0:0} units a month (more with harbours and trade rights). Anything above the storage limit spoils; granaries and warehouses extend storage.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:180
+#: game/scripts/EconomyWindow.cs:187
 msgid "⚒ = verarbeitete Güter aus Werkstätten. Je Partnerstaat und Gut höchstens {0:0} Einheiten im Monat (mehr mit Häfen und Handelsrecht). Was über die Lagergrenze hinausgeht, verdirbt; Speicher erweitern die Lager."
 msgstr "⚒ = atölyelerden işlenmiş mallar. Ortak devlet ve mal başına ayda en fazla {0:0} birim (limanlar ve ticaret haklarıyla daha fazla). Depolama sınırını aşan bozulur; tahıl ambarları ve depolar kapasiteyi artırır."
 
 # maschinell vorübersetzt
 #. EN: Governor
-#: game/scripts/EconomyWindow.cs:187
+#: game/scripts/EconomyWindow.cs:194
 msgid "Statthalter"
 msgstr "Vali"
 
 # maschinell vorübersetzt
 #. EN: The governor builds on his own whatever is lacking: estates when food is short, sawmills for building materials, smithies for tools, weaving mills for cloth, schools for research, mines on discovered deposits, breweries, coppersmiths, glassworks and paper mills as soon as the settlers ask for them. He keeps one month of expenses in the treasury. You can build yourself at any time.
-#: game/scripts/EconomyWindow.cs:188
+#: game/scripts/EconomyWindow.cs:195
 msgid "Der Statthalter baut selbstständig, was gerade fehlt: Gutshöfe bei knapper Nahrung, Sägemühlen für Baustoffe, Schmieden für Werkzeug, Webereien für Tuch, Schulen für die Forschung, Gruben auf entdeckten Vorkommen, Brauereien, Kupferschmieden, Glashütten und Papiermühlen, sobald die Siedler danach verlangen. Er hält einen Monat Ausgaben in der Kasse zurück. Du kannst jederzeit selbst bauen."
 msgstr "Vali eksik olanı kendisi inşa eder: yiyecek azsa çiftlikler, yapı malzemesi için kereste fabrikaları, aletler için demirhaneler, kumaş için dokumahaneler, araştırma için okullar, keşfedilen yataklarda madenler, yerleşimciler isteyince bira fabrikaları, bakırcılar, cam atölyeleri ve kâğıt değirmenleri. Hazinede bir aylık gideri tutar. Sen her zaman kendin de inşa edebilirsin."
 
 # maschinell vorübersetzt
 #. EN: Governor builds automatically
-#: game/scripts/EconomyWindow.cs:191
+#: game/scripts/EconomyWindow.cs:198
 msgid "Statthalter baut automatisch"
 msgstr "Vali otomatik inşa eder"
 
 # maschinell vorübersetzt
 #. EN:    Focus:
-#: game/scripts/EconomyWindow.cs:198
+#: game/scripts/EconomyWindow.cs:205
 msgid "   Schwerpunkt:"
 msgstr "   Öncelik:"
 
 # maschinell vorübersetzt
 #. EN: The focus also guides the scholars if you set no research goal.
-#: game/scripts/EconomyWindow.cs:199
+#: game/scripts/EconomyWindow.cs:206
 msgid "Der Schwerpunkt lenkt auch die Gelehrten, wenn du kein Forschungsziel vorgibst."
 msgstr "Araştırma hedefi belirlemezsen öncelik bilginlere de yön verir."
 
 # maschinell vorübersetzt
 #. EN: Settlers move into new land on their own
-#: game/scripts/EconomyWindow.cs:200
+#: game/scripts/EconomyWindow.cs:207
 msgid "Siedler ziehen selbstständig in neues Land"
 msgstr "Yerleşimciler kendiliğinden yeni topraklara taşınır"
 
 # maschinell vorübersetzt
 #. EN: Young people without land of their own gather in the settlements. Once a group is together, it moves to the best free region within reach and founds an outpost for the state there. On the map you can prefer regions, block them or wish for one; the pace depends on the land ordinance.
-#: game/scripts/EconomyWindow.cs:203
+#: game/scripts/EconomyWindow.cs:210
 msgid "Junge Leute ohne eigenes Land sammeln sich in den Siedlungen. Ist eine Gruppe beisammen, zieht sie in die beste erreichbare freie Region und gründet dort einen Außenposten für den Staat. Auf der Karte kannst du Regionen bevorzugen, sperren oder dir eine wünschen; das Tempo hängt an der Landordnung."
 msgstr "Kendi toprağı olmayan gençler yerleşimlerde toplanır. Bir grup tamamlanınca menzildeki en iyi boş bölgeye taşınır ve orada devlet için bir karakol kurar. Haritada bölgeleri tercih edebilir, engelleyebilir veya birini isteyebilirsin; hız toprak yönetmeliğine bağlıdır."
 
 # maschinell vorübersetzt
 #. EN: Buildings in the settlements
-#: game/scripts/EconomyWindow.cs:208
+#: game/scripts/EconomyWindow.cs:215
 msgid "Bauten in den Siedlungen"
 msgstr "Yerleşimlerdeki binalar"
 
 # maschinell vorübersetzt
 #. EN: Settlement
-#: game/scripts/EconomyWindow.cs:210 game/scripts/GameUi.cs:380 game/scripts/StateWindow.cs:467 src/Worldfounders.Core/Simulation/Entities.cs:124
+#: game/scripts/EconomyWindow.cs:217 game/scripts/GameUi.cs:380 game/scripts/StateWindow.cs:467 src/Worldfounders.Core/Simulation/Entities.cs:124
 msgid "Siedlung"
 msgstr "Yerleşim"
 
 # maschinell vorübersetzt
 #. EN: Slots
-#: game/scripts/EconomyWindow.cs:210
+#: game/scripts/EconomyWindow.cs:217
 msgid "Plätze"
 msgstr "Alanlar"
 
 # maschinell vorübersetzt
 #. EN: Buildings
-#: game/scripts/EconomyWindow.cs:210
+#: game/scripts/EconomyWindow.cs:217
 msgid "Bauten"
 msgstr "Binalar"
 
 # maschinell vorübersetzt
 #. EN: Under construction
-#: game/scripts/EconomyWindow.cs:210
+#: game/scripts/EconomyWindow.cs:217 game/scripts/TrafficTab.cs:53
 msgid "Im Bau"
 msgstr "İnşa halinde"
 
 # maschinell vorübersetzt
 #. EN: (G) = commissioned by the governor. You expand single settlements via their panel on the map (“Expand …”).
-#: game/scripts/EconomyWindow.cs:223
+#: game/scripts/EconomyWindow.cs:230
 msgid "(S) = vom Statthalter in Auftrag gegeben. Einzelne Siedlungen baust du über ihr Feld auf der Karte aus („Ausbauen …“)."
 msgstr "(V) = vali tarafından sipariş edildi. Tek tek yerleşimleri haritadaki panelinden genişletirsin (“Genişlet …”)."
 
 # maschinell vorübersetzt
 #. EN: Last twelve months: bought for {0}, sold for {1}, trade balance {2}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:233
+#: game/scripts/EconomyWindow.cs:240
 msgid "Letzte zwölf Monate: eingekauft für {0}, verkauft für {1}, Handelsbilanz {2}."
 msgstr "Son on iki ay: {0} alım, {1} satım, ticaret dengesi {2}."
 
 # maschinell vorübersetzt
 #. EN: Trade partners (last twelve months)
-#: game/scripts/EconomyWindow.cs:237
+#: game/scripts/EconomyWindow.cs:244
 msgid "Handelspartner (letzte zwölf Monate)"
 msgstr "Ticaret ortakları (son on iki ay)"
 
 # maschinell vorübersetzt
 #. EN: State
-#: game/scripts/EconomyWindow.cs:239 game/scripts/GameUi.cs:210 game/scripts/GameUi.cs:594
+#: game/scripts/EconomyWindow.cs:246 game/scripts/GameUi.cs:210 game/scripts/GameUi.cs:594
 msgid "Staat"
 msgstr "Devlet"
 
 # maschinell vorübersetzt
 #. EN: Balance
-#: game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:246
 msgid "Bilanz"
 msgstr "Bakiye"
 
 # maschinell vorübersetzt
 #. EN: Freight
-#: game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:246 game/scripts/TrafficTab.cs:35
 msgid "Fracht"
 msgstr "Navlun"
 
 # maschinell vorübersetzt
 #. EN: Duty
-#: game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:246
 msgid "Zoll"
 msgstr "Gümrük"
 
 # maschinell vorübersetzt
 #. EN:  (dependent)
-#: game/scripts/EconomyWindow.cs:244
+#: game/scripts/EconomyWindow.cs:251
 msgid " (abhängig)"
 msgstr " (bağımlı)"
 
 # maschinell vorübersetzt
-#. EN: Freight: share of the goods' value the buyer pays for transport (distance between capitals, harbours, trading posts). Duty: depends on the foreign trade law (protective tariffs 20 %, trade privileges 5 %); most-favoured-nation status and leagues remove it. “dependent”: more than half of the purchases come from this state.
-#: game/scripts/EconomyWindow.cs:252
-msgid "Fracht: Anteil am Warenwert, den der Käufer für den Transport zahlt (Entfernung der Hauptstädte, Häfen, Kontore). Zoll: richtet sich nach dem Gesetz Außenhandel (Schutzzölle 20 %, Handelsprivilegien 5 %); Meistbegünstigung und Staatenbund heben ihn auf. „abhängig“: mehr als die Hälfte der Einkäufe kommt von diesem Staat."
-msgstr "Navlun: alıcının taşıma için ödediği mal değeri payı (başkentler arası mesafe, limanlar, ticaret kolonileri). Gümrük: dış ticaret yasasına bağlıdır (koruyucu gümrük %20, ticaret ayrıcalıkları %5); en çok kayrılan ulus statüsü ve birlikler onu kaldırır. “Bağımlı”: alımların yarısından fazlası bu devletten gelir."
+#: game/scripts/EconomyWindow.cs:259
+msgid "Fracht: Anteil am Warenwert, den der Käufer für den Transport zahlt (billigster Weg über Land, Fähre, Brücke oder Schiff; Häfen, Kontore; siehe Verkehr). Zoll: richtet sich nach dem Gesetz Außenhandel (Schutzzölle 20 %, Handelsprivilegien 5 %); Meistbegünstigung und Staatenbund heben ihn auf. „abhängig“: mehr als die Hälfte der Einkäufe kommt von diesem Staat."
+msgstr "Navlun: alıcının taşıma için ödediği mal değeri payı (karadan, feribotla, köprüden veya gemiyle en ucuz yol; limanlar, ticaret karakolları; bkz. Ulaşım). Gümrük: dış ticaret yasasına bağlıdır (koruyucu gümrük %20, ticaret ayrıcalıkları %5); en çok kayrılan ulus ve birlik onu kaldırır. “bağımlı”: alımların yarısından fazlası bu devletten gelir."
 
 # maschinell vorübersetzt
 #. EN: No deals yet. As soon as a stock falls below its target or a surplus builds up, the storehouses trade automatically (always on the first of the month).
-#: game/scripts/EconomyWindow.cs:259
+#: game/scripts/EconomyWindow.cs:266
 msgid "Noch keine Geschäfte. Sobald ein Vorrat unter das Ziel fällt oder ein Überschuss entsteht, handeln die Magazine automatisch (immer zum Monatsersten)."
 msgstr "Henüz işlem yok. Bir stok hedefin altına düştüğünde veya fazla biriktiğinde depolar otomatik ticaret yapar (her zaman ayın birinde)."
 
 # maschinell vorübersetzt
 #. EN: Date
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Datum"
 msgstr "Tarih"
 
 # maschinell vorübersetzt
 #. EN: Deal
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Geschäft"
 msgstr "İşlem"
 
 # maschinell vorübersetzt
 #. EN: Quantity
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Menge"
 msgstr "Miktar"
 
 # maschinell vorübersetzt
 #. EN: Price
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Preis"
 msgstr "Fiyat"
 
 # maschinell vorübersetzt
 #. EN: Value
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Wert"
 msgstr "Değer"
 
 # maschinell vorübersetzt
 #. EN: Purchase from {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:270
+#: game/scripts/EconomyWindow.cs:277
 msgid "Einkauf bei {0}"
 msgstr "{0} devletinden alım"
 
 # maschinell vorübersetzt
 #. EN: Sale to {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:270
+#: game/scripts/EconomyWindow.cs:277
 msgid "Verkauf an {0}"
 msgstr "{0} devletine satış"
 
 # maschinell vorübersetzt
 #. EN: Why? Purchase: stock below the minimum. Sale: stock above twice the target. Partners: only states with a trade agreement.
-#: game/scripts/EconomyWindow.cs:277
+#: game/scripts/EconomyWindow.cs:284
 msgid "Warum? Einkauf: Vorrat unter dem Mindestvorrat. Verkauf: Vorrat über dem Doppelten. Partner: nur Staaten mit Handelsabkommen."
 msgstr "Neden? Alım: stok asgarinin altında. Satış: stok hedefin iki katının üstünde. Ortaklar: yalnızca ticaret anlaşması olan devletler."
 
 # maschinell vorübersetzt
 #. EN: Supply contracts commit one state to deliver a fixed quantity to another every month at a fixed price, over several years. They are fulfilled before the month's free trade. Whoever delivers less pays a penalty and loses reputation. NPC states offer them on their own when they lack something permanently or have surpluses.
-#: game/scripts/EconomyWindow.cs:284
+#: game/scripts/EconomyWindow.cs:291
 msgid "Lieferverträge legen fest, dass ein Staat dem anderen jeden Monat eine feste Menge zu einem festen Preis liefert, über mehrere Jahre. Sie werden vor dem freien Handel des Monats erfüllt. Wer weniger liefert, zahlt eine Vertragsstrafe und verliert Ansehen. NPC-Staaten bieten sie von sich aus an, wenn ihnen etwas dauerhaft fehlt oder sie Überschüsse haben."
 msgstr "Tedarik sözleşmeleri bir devleti, birkaç yıl boyunca her ay diğerine sabit fiyattan sabit miktar teslim etmeye bağlar. Ayın serbest ticaretinden önce yerine getirilirler. Eksik teslim eden ceza öder ve itibar kaybeder. NPC devletleri, bir şeyleri sürekli eksik olduğunda veya fazlaları olduğunda bunları kendileri önerir."
 
 # maschinell vorübersetzt
 #. EN: Offers to us
-#: game/scripts/EconomyWindow.cs:289
+#: game/scripts/EconomyWindow.cs:296
 msgid "Angebote an uns"
 msgstr "Bize teklifler"
 
 # maschinell vorübersetzt
 #. EN: {0}: {1} {2:N0} {3} a month at {4:0.##} T (market {5:0.##} T), {6} years · {7} days left
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:293
+#: game/scripts/EconomyWindow.cs:300
 msgid "{0}: {1} {2:N0} {3} im Monat zu {4:0.##} T (Markt {5:0.##} T), {6} Jahre · noch {7} Tage"
 msgstr "{0}: {1} ayda {2:N0} {3}, {4:0.##} T'den (piyasa {5:0.##} T), {6} yıl · {7} gün kaldı"
 
 # maschinell vorübersetzt
 #. EN: we deliver
-#: game/scripts/EconomyWindow.cs:293 game/scripts/EconomyWindow.cs:325
+#: game/scripts/EconomyWindow.cs:300 game/scripts/EconomyWindow.cs:332
 msgid "wir liefern"
 msgstr "biz teslim ediyoruz"
 
 # maschinell vorübersetzt
 #. EN: we receive
-#: game/scripts/EconomyWindow.cs:293
+#: game/scripts/EconomyWindow.cs:300
 msgid "wir bekommen"
 msgstr "biz alıyoruz"
 
 # maschinell vorübersetzt
 #. EN: Running contracts
-#: game/scripts/EconomyWindow.cs:302
+#: game/scripts/EconomyWindow.cs:309
 msgid "Laufende Verträge"
 msgstr "Süren sözleşmeler"
 
 # maschinell vorübersetzt
 #. EN: None.
-#: game/scripts/EconomyWindow.cs:304
+#: game/scripts/EconomyWindow.cs:311
 msgid "Keine."
 msgstr "Yok."
 
 # maschinell vorübersetzt
 #. EN: {0} {1}: {2:N0} {3} a month at {4:0.##} T · {5} months left · last delivered {6:N0}{7}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid "{0} {1}: {2:N0} {3} im Monat zu {4:0.##} T · noch {5} Monate · zuletzt geliefert {6:N0}{7}"
 msgstr "{0} {1}: ayda {2:N0} {3}, {4:0.##} T'den · {5} ay kaldı · son teslimat {6:N0}{7}"
 
 # maschinell vorübersetzt
 #. EN: To
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid "An"
 msgstr "Kime"
 
 # maschinell vorübersetzt
 #. EN: From
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid "Von"
 msgstr "Kimden"
 
 # maschinell vorübersetzt
 #. EN:  · {0}× short
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid " · {0}× zu wenig"
 msgstr " · {0}× eksik"
 
 # maschinell vorübersetzt
 #. EN: Cancelling early costs reputation and worsens relations.
-#: game/scripts/EconomyWindow.cs:311
+#: game/scripts/EconomyWindow.cs:318
 msgid "Vorzeitig kündigen kostet Ansehen und verschlechtert die Beziehung."
 msgstr "Erken fesih itibar kaybettirir ve ilişkileri kötüleştirir."
 
 # maschinell vorübersetzt
 #. EN: Offer contract
-#: game/scripts/EconomyWindow.cs:315
+#: game/scripts/EconomyWindow.cs:322
 msgid "Vertrag anbieten"
 msgstr "Sözleşme teklif et"
 
 # maschinell vorübersetzt
 #. EN: Only possible with a trade agreement (Diplomacy).
-#: game/scripts/EconomyWindow.cs:319
+#: game/scripts/EconomyWindow.cs:326
 msgid "Erst mit einem Handelsabkommen möglich (Diplomatie)."
 msgstr "Yalnızca ticaret anlaşmasıyla mümkündür (Diplomasi)."
 
 # maschinell vorübersetzt
 #. EN: we buy
-#: game/scripts/EconomyWindow.cs:326
+#: game/scripts/EconomyWindow.cs:333
 msgid "wir kaufen"
 msgstr "biz alıyoruz"
 
 # maschinell vorübersetzt
 #. EN: /month
-#: game/scripts/EconomyWindow.cs:329
+#: game/scripts/EconomyWindow.cs:336
 msgid "/Monat"
 msgstr "/ay"
 
 # maschinell vorübersetzt
 #. EN: Price: market price {0:0.##} T per unit, term {1} years. NPC states answer at once.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:334
+#: game/scripts/EconomyWindow.cs:341
 msgid "Preis: Marktpreis {0:0.##} T je Einheit, Laufzeit {1} Jahre. NPC-Staaten antworten sofort."
 msgstr "Fiyat: birim başına piyasa fiyatı {0:0.##} T, süre {1} yıl. NPC devletleri hemen yanıt verir."
 
 # maschinell vorübersetzt
 #. EN: Offer sent; the answer will appear in the messages.
-#: game/scripts/EconomyWindow.cs:343
+#: game/scripts/EconomyWindow.cs:350
 msgid "Angebot geschickt, die Antwort steht in den Meldungen."
 msgstr "Teklif gönderildi; yanıt mesajlarda görünecek."
 
@@ -1193,7 +1198,7 @@ msgstr "Arma / logo"
 
 # maschinell vorübersetzt
 #. EN: Default
-#: game/scripts/EmblemEditor.cs:60 game/scripts/MainMenu.cs:606
+#: game/scripts/EmblemEditor.cs:60 game/scripts/MainMenu.cs:670
 msgid "Standard"
 msgstr "Varsayılan"
 
@@ -1283,7 +1288,7 @@ msgstr "Görsel seç …"
 
 # maschinell vorübersetzt
 #. EN: Apply
-#: game/scripts/EmblemEditor.cs:100 game/scripts/MainMenu.cs:596 game/scripts/NameDialog.cs:18
+#: game/scripts/EmblemEditor.cs:100 game/scripts/MainMenu.cs:660 game/scripts/NameDialog.cs:18
 msgid "Übernehmen"
 msgstr "Uygula"
 
@@ -1549,7 +1554,7 @@ msgstr "Kontroller"
 
 # maschinell vorübersetzt
 #. EN: Graphics
-#: game/scripts/Feedback.cs:150
+#: game/scripts/Feedback.cs:150 game/scripts/MainMenu.cs:811
 msgid "Grafik"
 msgstr "Grafik"
 
@@ -1630,7 +1635,7 @@ msgstr "{0} · Hiçbir şey otomatik gönderilmez."
 # maschinell vorübersetzt
 #. EN: Saving failed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Feedback.cs:226 game/scripts/Main.cs:767 game/scripts/MainMenu.cs:413
+#: game/scripts/Feedback.cs:226 game/scripts/Main.cs:832 game/scripts/MainMenu.cs:475
 msgid "Speichern fehlgeschlagen: {0}"
 msgstr "Kaydetme başarısız: {0}"
 
@@ -1660,7 +1665,7 @@ msgstr "GitHub'da bildir"
 
 # maschinell vorübersetzt
 #. EN: Open folder
-#: game/scripts/Feedback.cs:245 game/scripts/MainMenu.cs:382 game/scripts/MainMenu.cs:427
+#: game/scripts/Feedback.cs:245 game/scripts/MainMenu.cs:444 game/scripts/MainMenu.cs:489
 msgid "Ordner öffnen"
 msgstr "Klasörü aç"
 
@@ -2301,7 +2306,7 @@ msgstr "Sayım: {0}. Oylama {1} gün sonra biter; oy vermeyen çekimser sayılı
 
 # maschinell vorübersetzt
 #. EN: Later
-#: game/scripts/GameUi.cs:510 game/scripts/MainMenu.cs:264 game/scripts/TesterServices.cs:257
+#: game/scripts/GameUi.cs:510 game/scripts/MainMenu.cs:326 game/scripts/TesterServices.cs:276
 msgid "Später"
 msgstr "Sonra"
 
@@ -3117,16 +3122,18 @@ msgstr "Yerleşimcilerin bilinmeyen bir dünyaya ulaşıyor. Devletine ve ilk ye
 
 # maschinell vorübersetzt
 #. EN: Choose landing site
-#: game/scripts/GameUi.cs:1007 game/scripts/Main.cs:1131
+#: game/scripts/GameUi.cs:1007 game/scripts/Main.cs:1257
 msgid "Landeplatz wählen"
 msgstr "İniş yerini seç"
 
 # maschinell vorübersetzt
+#. EN: State name:
 #: game/scripts/GameUi.cs:1013 src/Worldfounders.Core/Simulation/GameSession.cs:166
 msgid "Staatsname: "
 msgstr "Devlet adı: "
 
 # maschinell vorübersetzt
+#. EN: Settlement name:
 #: game/scripts/GameUi.cs:1014 src/Worldfounders.Core/Simulation/GameSession.cs:167 src/Worldfounders.Core/Simulation/GameSession.cs:198
 msgid "Siedlungsname: "
 msgstr "Yerleşim adı: "
@@ -3181,7 +3188,7 @@ msgstr "Ana menüye dön"
 
 # maschinell vorübersetzt
 #. EN: WORLDFOUNDERS
-#: game/scripts/Hud.cs:46 game/scripts/MainMenu.cs:135 game/scripts/MainMenu.cs:672
+#: game/scripts/Hud.cs:46 game/scripts/MainMenu.cs:175 game/scripts/MainMenu.cs:780
 msgid "WORLDFOUNDERS"
 msgstr "WORLDFOUNDERS"
 
@@ -3199,7 +3206,7 @@ msgstr "Oluştur"
 
 # maschinell vorübersetzt
 #. EN: Random
-#: game/scripts/Hud.cs:58 game/scripts/MainMenu.cs:283
+#: game/scripts/Hud.cs:58 game/scripts/MainMenu.cs:345
 msgid "Zufall"
 msgstr "Rastgele"
 
@@ -3211,7 +3218,7 @@ msgstr "Yeni rastgele tohum"
 
 # maschinell vorübersetzt
 #. EN: Map mode
-#: game/scripts/Hud.cs:78 game/scripts/MainMenu.cs:586
+#: game/scripts/Hud.cs:78 game/scripts/MainMenu.cs:650
 msgid "Kartenmodus"
 msgstr "Harita modu"
 
@@ -3252,6 +3259,7 @@ msgid "Klick: Provinz wählen · Ziehen: drehen · Mausrad/Q/E: Zoom · WASD: dr
 msgstr "Tıkla: eyalet seç · Sürükle: döndür · Fare tekerleği/Q/E: yakınlaştır · WASD: döndür · L: güneş ışığı · N: olaylar · F12: ekran görüntüsü"
 
 # maschinell vorübersetzt
+#. EN: Seed:
 #: game/scripts/Hud.cs:122
 msgid "Seed: "
 msgstr "Tohum: "
@@ -3382,50 +3390,50 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: ROBKAS PLAYABLE STUDIO
-#: game/scripts/Intro.cs:68
+#: game/scripts/Intro.cs:77
 msgid "ROBKAS PLAYABLE STUDIO"
 msgstr "ROBKAS PLAYABLE STUDIO"
 
 # maschinell vorübersetzt
 #. EN: presents
-#: game/scripts/Intro.cs:69
+#: game/scripts/Intro.cs:78
 msgid "präsentiert"
 msgstr "sunar"
 
 # maschinell vorübersetzt
 #. EN: in cooperation with
-#: game/scripts/Intro.cs:74
+#: game/scripts/Intro.cs:83
 msgid "in Zusammenarbeit mit"
 msgstr "iş birliğiyle"
 
 # maschinell vorübersetzt
 #. EN: Hier Juckelts
-#: game/scripts/Intro.cs:98
+#: game/scripts/Intro.cs:107
 msgid "Hier Juckelts"
 msgstr "Hier Juckelts"
 
 # maschinell vorübersetzt
 #. EN: Made with
-#: game/scripts/Intro.cs:104
+#: game/scripts/Intro.cs:113
 msgid "Erstellt mit"
 msgstr "Şununla yapıldı"
 
 # maschinell vorübersetzt
 #. EN: GODOT ENGINE
-#: game/scripts/Intro.cs:108
+#: game/scripts/Intro.cs:117
 msgid "GODOT ENGINE"
 msgstr "GODOT ENGINE"
 
 # maschinell vorübersetzt
 #. EN: Godot Engine {0} · C# / .NET {1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Intro.cs:109
+#: game/scripts/Intro.cs:118
 msgid "Godot Engine {0} · C# / .NET {1}"
 msgstr "Godot Engine {0} · C# / .NET {1}"
 
 # maschinell vorübersetzt
 #. EN: Key or click: skip
-#: game/scripts/Intro.cs:111
+#: game/scripts/Intro.cs:120
 msgid "Taste oder Klick: überspringen"
 msgstr "Tuş veya tıklama: geç"
 
@@ -3550,123 +3558,133 @@ msgstr "Dünya oluşturulamadı: {0}"
 # maschinell vorübersetzt
 #. EN: Saved as “{0}”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:120 game/scripts/MainMenu.cs:411
+#: game/scripts/Main.cs:124 game/scripts/MainMenu.cs:473
 msgid "Gespeichert als „{0}“."
 msgstr "“{0}” olarak kaydedildi."
 
 # maschinell vorübersetzt
 #. EN: Saved game
-#: game/scripts/Main.cs:122 game/scripts/MainMenu.cs:388 game/scripts/SaveStore.cs:88
+#: game/scripts/Main.cs:126 game/scripts/MainMenu.cs:450 game/scripts/SaveStore.cs:88
 msgid "Spielstand"
 msgstr "Kayıtlı oyun"
 
 # maschinell vorübersetzt
 #. EN: A new world is being mapped
-#: game/scripts/Main.cs:218 game/scripts/Main.cs:224
+#: game/scripts/Main.cs:222 game/scripts/Main.cs:228
 msgid "Eine neue Welt wird kartiert"
 msgstr "Yeni bir dünya haritalanıyor"
 
 # maschinell vorübersetzt
 #. EN: System {0} with {1} worlds. Home world {2}: {3} land regions, {4} of them on the coast.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:240
+#: game/scripts/Main.cs:244
 msgid "System {0} mit {1} Welten. Heimatwelt {2}: {3} Landregionen, davon {4} an der Küste."
 msgstr "{1} dünyalı {0} sistemi. Ana dünya {2}: {3} kara bölgesi, bunların {4} tanesi kıyıda."
 
 # maschinell vorübersetzt
 #. EN: Generating {0} …
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:311
+#: game/scripts/Main.cs:316
 msgid "Erzeuge {0} …"
 msgstr "{0} oluşturuluyor …"
 
 # maschinell vorübersetzt
 #. EN: unknown error
-#: game/scripts/Main.cs:336
+#: game/scripts/Main.cs:341
 msgid "unbekannter Fehler"
 msgstr "bilinmeyen hata"
 
 # maschinell vorübersetzt
 #. EN: Click: select · Drag: rotate · Mouse wheel/Q/E: zoom · Space: pause · +/−: speed · F5/F9: save/load · Print/F10: screenshot
-#: game/scripts/Main.cs:352
+#: game/scripts/Main.cs:357
 msgid "Klick: auswählen · Ziehen: drehen · Mausrad/Q/E: Zoom · Leertaste: Pause · +/−: Tempo · F5/F9: Speichern/Laden · Druck/F10: Bildschirmfoto"
 msgstr "Tıkla: seç · Sürükle: döndür · Fare tekerleği/Q/E: yakınlaştır · Boşluk: duraklat · +/−: hız · F5/F9: kaydet/yükle · Print/F10: ekran görüntüsü"
 
 # maschinell vorübersetzt
 #. EN: Screenshot saved: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:402
+#: game/scripts/Main.cs:407
 msgid "Bildschirmfoto gespeichert: {0}"
 msgstr "Ekran görüntüsü kaydedildi: {0}"
 
 # maschinell vorübersetzt
+#: game/scripts/Main.cs:440
+msgid "Tag und Nacht aus: Licht folgt der Kamera"
+msgstr "Gece-gündüz kapalı: ışık kamerayı izler"
+
+# maschinell vorübersetzt
+#: game/scripts/Main.cs:440
+msgid "Tag und Nacht an"
+msgstr "Gece-gündüz açık"
+
+# maschinell vorübersetzt
 #. EN: Game loaded.
-#: game/scripts/Main.cs:565
+#: game/scripts/Main.cs:628
 msgid "Spielstand geladen."
 msgstr "Oyun yüklendi."
 
 # maschinell vorübersetzt
 #. EN: Loading failed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:571
+#: game/scripts/Main.cs:634
 msgid "Laden fehlgeschlagen: {0}"
 msgstr "Yükleme başarısız: {0}"
 
 # maschinell vorübersetzt
 #. EN: Choose a coastal province marked in yellow for the landing · Enter: accept suggestion
-#: game/scripts/Main.cs:591
+#: game/scripts/Main.cs:654
 msgid "Wähle eine gelb markierte Küstenprovinz für die Landung · Enter: Vorschlag übernehmen"
 msgstr "İniş için sarıyla işaretli bir kıyı eyaleti seç · Enter: öneriyi kabul et"
 
 # maschinell vorübersetzt
 #. EN:  · Enter: accept suggestion
-#: game/scripts/Main.cs:609
+#: game/scripts/Main.cs:672
 msgid " · Enter: Vorschlag übernehmen"
 msgstr " · Enter: öneriyi kabul et"
 
 # maschinell vorübersetzt
 #. EN: Saved automatically ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:754
+#: game/scripts/Main.cs:819
 msgid "Automatisch gespeichert ({0})."
 msgstr "Otomatik kaydedildi ({0})."
 
 # maschinell vorübersetzt
 #. EN: Quicksaved ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:765
+#: game/scripts/Main.cs:830
 msgid "Schnell gespeichert ({0})."
 msgstr "Hızlı kaydedildi ({0})."
 
 # maschinell vorübersetzt
 #. EN: No quicksave available (F5 saves).
-#: game/scripts/Main.cs:775
+#: game/scripts/Main.cs:840
 msgid "Kein Schnellspeicherstand vorhanden (F5 speichert)."
 msgstr "Hızlı kayıt yok (F5 kaydeder)."
 
 # maschinell vorübersetzt
 #. EN: Loading saved game
-#: game/scripts/Main.cs:793 game/scripts/Main.cs:800
+#: game/scripts/Main.cs:858 game/scripts/Main.cs:865
 msgid "Spielstand wird geladen"
 msgstr "Kayıtlı oyun yükleniyor"
 
 # maschinell vorübersetzt
 #. EN: Seed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:820
+#: game/scripts/Main.cs:885
 msgid "Seed: {0}"
 msgstr "Tohum: {0}"
 
 # maschinell vorübersetzt
 #. EN: Phase: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:820
+#: game/scripts/Main.cs:885
 msgid "Phase: {0}"
 msgstr "Aşama: {0}"
 
 # maschinell vorübersetzt
 #. EN: Worldfounders closed unexpectedly last time.\nWhat did you do just before?\n\n
-#: game/scripts/Main.cs:852
+#: game/scripts/Main.cs:917
 msgid ""
 "Worldfounders wurde beim letzten Mal unerwartet beendet.\n"
 "Was hast du kurz davor gemacht?\n"
@@ -3679,984 +3697,1149 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: Ambience {0}: {1} loops, {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:960
+#: game/scripts/Main.cs:1072
 msgid "Umgebung {0}: {1} Schleifen, {2}"
 msgstr "Ortam {0}: {1} döngü, {2}"
 
 # maschinell vorübersetzt
 #. EN: Cape of Arrival
-#: game/scripts/Main.cs:1189
+#: game/scripts/Main.cs:1315
 msgid "Kap der Ankunft"
 msgstr "Varış Burnu"
 
 # maschinell vorübersetzt
 #. EN: Autotest: short feedback on an action of your own
-#: game/scripts/Main.cs:1305
+#: game/scripts/Main.cs:1431
 msgid "Autotest: kurze Rückmeldung zu einer eigenen Aktion"
 msgstr "Otomatik test: kendi eylemine kısa geri bildirim"
 
 # maschinell vorübersetzt
 #. EN: Autotest: ore runs short early.
-#: game/scripts/Main.cs:1479
+#: game/scripts/Main.cs:1605
 msgid "Autotest: Erz wird früh knapp."
 msgstr "Otomatik test: cevher erken azalıyor."
 
 # maschinell vorübersetzt
 #. EN: Autotest
-#: game/scripts/Main.cs:1483
+#: game/scripts/Main.cs:1609
 msgid "Autotest"
 msgstr "Otomatik test"
 
 # maschinell vorübersetzt
 #. EN: Ore runs short early, cloth is missing.
-#: game/scripts/Main.cs:1494
+#: game/scripts/Main.cs:1620
 msgid "Erz wird früh knapp, Tuch fehlt. "
 msgstr "Cevher erken azalıyor, kumaş eksik. "
 
 # maschinell vorübersetzt
 #. EN: {0} (Prototype 5) · Godot Engine {1} · Robkas Playable Studio
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:94
+#: game/scripts/MainMenu.cs:95
 msgid "{0} (Prototyp 5) · Godot Engine {1} · Robkas Playable Studio"
 msgstr "{0} (Prototip 5) · Godot Engine {1} · Robkas Playable Studio"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:172
+msgid "Worldfounders"
+msgstr "Worldfounders"
+
+# maschinell vorübersetzt
 #. EN: Found a state on an unknown world.
-#: game/scripts/MainMenu.cs:136
+#: game/scripts/MainMenu.cs:176
 msgid "Gründet einen Staat auf einer unbekannten Welt."
 msgstr "Bilinmeyen bir dünyada devlet kur."
 
 # maschinell vorübersetzt
 #. EN: TEST VERSION {0} · unfinished, bugs possible · F8 for feedback
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:138
+#: game/scripts/MainMenu.cs:181
 msgid "TESTVERSION {0} · unfertig, Fehler möglich · F8 für Feedback"
 msgstr "TEST SÜRÜMÜ {0} · bitmedi, hatalar olabilir · geri bildirim için F8"
 
 # maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MainMenu.cs:188
+msgid "Weiterspielen · {0}"
+msgstr "Devam et · {0}"
+
+# maschinell vorübersetzt
 #. EN: Continue game
-#: game/scripts/MainMenu.cs:142
+#: game/scripts/MainMenu.cs:188
 msgid "Weiterspielen"
 msgstr "Oyuna devam et"
 
 # maschinell vorübersetzt
 #. EN: New game
-#: game/scripts/MainMenu.cs:148 game/scripts/MainMenu.cs:274
+#: game/scripts/MainMenu.cs:194 game/scripts/MainMenu.cs:336
 msgid "Neues Spiel"
 msgstr "Yeni oyun"
 
 # maschinell vorübersetzt
 #. EN: Load game
-#: game/scripts/MainMenu.cs:149 game/scripts/MainMenu.cs:377
+#: game/scripts/MainMenu.cs:195 game/scripts/MainMenu.cs:439
 msgid "Spiel laden"
 msgstr "Oyun yükle"
 
 # maschinell vorübersetzt
 #. EN: Settings
-#: game/scripts/MainMenu.cs:150 game/scripts/MainMenu.cs:173 game/scripts/MainMenu.cs:506
+#: game/scripts/MainMenu.cs:196 game/scripts/MainMenu.cs:235 game/scripts/MainMenu.cs:568
 msgid "Einstellungen"
 msgstr "Ayarlar"
 
 # maschinell vorübersetzt
 #. EN: About the game
-#: game/scripts/MainMenu.cs:151
+#: game/scripts/MainMenu.cs:203
 msgid "Über das Spiel"
 msgstr "Oyun hakkında"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:203 game/scripts/MainMenu.cs:732
+msgid "Mitwirkende"
+msgstr "Katkıda bulunanlar"
+
+# maschinell vorübersetzt
 #. EN: What's new
-#: game/scripts/MainMenu.cs:152 game/scripts/MainMenu.cs:647
+#: game/scripts/MainMenu.cs:204 game/scripts/MainMenu.cs:711
 msgid "Was ist neu"
 msgstr "Yenilikler"
 
 # maschinell vorübersetzt
-#. EN: Give feedback (F8)
-#: game/scripts/MainMenu.cs:153 game/scripts/MainMenu.cs:174
-msgid "Feedback geben (F8)"
-msgstr "Geri bildirim ver (F8)"
-
-# maschinell vorübersetzt
 #. EN: Quit
-#: game/scripts/MainMenu.cs:154
+#: game/scripts/MainMenu.cs:213
 msgid "Beenden"
 msgstr "Çık"
 
 # maschinell vorübersetzt
 #. EN: Game menu
-#: game/scripts/MainMenu.cs:167
+#: game/scripts/MainMenu.cs:229
 msgid "Spielmenü"
 msgstr "Oyun menüsü"
 
 # maschinell vorübersetzt
 #. EN: The game is paused.
-#: game/scripts/MainMenu.cs:168
+#: game/scripts/MainMenu.cs:230
 msgid "Das Spiel ist pausiert."
 msgstr "Oyun duraklatıldı."
 
 # maschinell vorübersetzt
 #. EN: Resume
-#: game/scripts/MainMenu.cs:170
+#: game/scripts/MainMenu.cs:232
 msgid "Fortsetzen"
 msgstr "Devam et"
 
 # maschinell vorübersetzt
 #. EN: Save
-#: game/scripts/MainMenu.cs:171 game/scripts/MainMenu.cs:390 game/scripts/MainMenu.cs:415
+#: game/scripts/MainMenu.cs:233 game/scripts/MainMenu.cs:452 game/scripts/MainMenu.cs:477
 msgid "Speichern"
 msgstr "Kaydet"
 
 # maschinell vorübersetzt
 #. EN: Load
-#: game/scripts/MainMenu.cs:172 game/scripts/MainMenu.cs:466
+#: game/scripts/MainMenu.cs:234 game/scripts/MainMenu.cs:528
 msgid "Laden"
 msgstr "Yükle"
 
 # maschinell vorübersetzt
+#. EN: Give feedback (F8)
+#: game/scripts/MainMenu.cs:236
+msgid "Feedback geben (F8)"
+msgstr "Geri bildirim ver (F8)"
+
+# maschinell vorübersetzt
 #. EN: To main menu
-#: game/scripts/MainMenu.cs:175
+#: game/scripts/MainMenu.cs:237
 msgid "Zum Hauptmenü"
 msgstr "Ana menüye"
 
 # maschinell vorübersetzt
 #. EN: Return to the main menu?
-#: game/scripts/MainMenu.cs:175
+#: game/scripts/MainMenu.cs:237
 msgid "Zum Hauptmenü zurückkehren?"
 msgstr "Ana menüye dönülsün mü?"
 
 # maschinell vorübersetzt
 #. EN: Quit game
-#: game/scripts/MainMenu.cs:176
+#: game/scripts/MainMenu.cs:238
 msgid "Spiel beenden"
 msgstr "Oyundan çık"
 
 # maschinell vorübersetzt
 #. EN: Quit the game?
-#: game/scripts/MainMenu.cs:176
+#: game/scripts/MainMenu.cs:238
 msgid "Das Spiel beenden?"
 msgstr "Oyundan çıkılsın mı?"
 
 # maschinell vorübersetzt
 #. EN: Progress since the last save will be lost.
-#: game/scripts/MainMenu.cs:246 game/scripts/MainMenu.cs:258
+#: game/scripts/MainMenu.cs:308 game/scripts/MainMenu.cs:320
 msgid "Fortschritt seit dem letzten Speichern geht verloren."
 msgstr "Son kayıttan bu yana ilerleme kaybolacak."
 
 # maschinell vorübersetzt
 #. EN: Save first …
-#: game/scripts/MainMenu.cs:247 game/scripts/MainMenu.cs:265
+#: game/scripts/MainMenu.cs:309 game/scripts/MainMenu.cs:327
 msgid "Erst speichern …"
 msgstr "Önce kaydet …"
 
 # maschinell vorübersetzt
 #. EN: Leave
-#: game/scripts/MainMenu.cs:247
+#: game/scripts/MainMenu.cs:309
 msgid "Verlassen"
 msgstr "Ayrıl"
 
 # maschinell vorübersetzt
 #. EN: Language changed
-#: game/scripts/MainMenu.cs:255
+#: game/scripts/MainMenu.cs:317
 msgid "Sprache geändert"
 msgstr "Dil değiştirildi"
 
 # maschinell vorübersetzt
 #. EN: The new language applies everywhere after restarting the game.
-#: game/scripts/MainMenu.cs:256
+#: game/scripts/MainMenu.cs:318
 msgid "Die neue Sprache gilt nach einem Neustart des Spiels überall."
 msgstr "Yeni dil, oyun yeniden başlatıldıktan sonra her yerde geçerli olur."
 
 # maschinell vorübersetzt
 #. EN: Restart now
-#: game/scripts/MainMenu.cs:266
+#: game/scripts/MainMenu.cs:328
 msgid "Jetzt neu starten"
 msgstr "Şimdi yeniden başlat"
 
 # maschinell vorübersetzt
 #. EN: Choose a world and the starting conditions. In the next step you name your state and the first settlement and choose the landing site.
-#: game/scripts/MainMenu.cs:275
+#: game/scripts/MainMenu.cs:337
 msgid "Wählt eine Welt und die Startbedingungen. Im nächsten Schritt benennt ihr euren Staat und die erste Siedlung und wählt den Landeplatz."
 msgstr "Bir dünya ve başlangıç koşullarını seç. Sonraki adımda devletine ve ilk yerleşime ad verip iniş yerini seçersin."
 
 # maschinell vorübersetzt
 #. EN: World
-#: game/scripts/MainMenu.cs:277
+#: game/scripts/MainMenu.cs:339
 msgid "Welt"
 msgstr "Dünya"
 
 # maschinell vorübersetzt
 #. EN: Number or text
-#: game/scripts/MainMenu.cs:279
+#: game/scripts/MainMenu.cs:341
 msgid "Zahl oder Text"
 msgstr "Sayı veya metin"
 
 # maschinell vorübersetzt
 #. EN: Same seed = same world
-#: game/scripts/MainMenu.cs:279
+#: game/scripts/MainMenu.cs:341
 msgid "Gleicher Seed = gleiche Welt"
 msgstr "Aynı tohum = aynı dünya"
 
 # maschinell vorübersetzt
 #. EN: Seed
-#: game/scripts/MainMenu.cs:282
+#: game/scripts/MainMenu.cs:344
 msgid "Seed"
 msgstr "Tohum"
 
 # maschinell vorübersetzt
 #. EN: View
-#: game/scripts/MainMenu.cs:284
+#: game/scripts/MainMenu.cs:346
 msgid "Ansehen"
 msgstr "Görüntüle"
 
 # maschinell vorübersetzt
 #. EN: Shows the world in the background
-#: game/scripts/MainMenu.cs:284
+#: game/scripts/MainMenu.cs:346
 msgid "Zeigt die Welt im Hintergrund"
 msgstr "Dünyayı arka planda gösterir"
 
 # maschinell vorübersetzt
 #. EN: How many regions the home world has. Larger worlds offer more room for settling, the neighbours are further away and the game lasts longer.
-#: game/scripts/MainMenu.cs:285
+#: game/scripts/MainMenu.cs:347
 msgid "Wie viele Regionen die Heimatwelt hat. Größere Welten bieten mehr Platz zum Siedeln, die Nachbarn sind weiter weg und die Partie dauert länger."
 msgstr "Ana dünyanın kaç bölgesi olduğu. Büyük dünyalar yerleşim için daha fazla alan sunar, komşular daha uzaktadır ve oyun daha uzun sürer."
 
 # maschinell vorübersetzt
 #. EN: World size
-#: game/scripts/MainMenu.cs:289
+#: game/scripts/MainMenu.cs:351
 msgid "Weltgröße"
 msgstr "Dünya boyutu"
 
 # maschinell vorübersetzt
 #. EN: Click “View” to show the world in the background.
-#: game/scripts/MainMenu.cs:290
+#: game/scripts/MainMenu.cs:352
 msgid "Klickt „Ansehen“, um die Welt im Hintergrund zu zeigen."
 msgstr "Dünyayı arka planda göstermek için “Görüntüle”ye tıkla."
 
 # maschinell vorübersetzt
 #. EN: Starting conditions
-#: game/scripts/MainMenu.cs:293
+#: game/scripts/MainMenu.cs:355
 msgid "Startbedingungen"
 msgstr "Başlangıç koşulları"
 
 # maschinell vorübersetzt
 #. EN: The landing fleet brings more supplies (×1.5) and more settlers (×1.25).
-#: game/scripts/MainMenu.cs:300
+#: game/scripts/MainMenu.cs:362
 msgid "Die Landungsflotte bringt mehr Vorräte (×1,5) und mehr Siedler (×1,25) mit."
 msgstr "İniş filosu daha fazla erzak (×1,5) ve daha fazla yerleşimci (×1,25) getirir."
 
 # maschinell vorübersetzt
 #. EN: Scarce supplies (×0.6) and fewer settlers (×0.8). Every decision counts.
-#: game/scripts/MainMenu.cs:301
+#: game/scripts/MainMenu.cs:363
 msgid "Knappe Vorräte (×0,6) und weniger Siedler (×0,8). Jede Entscheidung zählt."
 msgstr "Kıt erzak (×0,6) ve daha az yerleşimci (×0,8). Her karar önemlidir."
 
 # maschinell vorübersetzt
 #. EN: A balanced cargo for the landing fleet. After that the colony is on its own: there is no help from outside.
-#: game/scripts/MainMenu.cs:302
+#: game/scripts/MainMenu.cs:364
 msgid "Ausgewogene Ladung der Landungsflotte. Danach ist die Kolonie auf sich gestellt: Hilfe von außen gibt es nicht."
 msgstr "İniş filosu için dengeli bir yük. Sonrasında koloni kendi başınadır: dışarıdan yardım yoktur."
 
 # maschinell vorübersetzt
 #. EN: Difficulty
-#: game/scripts/MainMenu.cs:306
+#: game/scripts/MainMenu.cs:368
 msgid "Schwierigkeit"
 msgstr "Zorluk"
 
 # maschinell vorübersetzt
 #. EN: How often groups of settlers set out on their own and how long clearing a region takes.
-#: game/scripts/MainMenu.cs:312
+#: game/scripts/MainMenu.cs:374
 msgid "Wie oft Siedlergruppen von selbst losziehen und wie lange das Roden einer Region dauert."
 msgstr "Yerleşimci gruplarının ne sıklıkla kendiliğinden yola çıktığı ve bir bölgenin açılmasının ne kadar sürdüğü."
 
 # maschinell vorübersetzt
 #. EN: Settling pace
-#: game/scripts/MainMenu.cs:313
+#: game/scripts/MainMenu.cs:375
 msgid "Besiedlungstempo"
 msgstr "Yerleşim hızı"
 
 # maschinell vorübersetzt
 #. EN: Mild: rarer and less deadly. Harsh: epidemics come more often and hit harder. Medicine and epidemic policy help in any case.
-#: game/scripts/MainMenu.cs:317
+#: game/scripts/MainMenu.cs:379
 msgid "Mild: seltener und weniger tödlich. Hart: Seuchen kommen öfter und treffen härter. Heilkunde und Seuchenpolitik helfen in jedem Fall."
 msgstr "Hafif: daha seyrek ve daha az ölümcül. Sert: salgınlar daha sık gelir ve daha ağır vurur. Tıp ve salgın politikası her durumda yardımcı olur."
 
 # maschinell vorübersetzt
 #. EN: Epidemics
-#: game/scripts/MainMenu.cs:318 game/scripts/StateWindow.cs:218 src/Worldfounders.Core/Simulation/Demography.cs:342
+#: game/scripts/MainMenu.cs:380 game/scripts/StateWindow.cs:218 src/Worldfounders.Core/Simulation/Demography.cs:342
 msgid "Seuchen"
 msgstr "Salgınlar"
 
 # maschinell vorübersetzt
 #. EN: Computer-controlled settler states that land on other coasts. They settle land and trade with you automatically.
-#: game/scripts/MainMenu.cs:319
+#: game/scripts/MainMenu.cs:381
 msgid "Computergesteuerte Siedlerstaaten, die an anderen Küsten landen. Sie besiedeln Land und handeln automatisch mit euch."
 msgstr "Başka kıyılara inen, bilgisayar kontrolündeki yerleşimci devletleri. Toprak yerleşir ve seninle otomatik ticaret yaparlar."
 
 # maschinell vorübersetzt
 #. EN: None
-#: game/scripts/MainMenu.cs:320
+#: game/scripts/MainMenu.cs:382
 msgid "Keine"
 msgstr "Yok"
 
 # maschinell vorübersetzt
 #. EN: Start date
-#: game/scripts/MainMenu.cs:323
+#: game/scripts/MainMenu.cs:385
 msgid "Startdatum"
 msgstr "Başlangıç tarihi"
 
 # maschinell vorübersetzt
 #. EN: Begin game
-#: game/scripts/MainMenu.cs:327
+#: game/scripts/MainMenu.cs:389
 msgid "Partie beginnen"
 msgstr "Oyunu başlat"
 
 # maschinell vorübersetzt
 #. EN: Please enter a seed.
-#: game/scripts/MainMenu.cs:331
+#: game/scripts/MainMenu.cs:393
 msgid "Bitte einen Seed eingeben."
 msgstr "Lütfen bir tohum gir."
 
 # maschinell vorübersetzt
 #. EN: Back
-#: game/scripts/MainMenu.cs:343 game/scripts/MainMenu.cs:382 game/scripts/MainMenu.cs:427 game/scripts/MainMenu.cs:605 game/scripts/MainMenu.cs:739
+#: game/scripts/MainMenu.cs:405 game/scripts/MainMenu.cs:444 game/scripts/MainMenu.cs:489 game/scripts/MainMenu.cs:669 game/scripts/MainMenu.cs:765 game/scripts/MainMenu.cs:882 game/scripts/MainMenu.cs:893
 msgid "Zurück"
 msgstr "Geri"
 
 # maschinell vorübersetzt
 #. EN: No saved games yet. In the game you save via the menu (Esc) or with F5.
-#: game/scripts/MainMenu.cs:379
+#: game/scripts/MainMenu.cs:441
 msgid "Noch keine Spielstände vorhanden. Im Spiel speichert ihr über das Menü (Esc) oder mit F5."
 msgstr "Henüz kayıtlı oyun yok. Oyunda menüden (Esc) veya F5 ile kaydedersin."
 
 # maschinell vorübersetzt
 #. EN: Save game
-#: game/scripts/MainMenu.cs:387
+#: game/scripts/MainMenu.cs:449
 msgid "Spiel speichern"
 msgstr "Oyunu kaydet"
 
 # maschinell vorübersetzt
 #. EN: Please enter a name.
-#: game/scripts/MainMenu.cs:395
+#: game/scripts/MainMenu.cs:457
 msgid "Bitte einen Namen eingeben."
 msgstr "Lütfen bir ad gir."
 
 # maschinell vorübersetzt
 #. EN: Overwrite
-#: game/scripts/MainMenu.cs:399
+#: game/scripts/MainMenu.cs:461
 msgid "Überschreiben"
 msgstr "Üzerine yaz"
 
 # maschinell vorübersetzt
 #. EN: “{0}” already exists. Click again to overwrite.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:400
+#: game/scripts/MainMenu.cs:462
 msgid "„{0}“ gibt es schon. Nochmals klicken zum Überschreiben."
 msgstr "“{0}” zaten var. Üzerine yazmak için tekrar tıkla."
 
 # maschinell vorübersetzt
 #. EN: No game running.
-#: game/scripts/MainMenu.cs:405
+#: game/scripts/MainMenu.cs:467
 msgid "Kein laufendes Spiel."
 msgstr "Çalışan oyun yok."
 
 # maschinell vorübersetzt
 #. EN: Existing saves (click to use the name):
-#: game/scripts/MainMenu.cs:423
+#: game/scripts/MainMenu.cs:485
 msgid "Vorhandene Spielstände (anklicken übernimmt den Namen):"
 msgstr "Mevcut kayıtlar (adı kullanmak için tıkla):"
 
 # maschinell vorübersetzt
 #. EN: {0} · {1} · {2} settlements · {3:N0} inhabitants
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:452
+#: game/scripts/MainMenu.cs:514
 msgid "{0} · {1} · {2} Siedlungen · {3:N0} Einwohner"
 msgstr "{0} · {1} · {2} yerleşim · {3:N0} nüfus"
 
 # maschinell vorübersetzt
 #. EN: Unnamed state
-#: game/scripts/MainMenu.cs:452
+#: game/scripts/MainMenu.cs:514
 msgid "Unbenannter Staat"
 msgstr "Adsız devlet"
 
 # maschinell vorübersetzt
 #. EN: Saved {0:g} · seed {1} · {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:453
+#: game/scripts/MainMenu.cs:515
 msgid "Gespeichert {0:dd.MM.yyyy HH:mm} · Seed {1} · {2}"
 msgstr "Kaydedildi {0:g} · tohum {1} · {2}"
 
 # maschinell vorübersetzt
 #. EN: Not readable: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:455
+#: game/scripts/MainMenu.cs:517
 msgid "Nicht lesbar: {0}"
 msgstr "Okunamıyor: {0}"
 
 # maschinell vorübersetzt
 #. EN: Use name
-#: game/scripts/MainMenu.cs:463
+#: game/scripts/MainMenu.cs:525
 msgid "Name übernehmen"
 msgstr "Adı kullan"
 
 # maschinell vorübersetzt
 #. EN: Delete
-#: game/scripts/MainMenu.cs:470
+#: game/scripts/MainMenu.cs:532
 msgid "Löschen"
 msgstr "Sil"
 
 # maschinell vorübersetzt
 #. EN: Really delete?
-#: game/scripts/MainMenu.cs:475
+#: game/scripts/MainMenu.cs:537
 msgid "Wirklich löschen?"
 msgstr "Gerçekten silinsin mi?"
 
 # maschinell vorübersetzt
 #. EN: Yes, delete
-#: game/scripts/MainMenu.cs:476
+#: game/scripts/MainMenu.cs:538
 msgid "Ja, löschen"
 msgstr "Evet, sil"
 
 # maschinell vorübersetzt
 #. EN: No
-#: game/scripts/MainMenu.cs:482
+#: game/scripts/MainMenu.cs:544
 msgid "Nein"
 msgstr "Hayır"
 
 # maschinell vorübersetzt
 #. EN: Display
-#: game/scripts/MainMenu.cs:513
+#: game/scripts/MainMenu.cs:575
 msgid "Anzeige"
 msgstr "Görüntü"
 
 # maschinell vorübersetzt
 #. EN: Window
-#: game/scripts/MainMenu.cs:515
+#: game/scripts/MainMenu.cs:577
 msgid "Fenster"
 msgstr "Pencere"
 
 # maschinell vorübersetzt
 #. EN: Fullscreen (borderless)
-#: game/scripts/MainMenu.cs:516
+#: game/scripts/MainMenu.cs:578
 msgid "Vollbild (randlos)"
 msgstr "Tam ekran (kenarlıksız)"
 
 # maschinell vorübersetzt
 #. EN: Exclusive fullscreen
-#: game/scripts/MainMenu.cs:517
+#: game/scripts/MainMenu.cs:579
 msgid "Exklusives Vollbild"
 msgstr "Özel tam ekran"
 
 # maschinell vorübersetzt
 #. EN: Window mode
-#: game/scripts/MainMenu.cs:520
+#: game/scripts/MainMenu.cs:582
 msgid "Fenstermodus"
 msgstr "Pencere modu"
 
 # maschinell vorübersetzt
 #. EN: Vertical sync
-#: game/scripts/MainMenu.cs:521
+#: game/scripts/MainMenu.cs:583
 msgid "Vertikale Synchronisation"
 msgstr "Dikey senkronizasyon"
 
 # maschinell vorübersetzt
 #. EN: Unlimited
-#: game/scripts/MainMenu.cs:523
+#: game/scripts/MainMenu.cs:585
 msgid "Unbegrenzt"
 msgstr "Sınırsız"
 
 # maschinell vorübersetzt
 #. EN: {0} FPS
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:523
+#: game/scripts/MainMenu.cs:585
 msgid "{0} FPS"
 msgstr "{0} FPS"
 
 # maschinell vorübersetzt
 #. EN: Limit frame rate
-#: game/scripts/MainMenu.cs:526
+#: game/scripts/MainMenu.cs:588
 msgid "Bildrate begrenzen"
 msgstr "Kare hızını sınırla"
 
 # maschinell vorübersetzt
 #. EN: 3D resolution
-#: game/scripts/MainMenu.cs:527
+#: game/scripts/MainMenu.cs:589
 msgid "3D-Auflösung"
 msgstr "3D çözünürlük"
 
 # maschinell vorübersetzt
 #. EN: Off
-#: game/scripts/MainMenu.cs:529 game/scripts/MainMenu.cs:551
+#: game/scripts/MainMenu.cs:591 game/scripts/MainMenu.cs:615
 msgid "Aus"
 msgstr "Kapalı"
 
 # maschinell vorübersetzt
 #. EN: Anti-aliasing
-#: game/scripts/MainMenu.cs:534
+#: game/scripts/MainMenu.cs:596
 msgid "Kantenglättung"
 msgstr "Kenar yumuşatma"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:597
+msgid "Tag und Nacht"
+msgstr "Gece ve gündüz"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:598
+msgid "Wolken"
+msgstr "Bulutlar"
+
+# maschinell vorübersetzt
 #. EN: Scale interface with resolution
-#: game/scripts/MainMenu.cs:535
+#: game/scripts/MainMenu.cs:599
 msgid "Oberfläche an Auflösung anpassen"
 msgstr "Arayüzü çözünürlükle ölçekle"
 
 # maschinell vorübersetzt
 #. EN: Interface size
-#: game/scripts/MainMenu.cs:536
+#: game/scripts/MainMenu.cs:600
 msgid "Größe der Oberfläche"
 msgstr "Arayüz boyutu"
 
 # maschinell vorübersetzt
 #. EN: Audio
-#: game/scripts/MainMenu.cs:539
+#: game/scripts/MainMenu.cs:603
 msgid "Audio"
 msgstr "Ses"
 
 # maschinell vorübersetzt
 #. EN: Master volume
-#: game/scripts/MainMenu.cs:540
+#: game/scripts/MainMenu.cs:604
 msgid "Gesamtlautstärke"
 msgstr "Ana ses düzeyi"
 
 # maschinell vorübersetzt
 #. EN: Background music
-#: game/scripts/MainMenu.cs:541
+#: game/scripts/MainMenu.cs:605
 msgid "Hintergrundmusik"
 msgstr "Arka plan müziği"
 
 # maschinell vorübersetzt
 #. EN: Music volume
-#: game/scripts/MainMenu.cs:542
+#: game/scripts/MainMenu.cs:606
 msgid "Musiklautstärke"
 msgstr "Müzik ses düzeyi"
 
 # maschinell vorübersetzt
 #. EN: Sounds
-#: game/scripts/MainMenu.cs:543
+#: game/scripts/MainMenu.cs:607
 msgid "Klänge"
 msgstr "Sesler"
 
 # maschinell vorübersetzt
 #. EN: Ambience
-#: game/scripts/MainMenu.cs:544
+#: game/scripts/MainMenu.cs:608
 msgid "Umgebung"
 msgstr "Ortam"
 
 # maschinell vorübersetzt
 #. EN: Mute in background
-#: game/scripts/MainMenu.cs:545
+#: game/scripts/MainMenu.cs:609
 msgid "Stumm im Hintergrund"
 msgstr "Arka planda sessize al"
 
 # maschinell vorübersetzt
 #. EN: The music is deliberately set quietly. Sounds: buttons, windows, research, settlements, laws and seals, messengers with requests, unrest and “Land ahoy” when a world has finished loading. Ambience: sea, wind, forest and settlements, depending on what lies under the camera and how close it is.
-#: game/scripts/MainMenu.cs:546
+#: game/scripts/MainMenu.cs:610
 msgid "Die Musik ist bewusst leise eingestellt. Klänge: Knöpfe, Fenster, Forschung, Siedlungen, Gesetze und Siegel, Boten mit Anfragen, Unruhen sowie „Land in Sicht“, wenn eine Welt fertig geladen ist. Umgebung: Meer, Wind, Wald und Siedlungen, je nachdem, was unter der Kamera liegt und wie nah sie ist."
 msgstr "Müzik bilerek kısık tutulur. Sesler: düğmeler, pencereler, araştırma, yerleşimler, yasalar ve mühürler, taleplerle gelen ulaklar, huzursuzluk ve bir dünya yüklendiğinde “Kara göründü”. Ortam: kameranın altında ne olduğuna ve ne kadar yakın olduğuna göre deniz, rüzgâr, orman ve yerleşimler."
 
 # maschinell vorübersetzt
 #. EN: Game
-#: game/scripts/MainMenu.cs:549
+#: game/scripts/MainMenu.cs:613
 msgid "Spiel"
 msgstr "Oyun"
 
 # maschinell vorübersetzt
 #. EN: Every game year
-#: game/scripts/MainMenu.cs:551
+#: game/scripts/MainMenu.cs:615
 msgid "Jedes Spieljahr"
 msgstr "Her oyun yılı"
 
 # maschinell vorübersetzt
 #. EN: Every {0} game years
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:551
+#: game/scripts/MainMenu.cs:615
 msgid "Alle {0} Spieljahre"
 msgstr "Her {0} oyun yılında bir"
 
 # maschinell vorübersetzt
 #. EN: Save automatically
-#: game/scripts/MainMenu.cs:554
+#: game/scripts/MainMenu.cs:618
 msgid "Automatisch speichern"
 msgstr "Otomatik kaydet"
 
 # maschinell vorübersetzt
 #. EN: Automatic saves to keep
-#: game/scripts/MainMenu.cs:555
+#: game/scripts/MainMenu.cs:619
 msgid "Automatische Spielstände behalten"
 msgstr "Saklanacak otomatik kayıtlar"
 
 # maschinell vorübersetzt
 #. EN: Speed at start
-#: game/scripts/MainMenu.cs:560
+#: game/scripts/MainMenu.cs:624
 msgid "Geschwindigkeit beim Start"
 msgstr "Başlangıç hızı"
 
 # maschinell vorübersetzt
 #. EN: Intro at program start
-#: game/scripts/MainMenu.cs:561
+#: game/scripts/MainMenu.cs:625
 msgid "Intro beim Programmstart"
 msgstr "Program başlarken giriş"
 
 # maschinell vorübersetzt
 #. EN: Automatic ({0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:564
+#: game/scripts/MainMenu.cs:628
 msgid "Automatisch ({0})"
 msgstr "Otomatik ({0})"
 
 # maschinell vorübersetzt
 #. EN: Community translations are made by players and may be incomplete. Join in: github.com/robka87owl/worldfounders-translations
-#: game/scripts/MainMenu.cs:570
+#: game/scripts/MainMenu.cs:634
 msgid "Community-Übersetzungen werden von Spielerinnen und Spielern erstellt und können unvollständig sein. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr "Topluluk çevirileri oyuncular tarafından yapılır ve eksik olabilir. Katıl: github.com/robka87owl/worldfounders-translations"
 
 # maschinell vorübersetzt
 #. EN: Language
-#: game/scripts/MainMenu.cs:571
+#: game/scripts/MainMenu.cs:635 game/scripts/MainMenu.cs:808
 msgid "Sprache"
 msgstr "Dil"
 
 # maschinell vorübersetzt
 #. EN: Controls
-#: game/scripts/MainMenu.cs:574
+#: game/scripts/MainMenu.cs:638
 msgid "Steuerung"
 msgstr "Kontroller"
 
 # maschinell vorübersetzt
 #. EN: Left click
-#: game/scripts/MainMenu.cs:577
+#: game/scripts/MainMenu.cs:641
 msgid "Linksklick"
 msgstr "Sol tık"
 
 # maschinell vorübersetzt
 #. EN: Select region, settlement or unit
-#: game/scripts/MainMenu.cs:577
+#: game/scripts/MainMenu.cs:641
 msgid "Region, Siedlung oder Einheit auswählen"
 msgstr "Bölge, yerleşim veya birlik seç"
 
 # maschinell vorübersetzt
 #. EN: Right click
-#: game/scripts/MainMenu.cs:578
+#: game/scripts/MainMenu.cs:642
 msgid "Rechtsklick"
 msgstr "Sağ tık"
 
 # maschinell vorübersetzt
 #. EN: Move selected unit
-#: game/scripts/MainMenu.cs:578
+#: game/scripts/MainMenu.cs:642
 msgid "Ausgewählte Einheit bewegen"
 msgstr "Seçili birliği taşı"
 
 # maschinell vorübersetzt
 #. EN: Drag / WASD / arrow keys
-#: game/scripts/MainMenu.cs:579
+#: game/scripts/MainMenu.cs:643
 msgid "Ziehen / WASD / Pfeiltasten"
 msgstr "Sürükle / WASD / ok tuşları"
 
 # maschinell vorübersetzt
 #. EN: Rotate globe
-#: game/scripts/MainMenu.cs:579
+#: game/scripts/MainMenu.cs:643
 msgid "Globus drehen"
 msgstr "Küreyi döndür"
 
 # maschinell vorübersetzt
 #. EN: Zoom
-#: game/scripts/MainMenu.cs:580
+#: game/scripts/MainMenu.cs:644
 msgid "Zoomen"
 msgstr "Yakınlaştır"
 
 # maschinell vorübersetzt
 #. EN: Double click
-#: game/scripts/MainMenu.cs:581
+#: game/scripts/MainMenu.cs:645
 msgid "Doppelklick"
 msgstr "Çift tık"
 
 # maschinell vorübersetzt
 #. EN: Centre on region
-#: game/scripts/MainMenu.cs:581
+#: game/scripts/MainMenu.cs:645
 msgid "Auf Region zentrieren"
 msgstr "Bölgeyi ortala"
 
 # maschinell vorübersetzt
 #. EN: Space
-#: game/scripts/MainMenu.cs:582
+#: game/scripts/MainMenu.cs:646
 msgid "Leertaste"
 msgstr "Boşluk"
 
 # maschinell vorübersetzt
 #. EN: Pause / resume
-#: game/scripts/MainMenu.cs:582
+#: game/scripts/MainMenu.cs:646
 msgid "Pause / weiter"
 msgstr "Duraklat / devam et"
 
 # maschinell vorübersetzt
 #. EN: + / − (also numpad)
-#: game/scripts/MainMenu.cs:583
+#: game/scripts/MainMenu.cs:647
 msgid "+ / − (auch Ziffernblock)"
 msgstr "+ / − (sayısal tuş takımı da)"
 
 # maschinell vorübersetzt
 #. EN: Game speed faster / slower
-#: game/scripts/MainMenu.cs:583
+#: game/scripts/MainMenu.cs:647
 msgid "Spielgeschwindigkeit schneller / langsamer"
 msgstr "Oyun hızı daha hızlı / daha yavaş"
 
 # maschinell vorübersetzt
 #. EN: Esc
-#: game/scripts/MainMenu.cs:584
+#: game/scripts/MainMenu.cs:648
 msgid "Esc"
 msgstr "Esc"
 
 # maschinell vorübersetzt
 #. EN: Clear selection, then game menu
-#: game/scripts/MainMenu.cs:584
+#: game/scripts/MainMenu.cs:648
 msgid "Auswahl aufheben, dann Spielmenü"
 msgstr "Seçimi kaldır, sonra oyun menüsü"
 
 # maschinell vorübersetzt
 #. EN: Quicksave / quickload
-#: game/scripts/MainMenu.cs:585
+#: game/scripts/MainMenu.cs:649
 msgid "Schnellspeichern / Schnellladen"
 msgstr "Hızlı kayıt / hızlı yükleme"
 
 # maschinell vorübersetzt
-#. EN: Light follows the camera on/off
-#: game/scripts/MainMenu.cs:587
-msgid "Licht folgt der Kamera an/aus"
-msgstr "Işık kamerayı izler açık/kapalı"
+#: game/scripts/MainMenu.cs:651
+msgid "Tag und Nacht an/aus (aus: Licht folgt der Kamera)"
+msgstr "Gece-gündüz aç/kapat (kapalı: ışık kamerayı izler)"
 
 # maschinell vorübersetzt
 #. EN: Screenshot (folder “screenshots” in the game data)
-#: game/scripts/MainMenu.cs:588
+#: game/scripts/MainMenu.cs:652
 msgid "Bildschirmfoto (Ordner „screenshots“ in den Spieldaten)"
 msgstr "Ekran görüntüsü (oyun verilerinde “screenshots” klasörü)"
 
 # maschinell vorübersetzt
 #. EN: Discard changes
-#: game/scripts/MainMenu.cs:605
+#: game/scripts/MainMenu.cs:669
 msgid "Änderungen verwerfen"
 msgstr "Değişiklikleri at"
 
 # maschinell vorübersetzt
 #. EN: Reset all settings
-#: game/scripts/MainMenu.cs:606
+#: game/scripts/MainMenu.cs:670
 msgid "Alle Einstellungen zurücksetzen"
 msgstr "Tüm ayarları sıfırla"
 
 # maschinell vorübersetzt
 #. EN: {0} · last implemented
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:648
+#: game/scripts/MainMenu.cs:712
 msgid "{0} · zuletzt umgesetzt"
 msgstr "{0} · son değişiklikler"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:742
+msgid "Noch keine Einträge. Du testest mit? Schick deinen GitHub-Namen an ptest@robkas-playable.com, dann erscheinst du hier."
+msgstr "Henüz kayıt yok. Bizimle test mi ediyorsun? GitHub adını ptest@robkas-playable.com adresine gönder, burada görün."
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:764
+msgid "Mitmachen als Tester: ptest@robkas-playable.com · Content Creator: pcontent@robkas-playable.com"
+msgstr "Test eden olarak katıl: ptest@robkas-playable.com · İçerik üreticileri: pcontent@robkas-playable.com"
+
+# maschinell vorübersetzt
 #. EN: About Worldfounders
-#: game/scripts/MainMenu.cs:666
+#: game/scripts/MainMenu.cs:772
 msgid "Über Worldfounders"
 msgstr "Worldfounders hakkında"
 
 # maschinell vorübersetzt
 #. EN: {0} · Prototype 5 “Population and health”
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:673
+#: game/scripts/MainMenu.cs:781
 msgid "{0} · Prototyp 5 „Bevölkerung und Gesundheit“"
 msgstr "{0} · Prototip 5 “Nüfus ve sağlık”"
 
 # maschinell vorübersetzt
 #. EN: Working title · © 2026 Robkas Playable Studio
-#: game/scripts/MainMenu.cs:674
+#: game/scripts/MainMenu.cs:782
 msgid "Arbeitstitel · © 2026 Robkas Playable Studio"
 msgstr "Çalışma adı · © 2026 Robkas Playable Studio"
 
 # maschinell vorübersetzt
 #. EN: The game
-#: game/scripts/MainMenu.cs:680
+#: game/scripts/MainMenu.cs:788
 msgid "Das Spiel"
 msgstr "Oyun"
 
 # maschinell vorübersetzt
 #. EN: Worldfounders is a building and nation simulation on a 3D globe. From the year 1650 your pioneers land on an unknown, uninhabited world with nothing but what their ships carry. You explore the land, settle region after region, grow settlements into cities and shape the colony into a state of your own, through the epochs up to the early space age.
-#: game/scripts/MainMenu.cs:682
+#: game/scripts/MainMenu.cs:790
 msgid "Worldfounders ist eine Aufbau- und Staatensimulation auf einem 3D-Globus. Ab dem Jahr 1650 landen eure Pioniere auf einer unbekannten, unbewohnten Welt, nur mit dem, was ihre Schiffe tragen. Ihr erkundet das Land, besiedelt Region um Region, baut Siedlungen zu Städten aus und formt aus der Kolonie einen eigenen Staat, über die Epochen hinweg bis ins frühe Raumzeitalter."
 msgstr "Worldfounders, 3D bir küre üzerinde geçen bir inşa ve devlet simülasyonudur. 1650 yılından itibaren öncülerin, yalnızca gemilerinin taşıdıklarıyla bilinmeyen, ıssız bir dünyaya iner. Toprağı keşfeder, bölge bölge yerleşir, yerleşimleri şehirlere dönüştürür ve koloniyi çağlar boyunca erken uzay çağına kadar kendi devletine dönüştürürsün."
 
 # maschinell vorübersetzt
 #. EN: This prototype contains: world and star system generator, founding a state with its own name and coat of arms, landing, automatic exploration, independent settling by the settlers, population with age pyramid, births and deaths, health care and epidemics, agriculture, raw materials with hidden deposits and workshops as a production chain, expansion of settlements with a governor, research with {0} insights in two epochs, economy with budget and key figures, population groups with demands and unrest, laws, constitutions and elections, member states, leagues, NPC settler states with diplomacy, treaties and trade with freight and duties, settlement levels as well as saved games and settings.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:686
+#: game/scripts/MainMenu.cs:794
 msgid "Dieser Prototyp enthält: Welt- und Sternsystem-Generator, Staatsgründung mit eigenem Namen und Wappen, Landung, automatische Erkundung, selbstständige Besiedlung durch die Siedler, Bevölkerung mit Alterspyramide, Geburten und Sterbefällen, Gesundheitswesen und Seuchen, Landwirtschaft, Rohstoffe mit verborgenen Lagerstätten und Werkstätten als Güterkette, Ausbau der Siedlungen mit Statthalter, Forschung mit {0} Erkenntnissen in zwei Epochen, Volkswirtschaft mit Haushalt und Kennzahlen, Bevölkerungsgruppen mit Forderungen und Unruhen, Gesetze, Verfassungen und Wahlen, Gliedstaaten, Staatenbünde, NPC-Siedlerstaaten mit Diplomatie, Verträgen und Handel mit Fracht und Zöllen, Siedlungsstufen sowie Spielstände und Einstellungen."
 msgstr "Bu prototip şunları içerir: dünya ve yıldız sistemi üreteci, kendi adı ve armasıyla devlet kurma, iniş, otomatik keşif, yerleşimcilerin bağımsız yerleşimi, yaş piramidi, doğum ve ölümlerle nüfus, sağlık hizmetleri ve salgınlar, tarım, gizli yataklı hammaddeler ve üretim zinciri olarak atölyeler, valiyle yerleşim gelişimi, iki çağda {0} bilgili araştırma, bütçe ve göstergelerle ekonomi, istekleri ve huzursuzluğuyla nüfus grupları, yasalar, anayasalar ve seçimler, üye eyaletler, birlikler, diplomasi, antlaşmalar ve navlun ile gümrüklü ticaret yapan NPC yerleşimci devletleri, yerleşim seviyeleri ile kayıtlı oyunlar ve ayarlar."
 
 # maschinell vorübersetzt
 #. EN: Development
-#: game/scripts/MainMenu.cs:689
+#: game/scripts/MainMenu.cs:797
 msgid "Entwicklung"
 msgstr "Geliştirme"
 
 # maschinell vorübersetzt
 #. EN: Studio
-#: game/scripts/MainMenu.cs:690
+#: game/scripts/MainMenu.cs:798
 msgid "Studio"
 msgstr "Stüdyo"
 
 # maschinell vorübersetzt
 #. EN: Robkas Playable Studio
-#: game/scripts/MainMenu.cs:690
+#: game/scripts/MainMenu.cs:798
 msgid "Robkas Playable Studio"
 msgstr "Robkas Playable Studio"
 
 # maschinell vorübersetzt
 #. EN: Engine
-#: game/scripts/MainMenu.cs:691
+#: game/scripts/MainMenu.cs:799 game/scripts/MainMenu.cs:807
 msgid "Engine"
 msgstr "Motor"
 
 # maschinell vorübersetzt
 #. EN: Godot Engine {0} (.NET version)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:691
+#: game/scripts/MainMenu.cs:799
 msgid "Godot Engine {0} (.NET-Version)"
 msgstr "Godot Engine {0} (.NET sürümü)"
 
 # maschinell vorübersetzt
 #. EN: Programming language
-#: game/scripts/MainMenu.cs:692
+#: game/scripts/MainMenu.cs:800
 msgid "Programmiersprache"
 msgstr "Programlama dili"
 
 # maschinell vorübersetzt
 #. EN: C# on .NET {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:692
+#: game/scripts/MainMenu.cs:800
 msgid "C# auf .NET {0}"
 msgstr ".NET {0} üzerinde C#"
 
 # maschinell vorübersetzt
 #. EN: Renderer
-#: game/scripts/MainMenu.cs:693
+#: game/scripts/MainMenu.cs:801
 msgid "Renderer"
 msgstr "İşleyici"
 
 # maschinell vorübersetzt
 #. EN: System
-#: game/scripts/MainMenu.cs:694
+#: game/scripts/MainMenu.cs:802
 msgid "System"
 msgstr "Sistem"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:804
+msgid "Eingesetzte Technologien"
+msgstr "Kullanılan teknolojiler"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:807
+msgid "Godot 4.8 (MIT-Lizenz)"
+msgstr "Godot 4.8 (MIT lisansı)"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:808
+msgid "C# auf .NET 10"
+msgstr ".NET 10 üzerinde C#"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:809
+msgid "Plattformen"
+msgstr "Platformlar"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:809
+msgid "Windows und Linux, 64 Bit (Steam geplant)"
+msgstr "Windows ve Linux, 64 bit (Steam planlanıyor)"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:810
+msgid "Simulation"
+msgstr "Simülasyon"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:810
+msgid "eigene Simulationsbibliothek mit automatischen Tests"
+msgstr "otomatik testlere sahip kendi simülasyon kütüphanesi"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:811
+msgid "Forward+ (Vulkan / Direct3D 12) mit eigenen Shadern"
+msgstr "Kendi gölgelendiricileriyle Forward+ (Vulkan / Direct3D 12)"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:812 game/scripts/MainMenu.cs:847
+msgid "Musik und Klänge"
+msgstr "Müzik ve sesler"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:812
+msgid "Kowalski Special · www.kowalski-special.com, synthetisch erzeugt"
+msgstr "Kowalski Special · www.kowalski-special.com, sentezle üretildi"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:813 game/scripts/MainMenu.cs:860
+msgid "Datenschutz"
+msgstr "Gizlilik"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:813
+msgid "kein Tracking; die anonyme Spielerzählung ist freiwillig"
+msgstr "takip yok; anonim oyuncu sayımı isteğe bağlıdır"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:817
+msgid "Systemanforderungen"
+msgstr "Sistem gereksinimleri"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:818
+msgid "Minimum"
+msgstr "En düşük"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:818
+msgid "Windows 10 64 Bit oder Linux (z. B. Ubuntu 22.04) · Zweikern-Prozessor ab etwa 2 GHz · 4 GB RAM · Grafik mit Vulkan 1.0 oder DirectX 12 (z. B. Intel UHD 620) · 500 MB Speicher · 1280×720"
+msgstr "Windows 10 64 bit veya Linux (ör. Ubuntu 22.04) · yaklaşık 2 GHz çift çekirdekli işlemci · 4 GB RAM · Vulkan 1.0 veya DirectX 12 destekli grafik (ör. Intel UHD 620) · 500 MB alan · 1280×720"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:820
+msgid "Empfohlen"
+msgstr "Önerilen"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:820
+msgid "Windows 11 64 Bit oder aktuelles Linux · Vierkern-Prozessor ab etwa 3 GHz · 8 GB RAM · Grafikkarte mit 2 GB (z. B. GTX 1050 oder RX 560) · 1 GB Speicher · 1920×1080"
+msgstr "Windows 11 64 bit veya güncel Linux · yaklaşık 3 GHz dört çekirdekli işlemci · 8 GB RAM · 2 GB'lık ekran kartı (ör. GTX 1050 veya RX 560) · 1 GB alan · 1920×1080"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:822
+msgid "Internet"
+msgstr "İnternet"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:822
+msgid "nicht nötig (nur für Update-Prüfung und Feedback)"
+msgstr "gerekmez (yalnızca güncelleme kontrolü ve geri bildirim için)"
+
+# maschinell vorübersetzt
 #. EN: Updates and feedback
-#: game/scripts/MainMenu.cs:696
+#: game/scripts/MainMenu.cs:824
 msgid "Updates und Feedback"
 msgstr "Güncellemeler ve geri bildirim"
 
 # maschinell vorübersetzt
 #. EN: Not checked yet.
-#: game/scripts/MainMenu.cs:697
+#: game/scripts/MainMenu.cs:825
 msgid "Noch nicht geprüft."
 msgstr "Henüz kontrol edilmedi."
 
 # maschinell vorübersetzt
 #. EN: No update source configured.
-#: game/scripts/MainMenu.cs:697 game/scripts/TesterServices.cs:163
+#: game/scripts/MainMenu.cs:825 game/scripts/TesterServices.cs:179
 msgid "Keine Update-Quelle eingestellt."
 msgstr "Güncelleme kaynağı yapılandırılmadı."
 
 # maschinell vorübersetzt
 #. EN: Check for updates
-#: game/scripts/MainMenu.cs:700
+#: game/scripts/MainMenu.cs:828
 msgid "Nach Updates suchen"
 msgstr "Güncellemeleri denetle"
 
 # maschinell vorübersetzt
 #. EN: Give feedback
-#: game/scripts/MainMenu.cs:701
+#: game/scripts/MainMenu.cs:829
 msgid "Feedback geben"
 msgstr "Geri bildirim ver"
 
 # maschinell vorübersetzt
 #. EN: Open feedback folder
-#: game/scripts/MainMenu.cs:702
+#: game/scripts/MainMenu.cs:830
 msgid "Feedback-Ordner öffnen"
 msgstr "Geri bildirim klasörünü aç"
 
 # maschinell vorübersetzt
 #. EN: Open logs
-#: game/scripts/MainMenu.cs:703
+#: game/scripts/MainMenu.cs:831
 msgid "Protokolle öffnen"
 msgstr "Günlükleri aç"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:835
+msgid "Beim Start automatisch nach Updates suchen (fragt GitHub, dabei wird deine IP-Adresse übertragen)"
+msgstr "Başlangıçta güncellemeleri otomatik ara (GitHub'a sorar; bu sırada IP adresin iletilir)"
+
+# maschinell vorübersetzt
 #. EN: Count me anonymously as an active player (at most one report a day, no identifier)
-#: game/scripts/MainMenu.cs:707
+#: game/scripts/MainMenu.cs:842
 msgid "Anonym als aktiver Spieler mitzählen (höchstens eine Meldung am Tag, ohne Kennung)"
 msgstr "Beni anonim olarak aktif oyuncu say (günde en fazla bir bildirim, tanımlayıcı yok)"
 
 # maschinell vorübersetzt
-#. EN: Music
-#: game/scripts/MainMenu.cs:712
-msgid "Musik"
-msgstr "Müzik"
-
-# maschinell vorübersetzt
-#. EN: {0}, “Kartenzimmer” (loading screen) and all sounds and ambient noises: original compositions by Robkas Playable Studio. Everything is composed specially for Worldfounders and generated entirely synthetically, without samples or third-party recordings. © 2026 Robkas Playable Studio.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:714
-msgid "{0}, „Kartenzimmer“ (Ladebildschirm) sowie alle Klänge und Umgebungsgeräusche: Eigenkompositionen von Robkas Playable Studio. Alles ist eigens für Worldfounders komponiert und vollständig synthetisch erzeugt, ohne Samples oder fremde Aufnahmen. © 2026 Robkas Playable Studio."
-msgstr "{0}, “Kartenzimmer” (yükleme ekranı) ve tüm sesler ile ortam sesleri: Robkas Playable Studio'nun özgün besteleri. Her şey Worldfounders için özel olarak bestelendi ve örnek ya da başkasına ait kayıt olmadan tamamen sentetik olarak üretildi. © 2026 Robkas Playable Studio."
+#: game/scripts/MainMenu.cs:849
+msgid "{0}, „Kartenzimmer“ (Ladebildschirm) sowie alle Klänge und Umgebungsgeräusche: Kowalski Special · www.kowalski-special.com. Alles ist eigens für Worldfounders komponiert und vollständig synthetisch erzeugt, ohne Samples oder fremde Aufnahmen. © 2026 Kowalski Special."
+msgstr "{0}, “Kartenzimmer” (yükleme ekranı) ve tüm sesler ile ortam sesleri: Kowalski Special · www.kowalski-special.com. Hepsi Worldfounders için özel olarak bestelendi ve tamamen sentezle üretildi; sample veya başkasına ait kayıt yok. © 2026 Kowalski Special."
 
 # maschinell vorübersetzt
 #. EN: Note on development
-#: game/scripts/MainMenu.cs:716
+#: game/scripts/MainMenu.cs:851
 msgid "Hinweis zur Entwicklung"
 msgstr "Geliştirmeye dair not"
 
 # maschinell vorübersetzt
 #. EN: AI-assisted tools are used in the development of Worldfounders.
-#: game/scripts/MainMenu.cs:717
+#: game/scripts/MainMenu.cs:852
 msgid "Bei der Entwicklung von Worldfounders kommen KI-gestützte Werkzeuge zum Einsatz."
 msgstr "Worldfounders'ın geliştirilmesinde yapay zekâ destekli araçlar kullanılmaktadır."
 
 # maschinell vorübersetzt
 #. EN: AI-assisted tools are used in the development of Worldfounders.
-#: game/scripts/MainMenu.cs:718
+#: game/scripts/MainMenu.cs:853
 msgid "AI-assisted tools are used in the development of Worldfounders."
 msgstr "AI-assisted tools are used in the development of Worldfounders."
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:855
+msgid "Rechtliches"
+msgstr "Yasal bilgiler"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MainMenu.cs:856
+msgid "Nutzungsbedingungen Fassung {0}{1}"
+msgstr "Kullanım koşulları, sürüm {0}{1}"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MainMenu.cs:856
+msgid ", zugestimmt (Fassung {0})"
+msgstr ", kabul edildi (sürüm {0})"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:858 game/scripts/MainMenu.cs:890 game/scripts/Terms.cs:88
+msgid "Nutzungsbedingungen"
+msgstr "Kullanım koşulları"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:859
+msgid "Creator-Richtlinie"
+msgstr "İçerik üreticisi yönergeleri"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:861
+msgid "Sicherheit"
+msgstr "Güvenlik"
+
+# maschinell vorübersetzt
 #. EN: Licences
-#: game/scripts/MainMenu.cs:720
+#: game/scripts/MainMenu.cs:863
 msgid "Lizenzen"
 msgstr "Lisanslar"
 
 # maschinell vorübersetzt
 #. EN: This game uses the Godot Engine, available under the MIT licence. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot logo by Andrea Calabró, licensed under CC BY 4.0.
-#: game/scripts/MainMenu.cs:721
+#: game/scripts/MainMenu.cs:864
 msgid "Dieses Spiel verwendet die Godot Engine, verfügbar unter der MIT-Lizenz. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot-Logo von Andrea Calabró, lizenziert unter CC BY 4.0."
 msgstr "Bu oyun MIT lisansıyla sunulan Godot Engine'i kullanır. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot logosu: Andrea Calabró, CC BY 4.0 lisanslı."
 
 # maschinell vorübersetzt
 #. EN: Fonts for Chinese, Japanese and Korean: Noto Sans CJK by Adobe and Google, licensed under the SIL Open Font License 1.1.
-#: game/scripts/MainMenu.cs:724
+#: game/scripts/MainMenu.cs:867
 msgid "Schriften für Chinesisch, Japanisch und Koreanisch: Noto Sans CJK von Adobe und Google, lizenziert unter der SIL Open Font License 1.1."
 msgstr "Çince, Japonca ve Korece yazı tipleri: Adobe ve Google'dan Noto Sans CJK, SIL Open Font License 1.1 lisanslı."
 
 # maschinell vorübersetzt
 #. EN: Translations: Robkas Playable Studio and the community. Join in: github.com/robka87owl/worldfounders-translations
-#: game/scripts/MainMenu.cs:725
+#: game/scripts/MainMenu.cs:868
 msgid "Übersetzungen: Robkas Playable Studio und die Community. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr "Çeviriler: Robkas Playable Studio ve topluluk. Katıl: github.com/robka87owl/worldfounders-translations"
 
 # maschinell vorübersetzt
 #. EN: Show Godot Engine licence text
-#: game/scripts/MainMenu.cs:729 game/scripts/MainMenu.cs:733
+#: game/scripts/MainMenu.cs:872 game/scripts/MainMenu.cs:876
 msgid "Lizenztext der Godot Engine anzeigen"
 msgstr "Godot Engine lisans metnini göster"
 
 # maschinell vorübersetzt
 #. EN: Hide licence text
-#: game/scripts/MainMenu.cs:733
+#: game/scripts/MainMenu.cs:876
 msgid "Lizenztext ausblenden"
 msgstr "Lisans metnini gizle"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:893 game/scripts/Terms.cs:104
+msgid "Im Browser öffnen"
+msgstr "Tarayıcıda aç"
 
 # maschinell vorübersetzt
 #. EN: Arrival
@@ -5527,6 +5710,7 @@ msgstr ""
 "Etki: {1}"
 
 # maschinell vorübersetzt
+#. EN: In force:
 #: game/scripts/StateWindow.cs:375
 msgid "Gilt: "
 msgstr "Geçerli: "
@@ -5705,169 +5889,334 @@ msgid "Gesamtstaat"
 msgstr "Federal devlet"
 
 # maschinell vorübersetzt
+#: game/scripts/Terms.cs:88
+msgid "Neue Nutzungsbedingungen"
+msgstr "Yeni kullanım koşulları"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/Terms.cs:90
+msgid "Die Nutzungsbedingungen wurden geändert (Fassung {0}). Bitte lies sie und stimme zu, um weiterzuspielen."
+msgstr "Kullanım koşulları değişti (sürüm {0}). Oynamaya devam etmek için lütfen okuyup kabul et."
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:91
+msgid "Bevor es losgeht: Bitte lies die Nutzungsbedingungen und stimme ihnen zu."
+msgstr "Başlamadan önce: lütfen kullanım koşullarını okuyup kabul et."
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:99
+msgid "Kurz gesagt: Die Testversion ist kostenlos und unfertig, sichere wichtige Daten. Videos und Streams sind ausdrücklich erlaubt. Die Bedingungen findest du jederzeit unter „Über das Spiel“ und auf robkas-playable.com."
+msgstr "Kısaca: test sürümü ücretsiz ve bitmemiştir, önemli verilerini yedekle. Videolara ve yayınlara açıkça izin verilir. Koşulları her zaman “Oyun hakkında” bölümünde ve robkas-playable.com'da bulabilirsin."
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:101
+msgid "Ich stimme zu"
+msgstr "Kabul ediyorum"
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:105
+msgid "Ablehnen und beenden"
+msgstr "Reddet ve çık"
+
+# maschinell vorübersetzt
 #. EN: unknown
-#: game/scripts/TesterServices.cs:24
+#: game/scripts/TesterServices.cs:25
 msgid "unbekannt"
 msgstr "bilinmiyor"
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:64
+msgid "Diese Testversion entspricht nicht der Verordnung (EU) 2024/2847 (Cyber Resilience Act) und wird nur befristet zu Testzwecken bereitgestellt."
+msgstr "Bu test sürümü (AB) 2024/2847 sayılı Tüzüğe (Siber Dayanıklılık Yasası) uygun değildir ve yalnızca geçici olarak test amacıyla sunulmaktadır."
+
+# maschinell vorübersetzt
 #. EN: Worldfounders {0} is a TEST VERSION, not the finished game.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:76
+#: game/scripts/TesterServices.cs:80
 msgid "Worldfounders {0} ist eine TESTVERSION, nicht das fertige Spiel."
 msgstr "Worldfounders {0} bir TEST SÜRÜMÜDÜR, bitmiş oyun değildir."
 
 # maschinell vorübersetzt
 #. EN: The game is in the middle of development. It is unfinished, may contain bugs and crashes, content is missing or still changing, and saves may become unusable or get lost with updates.
-#: game/scripts/TesterServices.cs:78
+#: game/scripts/TesterServices.cs:82
 msgid "Das Spiel ist mitten in der Entwicklung. Es ist unfertig, kann Fehler und Abstürze enthalten, Inhalte fehlen oder ändern sich noch, und Spielstände können bei Updates unbrauchbar werden oder verloren gehen."
 msgstr "Oyun geliştirmenin tam ortasında. Bitmemiştir, hatalar ve çökmeler içerebilir, içerik eksiktir veya hâlâ değişmektedir ve kayıtlar güncellemelerle kullanılamaz hale gelebilir veya kaybolabilir."
 
 # maschinell vorübersetzt
-#. EN: The test version is for testing only. Please do not pass it on. Report anything you notice at any time with F8.
-#: game/scripts/TesterServices.cs:81
-msgid "Die Testversion dient nur zum Testen. Bitte gib sie nicht weiter. Was dir auffällt, meldest du jederzeit mit F8."
-msgstr "Test sürümü yalnızca test içindir. Lütfen başkalarına verme. Fark ettiğin her şeyi istediğin zaman F8 ile bildir."
+#: game/scripts/TesterServices.cs:85
+msgid "Die Testversion dient nur zum Testen. Teile gern den offiziellen Download-Link, aber keine eigenen Kopien der Installationsdateien. Was dir auffällt, meldest du jederzeit mit F8."
+msgstr "Test sürümü yalnızca test içindir. Resmi indirme bağlantısını paylaşabilirsin ama kurulum dosyalarının kendi kopyalarını paylaşma. Fark ettiğin her şeyi istediğin zaman F8 ile bildir."
+
+# maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:87
+msgid "Datenschutz: Beim Start fragt das Spiel bei GitHub nach Updates (dabei sieht GitHub deine IP-Adresse; abschaltbar unter „Über das Spiel“). Mitgezählt wirst du nur, wenn du zustimmst, ohne Kennung. Feedback (F8) verlässt deinen PC nur, wenn du es selbst abschickst."
+msgstr "Gizlilik: oyun başlangıçta güncellemeler için GitHub'a sorar (GitHub IP adresini görür; “Oyun hakkında” bölümünden kapatılabilir). Yalnızca onay verirsen ve kimlik olmadan sayılırsın. Geri bildirim (F8) bilgisayarından yalnızca sen gönderirsen çıkar."
 
 # maschinell vorübersetzt
 #. EN: Understood
-#: game/scripts/TesterServices.cs:82
+#: game/scripts/TesterServices.cs:90
 msgid "Verstanden"
 msgstr "Anladım"
 
 # maschinell vorübersetzt
 #. EN: {0} {1} · F8 feedback
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:106
+#: game/scripts/TesterServices.cs:114
 msgid "{0} {1} · F8 Feedback"
 msgstr "{0} {1} · F8 geri bildirim"
 
 # maschinell vorübersetzt
 #. EN: Update check not possible.
-#: game/scripts/TesterServices.cs:173
+#: game/scripts/TesterServices.cs:189
 msgid "Update-Prüfung nicht möglich."
 msgstr "Güncelleme denetimi mümkün değil."
 
 # maschinell vorübersetzt
 #. EN: Checking for updates …
-#: game/scripts/TesterServices.cs:175
+#: game/scripts/TesterServices.cs:191
 msgid "Suche nach Updates …"
 msgstr "Güncellemeler denetleniyor …"
 
 # maschinell vorübersetzt
 #. EN: No test version published yet.
-#: game/scripts/TesterServices.cs:184
+#: game/scripts/TesterServices.cs:200
 msgid "Noch keine Testversion veröffentlicht."
 msgstr "Henüz test sürümü yayımlanmadı."
 
 # maschinell vorübersetzt
 #. EN: Update server not reachable.
-#: game/scripts/TesterServices.cs:184
+#: game/scripts/TesterServices.cs:200
 msgid "Update-Server nicht erreichbar."
 msgstr "Güncelleme sunucusuna ulaşılamıyor."
 
 # maschinell vorübersetzt
 #. EN: You have the latest version ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:194
+#: game/scripts/TesterServices.cs:210
 msgid "Du hast die neueste Version ({0})."
 msgstr "En son sürüme sahipsin ({0})."
 
 # maschinell vorübersetzt
 #. EN: Version {0} skipped.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:199
+#: game/scripts/TesterServices.cs:215
 msgid "Version {0} übersprungen."
 msgstr "{0} sürümü atlandı."
 
 # maschinell vorübersetzt
 #. EN: New version {0} available.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:200
+#: game/scripts/TesterServices.cs:216
 msgid "Neue Version {0} verfügbar."
 msgstr "Yeni sürüm {0} mevcut."
 
 # maschinell vorübersetzt
 #. EN: New test version available
-#: game/scripts/TesterServices.cs:235
+#: game/scripts/TesterServices.cs:254
 msgid "Neue Testversion verfügbar"
 msgstr "Yeni test sürümü mevcut"
 
 # maschinell vorübersetzt
 #. EN: Version {0} has been released. You are playing {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:238
+#: game/scripts/TesterServices.cs:257
 msgid "Version {0} ist erschienen. Du spielst {1}."
 msgstr "{0} sürümü yayımlandı. Şu anda {1} oynuyorsun."
 
 # maschinell vorübersetzt
 #. EN: “Install now” downloads the setup, closes the game and updates it. Your saves are kept.
-#: game/scripts/TesterServices.cs:249
+#: game/scripts/TesterServices.cs:268
 msgid "„Jetzt installieren“ lädt das Setup herunter, beendet das Spiel und aktualisiert es. Deine Spielstände bleiben erhalten."
 msgstr "“Şimdi kur” kurulum dosyasını indirir, oyunu kapatır ve günceller. Kayıtlarınız korunur."
 
 # maschinell vorübersetzt
 #. EN: You can download the new version from the download page. Your saves are kept.
-#: game/scripts/TesterServices.cs:250
+#: game/scripts/TesterServices.cs:269
 msgid "Die neue Version kannst du auf der Download-Seite herunterladen. Deine Spielstände bleiben erhalten."
 msgstr "Yeni sürümü indirme sayfasından indirebilirsiniz. Kayıtlarınız korunur."
 
 # maschinell vorübersetzt
 #. EN: Skip this version
-#: game/scripts/TesterServices.cs:258
+#: game/scripts/TesterServices.cs:277
 msgid "Diese Version überspringen"
 msgstr "Bu sürümü atla"
 
 # maschinell vorübersetzt
 #. EN: Install now
-#: game/scripts/TesterServices.cs:269
+#: game/scripts/TesterServices.cs:288
 msgid "Jetzt installieren"
 msgstr "Şimdi kur"
 
 # maschinell vorübersetzt
 #. EN: Open download page
-#: game/scripts/TesterServices.cs:275
+#: game/scripts/TesterServices.cs:294
 msgid "Download-Seite öffnen"
 msgstr "İndirme sayfasını aç"
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:320
+msgid "Die Download-Adresse gehört nicht zur offiziellen Testversion."
+msgstr "İndirme adresi resmi test sürümüne ait değil."
+
+# maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:323
+msgid "Prüfe die Signatur …"
+msgstr "İmza kontrol ediliyor …"
+
+# maschinell vorübersetzt
 #. EN: The download could not be started.
-#: game/scripts/TesterServices.cs:293
+#: game/scripts/TesterServices.cs:347
 msgid "Download konnte nicht gestartet werden."
 msgstr "İndirme başlatılamadı."
 
 # maschinell vorübersetzt
 #. EN: Downloading …
-#: game/scripts/TesterServices.cs:297
+#: game/scripts/TesterServices.cs:351
 msgid "Lade herunter …"
 msgstr "İndiriliyor …"
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:358
+msgid " Aus Sicherheitsgründen wird nichts automatisch installiert. Lade das Setup bitte selbst von der Download-Seite."
+msgstr " Güvenlik nedeniyle hiçbir şey otomatik kurulmaz. Lütfen kurulum dosyasını indirme sayfasından kendin indir."
+
+# maschinell vorübersetzt
 #. EN: Downloading … {0:0.0} of {1:0.0} MB
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:306
+#: game/scripts/TesterServices.cs:374
 msgid "Lade herunter … {0:0.0} von {1:0.0} MB"
 msgstr "İndiriliyor … {0:0.0} / {1:0.0} MB"
 
 # maschinell vorübersetzt
 #. EN: Download failed (HTTP {0}). You can also get the setup from the download page.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:317
+#: game/scripts/TesterServices.cs:385
 msgid "Download fehlgeschlagen (HTTP {0}). Du kannst das Setup auch von der Download-Seite laden."
 msgstr "İndirme başarısız (HTTP {0}). Kurulum dosyasını indirme sayfasından da alabilirsiniz."
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:394
+msgid "Die heruntergeladene Datei ist beschädigt oder verändert."
+msgstr "İndirilen dosya bozuk veya değiştirilmiş."
+
+# maschinell vorübersetzt
 #. EN: Starting the installation …
-#: game/scripts/TesterServices.cs:321
+#: game/scripts/TesterServices.cs:397
 msgid "Starte die Installation …"
 msgstr "Kurulum başlatılıyor …"
 
 # maschinell vorübersetzt
 #. EN: The setup could not be started. It is here: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:327
+#: game/scripts/TesterServices.cs:403
 msgid "Das Setup konnte nicht gestartet werden. Es liegt hier: {0}"
 msgstr "Kurulum başlatılamadı. Dosya burada: {0}"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:15
+msgid "Zwischen bewohnten Regionen entstehen Pfade von selbst. Der Statthalter baut Fahrwege und später Chausseen, wo viel Verkehr läuft, Tunnel durchs Gebirge, und Fähren oder Brücken, wo schmales Wasser das Land trennt. Waren gehen den billigsten Weg: über Land, per Fähre, über Brücken oder per Schiff (verladen wird nur in Siedlungen an der Küste, ein Hafen verlädt schneller). Ohne Weg kein Handel."
+msgstr "Yerleşik bölgeler arasında patikalar kendiliğinden oluşur. Vali, trafiğin yoğun olduğu yerlerde araba yolları ve sonra şoseler, dağların içinden tüneller, dar suyun karayı ayırdığı yerlerde feribotlar veya köprüler yapar. Mallar en ucuz yolu izler: karadan, feribotla, köprülerden veya gemiyle (yükleme yalnızca kıyı yerleşimlerinde yapılır, liman daha hızlı yükler). Yol yoksa ticaret de yok."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:23
+msgid "Wegenetz im eigenen Land"
+msgstr "Kendi ülkendeki yol ağı"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:24
+msgid "Pfade {0} · Fahrwege {1} · Chausseen {2} · Tunnel {3} · Fähren {4} · Brücken {5}"
+msgstr "Patikalar {0} · Araba yolları {1} · Şoseler {2} · Tüneller {3} · Feribotlar {4} · Köprüler {5}"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:25
+msgid "Gute Wege und Brücken stärken die Staatsaufgabe Infrastruktur (+{0:0} Punkte)."
+msgstr "İyi yollar ve köprüler altyapı devlet görevini güçlendirir (+{0:0} puan)."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:29
+msgid "Handelswege"
+msgstr "Ticaret yolları"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:31
+msgid "Noch keine Handelspartner (Handelsabkommen nötig) oder kein Weg zu ihnen."
+msgstr "Henüz ticaret ortağı yok (ticaret anlaşması gerekir) veya onlara giden yol yok."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:35
+msgid "Partner"
+msgstr "Ortak"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:35
+msgid "Weg"
+msgstr "Yol"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:35
+msgid "Reisetage"
+msgstr "Yolculuk günü"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:47
+msgid "Kein Weg zu: {0}. Wasser trennt uns, und keine Siedlung liegt dort am Meer. Eine Fähre oder Brücke würde helfen."
+msgstr "Şuraya yol yok: {0}. Aramızda su var ve oradaki hiçbir yerleşimimiz deniz kıyısında değil. Bir feribot veya köprü yardımcı olur."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:55
+msgid "{0} zwischen {1} und {2} · {3:0} % · fertig {4}"
+msgstr "{1} ile {2} arası {0} · %{3:0} · bitiş {4}"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:60
+msgid "Vorschläge des Statthalters"
+msgstr "Valinin önerileri"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:63
+msgid "Im Moment lohnt sich kein neuer Weg (oder es fehlen die Erkenntnisse Wegebau, Fährwesen, Brückenbau)."
+msgstr "Şu an yeni bir yol değmez (veya yol yapımı, feribotçuluk, köprü yapımı bilgileri eksik)."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:67
+msgid "Der Statthalter baut diese Wege selbst, sobald Geld und Baustoffe reichen. Mit „Bauen“ gibst du einen sofort in Auftrag."
+msgstr "Vali, para ve yapı malzemesi yettiğinde bu yolları kendisi yapar. “İnşa et” ile birini hemen sipariş edersin."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:68
+msgid "Der Statthalter ist abgeschaltet: Wege entstehen nur, wenn du sie in Auftrag gibst."
+msgstr "Vali kapalı: yollar yalnızca sen sipariş edersen yapılır."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:72
+msgid "{0} zwischen {1} und {2} · {3} · {4:0} Tage · Nutzen {5:0.0}"
+msgstr "{1} ile {2} arası {0} · {3} · {4:0} gün · fayda {5:0.0}"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:87
+msgid "Schiff"
+msgstr "Gemi"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:88 src/Worldfounders.Core/Simulation/Ways.cs:102 src/Worldfounders.Core/Simulation/Ways.cs:110
+msgid "Fähre"
+msgstr "Feribot"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:89
+msgid "Brücke"
+msgstr "Köprü"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:90
+msgid "Land"
+msgstr "Kara"
 
 # maschinell vorübersetzt
 #. EN: Or
@@ -6444,7 +6793,7 @@ msgstr "Hammaddeler"
 
 # maschinell vorübersetzt
 #. EN: Crafts & industry
-#: src/Worldfounders.Core/Simulation/Buildings.cs:130 src/Worldfounders.Core/Simulation/Entities.cs:193 src/Worldfounders.Core/Simulation/Research.cs:201
+#: src/Worldfounders.Core/Simulation/Buildings.cs:130 src/Worldfounders.Core/Simulation/Entities.cs:193 src/Worldfounders.Core/Simulation/Research.cs:215
 msgid "Handwerk & Industrie"
 msgstr "Zanaat ve sanayi"
 
@@ -7195,7 +7544,7 @@ msgstr "{1} kaynaklı {0:0} yerleşimci, orada {3} kurmak için {2} bölgesine t
 
 # maschinell vorübersetzt
 #. EN: Unknown region.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:187
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:187 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:490
 msgid "Unbekannte Region."
 msgstr "Bilinmeyen bölge."
 
@@ -7213,31 +7562,31 @@ msgstr "Yalnızca kara bölgeleri işaretlenebilir."
 
 # maschinell vorübersetzt
 #. EN: The region already belongs to you.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:191 src/Worldfounders.Core/Simulation/GameSession.cs:283
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:191 src/Worldfounders.Core/Simulation/GameSession.cs:285
 msgid "Die Region gehört bereits dir."
 msgstr "Bölge zaten size ait."
 
 # maschinell vorübersetzt
 #. EN: The region is unexplored.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:194 src/Worldfounders.Core/Simulation/GameSession.cs:282
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:194 src/Worldfounders.Core/Simulation/GameSession.cs:284
 msgid "Die Region ist unerforscht."
 msgstr "Bölge keşfedilmemiş."
 
 # maschinell vorübersetzt
 #. EN: The region belongs to another state.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:195 src/Worldfounders.Core/Simulation/GameSession.cs:283
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:195 src/Worldfounders.Core/Simulation/GameSession.cs:285
 msgid "Die Region gehört einem anderen Staat."
 msgstr "Bölge başka bir devlete ait."
 
 # maschinell vorübersetzt
 #. EN: Too hostile to life for a settlement.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:196 src/Worldfounders.Core/Simulation/GameSession.cs:286
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:196 src/Worldfounders.Core/Simulation/GameSession.cs:288
 msgid "Zu lebensfeindlich für eine Siedlung."
 msgstr "Yerleşim için yaşama fazla elverişsiz."
 
 # maschinell vorübersetzt
 #. EN: Unknown command.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:202 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:428 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:183 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:123 src/Worldfounders.Core/Simulation/GameSession.Society.cs:154 src/Worldfounders.Core/Simulation/GameSession.cs:250
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:202 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:429 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:183 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:123 src/Worldfounders.Core/Simulation/GameSession.Society.cs:154 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:728 src/Worldfounders.Core/Simulation/GameSession.cs:252
 msgid "Unbekannter Befehl."
 msgstr "Bilinmeyen komut."
 
@@ -7262,255 +7611,255 @@ msgstr "Vali kendi başına yerleşim kurmuyor (ekonomi penceresinden açın)."
 
 # maschinell vorübersetzt
 #. EN: unreliable
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:82
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:81
 msgid "unzuverlässig"
 msgstr "güvenilmez"
 
 # maschinell vorübersetzt
 #. EN: doubtful
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:83
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:82
 msgid "zweifelhaft"
 msgstr "şüpheli"
 
 # maschinell vorübersetzt
 #. EN: unrated
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:84
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:83
 msgid "unbeschrieben"
 msgstr "değerlendirilmemiş"
 
 # maschinell vorübersetzt
 #. EN: reliable
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:85
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:84
 msgid "verlässlich"
 msgstr "güvenilir"
 
 # maschinell vorübersetzt
 #. EN: highly respected
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:86
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:85
 msgid "hoch angesehen"
 msgstr "çok saygın"
 
 # maschinell vorübersetzt
 #. EN: Supply contract {0}: {1} delivered only {2:0} of {3:0} and pays a penalty of {4}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:138
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:139
 msgid "Liefervertrag {0}: {1} hat nur {2:0} von {3:0} geliefert und zahlt {4} Vertragsstrafe."
 msgstr "Tedarik sözleşmesi {0}: {1} {3:0} birimin yalnızca {2:0} birimini teslim etti ve {4} ceza ödüyor."
 
 # maschinell vorübersetzt
 #. EN: The supply contract for {0} between {1} and {2} has expired{3}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:148
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:149
 msgid "Liefervertrag über {0} zwischen {1} und {2} ist ausgelaufen{3}."
 msgstr "{1} ile {2} arasındaki {0} tedarik sözleşmesi sona erdi{3}."
 
 # maschinell vorübersetzt
 #. EN:  and was fulfilled
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:148
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:149
 msgid " und wurde erfüllt"
 msgstr " ve yerine getirildi"
 
 # maschinell vorübersetzt
 #. EN: {0} accepts the supply contract for {1:0} {2} a month.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:197
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:198
 msgid "{0} nimmt den Liefervertrag über {1:0} {2} im Monat an."
 msgstr "{0}, ayda {1:0} {2} tedarik sözleşmesini kabul ediyor."
 
 # maschinell vorübersetzt
 #. EN: {0} declines the supply contract for {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:198
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:199
 msgid "{0} lehnt den Liefervertrag über {1} ab."
 msgstr "{0}, {1} tedarik sözleşmesini reddediyor."
 
 # maschinell vorübersetzt
 #. EN: would like to buy {0:0} {1} a month from us
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:204
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:205
 msgid "möchte von uns {0:0} {1} im Monat kaufen"
 msgstr "bizden ayda {0:0} {1} satın almak istiyor"
 
 # maschinell vorübersetzt
 #. EN: offers to deliver {0:0} {1} a month to us
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:205
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:206
 msgid "bietet an, uns {0:0} {1} im Monat zu liefern"
 msgstr "bize ayda {0:0} {1} teslim etmeyi teklif ediyor"
 
 # maschinell vorübersetzt
 #. EN: {0} {1}, at {2:0.##} T per unit for {3} years (supply contract).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:206
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:207
 msgid "{0} {1}, zu {2:0.##} T je Einheit über {3} Jahre (Liefervertrag)."
 msgstr "{0} {1}, birim başına {2:0.##} T, {3} yıl boyunca (tedarik sözleşmesi)."
 
 # maschinell vorübersetzt
 #. EN: Supply contract with {0} concluded: {1:0} {2} a month at {3:0.##} T, {4} years.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:229
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:230
 msgid "Liefervertrag mit {0} geschlossen: {1:0} {2} im Monat zu {3:0.##} T, {4} Jahre."
 msgstr "{0} ile tedarik sözleşmesi yapıldı: ayda {1:0} {2}, {3:0.##} T, {4} yıl."
 
 # maschinell vorübersetzt
 #. EN: The loan between {0} and {1} has been repaid.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:259
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:260
 msgid "Das Darlehen zwischen {0} und {1} ist zurückgezahlt."
 msgstr "{0} ile {1} arasındaki kredi geri ödendi."
 
 # maschinell vorübersetzt
 #. EN: {0} asks for a loan of {1}, to be repaid in {2} monthly instalments at {3:0} % interest.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:281
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:282
 msgid "{0} bittet um ein Darlehen über {1}, zurückzuzahlen in {2} Monatsraten mit {3:0} % Zins."
 msgstr "{0}, {2} aylık taksitte %{3:0} faizle geri ödenecek {1} kredi istiyor."
 
 # maschinell vorübersetzt
 #. EN: Needs the insight “{0}”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:316 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:402 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:52 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:25 src/Worldfounders.Core/Simulation/GameSession.Society.cs:61 src/Worldfounders.Core/Simulation/GameSession.Society.cs:88 src/Worldfounders.Core/Simulation/GameSession.Society.cs:159
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:317 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:403 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:52 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:25 src/Worldfounders.Core/Simulation/GameSession.Society.cs:61 src/Worldfounders.Core/Simulation/GameSession.Society.cs:88 src/Worldfounders.Core/Simulation/GameSession.Society.cs:159 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:493
 msgid "Braucht die Erkenntnis „{0}“."
 msgstr "“{0}” bilgisi gerekir."
 
 # maschinell vorübersetzt
 #. EN: Needs a trade agreement first.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:318
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:319
 msgid "Braucht zuerst ein Handelsabkommen."
 msgstr "Önce bir ticaret anlaşması gerekir."
 
 # maschinell vorübersetzt
 #. EN: There is an embargo between the two states.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:319
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:320
 msgid "Zwischen beiden Staaten besteht ein Embargo."
 msgstr "İki devlet arasında ambargo var."
 
 # maschinell vorübersetzt
 #. EN: Geologist exchange with {0}: we know {1} more deposits.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:366
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:367
 msgid "Geologenaustausch mit {0}: Wir kennen {1} weitere Vorkommen."
 msgstr "{0} ile jeolog değişimi: {1} yatak daha biliyoruz."
 
 # maschinell vorübersetzt
 #. EN: Unknown state.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:399 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:415 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:418 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:172 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:180 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:66 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:99 src/Worldfounders.Core/Simulation/GameSession.cs:172
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:400 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:416 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:419 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:172 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:180 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:66 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:99 src/Worldfounders.Core/Simulation/GameSession.cs:172
 msgid "Unbekannter Staat."
 msgstr "Bilinmeyen devlet."
 
 # maschinell vorübersetzt
 #. EN: Needs a trade agreement (and no embargo).
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:400
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:401
 msgid "Braucht ein Handelsabkommen (und kein Embargo)."
 msgstr "Ticaret anlaşması gerekir (ve ambargo olmamalı)."
 
 # maschinell vorübersetzt
 #. EN: Unknown good.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:403
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:404
 msgid "Unbekanntes Gut."
 msgstr "Bilinmeyen mal."
 
 # maschinell vorübersetzt
 #. EN: Quantity must be between 1 and 5000 a month.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:404
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:405
 msgid "Menge muss zwischen 1 und 5000 im Monat liegen."
 msgstr "Miktar ayda 1 ile 5000 arasında olmalıdır."
 
 # maschinell vorübersetzt
 #. EN: Term must be between 6 and 120 months.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:405
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:406
 msgid "Laufzeit muss zwischen 6 und 120 Monaten liegen."
 msgstr "Süre 6 ile 120 ay arasında olmalıdır."
 
 # maschinell vorübersetzt
 #. EN: Can be offered again in {0} days.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:407
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:408
 msgid "Erst in {0} Tagen wieder anbieten."
 msgstr "{0} gün sonra yeniden teklif edilebilir."
 
 # maschinell vorübersetzt
 #. EN: This offer does not exist (any more).
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:411
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:412
 msgid "Dieses Angebot gibt es nicht (mehr)."
 msgstr "Bu teklif yok (artık)."
 
 # maschinell vorübersetzt
 #. EN: This contract does not exist.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:413
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:414
 msgid "Diesen Vertrag gibt es nicht."
 msgstr "Bu sözleşme yok."
 
 # maschinell vorübersetzt
 #. EN: That already applies.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:416 src/Worldfounders.Core/Simulation/GameSession.Society.cs:105
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:417 src/Worldfounders.Core/Simulation/GameSession.Society.cs:105
 msgid "Das gilt bereits."
 msgstr "Bu zaten geçerli."
 
 # maschinell vorübersetzt
 #. EN: A gift should be worth at least 10 thalers.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:419
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:420
 msgid "Ein Geschenk sollte mindestens 10 Taler wert sein."
 msgstr "Bir hediye en az 10 taler değerinde olmalı."
 
 # maschinell vorübersetzt
 #. EN: There is not that much money in the treasury.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:420 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:425
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:421 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:426
 msgid "So viel Geld ist nicht in der Kasse."
 msgstr "Hazinede bu kadar para yok."
 
 # maschinell vorübersetzt
 #. EN: This request does not exist (any more).
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:424
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:425
 msgid "Diese Bitte gibt es nicht (mehr)."
 msgstr "Bu talep yok (artık)."
 
 # maschinell vorübersetzt
 #. EN: Supply contract for {0} with {1} cancelled early.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:458
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:459
 msgid "Liefervertrag über {0} mit {1} vorzeitig gekündigt."
 msgstr "{1} ile {0} tedarik sözleşmesi erken feshedildi."
 
 # maschinell vorübersetzt
 #. EN: {0} cancels the supply contract for {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:459
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:460
 msgid "{0} kündigt den Liefervertrag über {1}."
 msgstr "{0}, {1} tedarik sözleşmesini feshediyor."
 
 # maschinell vorübersetzt
 #. EN: Embargo against {0}: no more trade between the two states.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:472
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:473
 msgid "Embargo gegen {0}: Kein Handel mehr zwischen beiden Staaten."
 msgstr "{0} ülkesine ambargo: iki devlet arasında artık ticaret yok."
 
 # maschinell vorübersetzt
 #. EN: {0} imposes an embargo on us: no more trade.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:473
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:474
 msgid "{0} verhängt ein Embargo gegen uns: Kein Handel mehr."
 msgstr "{0} bize ambargo uyguluyor: artık ticaret yok."
 
 # maschinell vorübersetzt
 #. EN: Embargo against {0} lifted.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:479
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:480
 msgid "Embargo gegen {0} aufgehoben."
 msgstr "{0} ülkesine ambargo kaldırıldı."
 
 # maschinell vorübersetzt
 #. EN: Gift of {0} to {1}: relations improve by {2:0} points.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:491
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:492
 msgid "Geschenk über {0} an {1}: Die Beziehung bessert sich um {2:0} Punkte."
 msgstr "{1} için {0} hediye: ilişkiler {2:0} puan iyileşiyor."
 
 # maschinell vorübersetzt
 #. EN: Loan of {0} granted to {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:501
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:502
 msgid "Darlehen über {0} an {1} gewährt."
 msgstr "{1} için {0} kredi verildi."
 
@@ -7748,7 +8097,7 @@ msgstr "Burada veya komşu illerde bilinen {0} yatağı yok."
 # maschinell vorübersetzt
 #. EN: Not enough supplies ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:76 src/Worldfounders.Core/Simulation/GameSession.cs:182 src/Worldfounders.Core/Simulation/GameSession.cs:290
+#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:76 src/Worldfounders.Core/Simulation/GameSession.cs:182 src/Worldfounders.Core/Simulation/GameSession.cs:292
 msgid "Nicht genug Vorräte ({0})."
 msgstr "Yetersiz erzak ({0})."
 
@@ -7794,6 +8143,7 @@ msgid "Dein Staat gehört schon zu einem Staatenbund."
 msgstr "Devletiniz zaten bir birliğe üye."
 
 # maschinell vorübersetzt
+#. EN: Name:
 #: src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:61 src/Worldfounders.Core/Simulation/GameSession.Society.cs:119 src/Worldfounders.Core/Simulation/GameSession.Society.cs:147
 msgid "Name: "
 msgstr "Ad: "
@@ -8461,6 +8811,85 @@ msgid "{0} tritt in die {1} ein. {2}"
 msgstr "{0}, {1} çağına giriyor. {2}"
 
 # maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:491
+msgid "Wege führen nur über Land."
+msgstr "Yollar yalnızca karadan geçer."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:496
+msgid "Eine Seite muss zum eigenen Land gehören, die andere zum eigenen Land oder zu einem Handelspartner."
+msgstr "Bir taraf kendi ülkene, diğeri kendi ülkene veya bir ticaret ortağına ait olmalıdır."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:497
+msgid "Hier wird schon gebaut."
+msgstr "Burada zaten inşaat var."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:500
+msgid "Hier trennt kein schmales Wasser die beiden Regionen."
+msgstr "Burada iki bölgeyi ayıran dar bir su yok."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:502
+msgid "Das Wasser ist hier zu breit für eine {0}."
+msgstr "Su burada şunun için fazla geniş: {0}."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:503
+msgid "Hier gibt es schon eine {0}."
+msgstr "Burada zaten var: {0}."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:506
+msgid "Die beiden Regionen grenzen nicht aneinander."
+msgstr "İki bölge birbirine komşu değil."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:511
+msgid "Hier gibt es schon einen Fahrweg."
+msgstr "Burada zaten bir araba yolu var."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:513
+msgid "Hier gibt es schon eine Chaussee."
+msgstr "Burada zaten bir şose var."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:513
+msgid "Erst einen Fahrweg bauen."
+msgstr "Önce bir araba yolu yap."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:515
+msgid "Hier gibt es schon einen Tunnel."
+msgstr "Burada zaten bir tünel var."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:516
+msgid "Tunnel lohnen nur im Gebirge."
+msgstr "Tüneller yalnızca dağlarda değer."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:547
+msgid "Baubeginn: {0} zwischen {1} und {2}."
+msgstr "İnşaat başladı: {1} ile {2} arası {0}."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:584
+msgid "{0} zwischen {1} und {2} ist fertig."
+msgstr "{1} ile {2} arası {0} tamamlandı."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:727
+msgid "Nicht genug Baustoffe, Holz, Werkzeug oder Taler."
+msgstr "Yeterli yapı malzemesi, odun, alet veya taler yok."
+
+# maschinell vorübersetzt
 #. EN: January
 #: src/Worldfounders.Core/Simulation/GameSession.cs:139
 msgid "Januar"
@@ -8676,82 +9105,82 @@ msgstr "Araştırma bütçesi 0 ile {0:P0} arasında olmalıdır."
 
 # maschinell vorübersetzt
 #. EN: Only land regions can be settled.
-#: src/Worldfounders.Core/Simulation/GameSession.cs:281
+#: src/Worldfounders.Core/Simulation/GameSession.cs:283
 msgid "Nur Landregionen können besiedelt werden."
 msgstr "Yalnızca kara bölgelerine yerleşilebilir."
 
 # maschinell vorübersetzt
 #. EN: Settling is already under way.
-#: src/Worldfounders.Core/Simulation/GameSession.cs:285
+#: src/Worldfounders.Core/Simulation/GameSession.cs:287
 msgid "Die Besiedlung läuft bereits."
 msgstr "Yerleşim zaten sürüyor."
 
 # maschinell vorübersetzt
 #. EN: Not reachable: at most one free region away over land or {0:0} km by sea from your own territory.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:287
+#: src/Worldfounders.Core/Simulation/GameSession.cs:289
 msgid "Nicht erreichbar: höchstens eine freie Region weit über Land oder {0:0} km Seeweg zu eigenem Gebiet."
 msgstr "Ulaşılamaz: topraklarınızdan karadan en fazla bir boş bölge veya denizden {0:0} km."
 
 # maschinell vorübersetzt
 #. EN: At most {0} settling(s) at the same time (every four settlements from the level “settlement” allow one more).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:289
+#: src/Worldfounders.Core/Simulation/GameSession.cs:291
 msgid "Höchstens {0} Besiedlung(en) gleichzeitig (je vier Siedlungen ab Stufe Siedlung erlauben eine weitere)."
 msgstr "Aynı anda en fazla {0} yerleşim (“yerleşim” seviyesinden itibaren her dört yerleşim bir tane daha sağlar)."
 
 # maschinell vorübersetzt
 #. EN: No settlement can spare {0:0} colonists (needs {1:0} inhabitants and must not already have colonists on the way).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:292
+#: src/Worldfounders.Core/Simulation/GameSession.cs:294
 msgid "Keine Siedlung kann {0:0} Kolonisten abgeben (braucht {1:0} Einwohner und darf nicht schon Kolonisten unterwegs haben)."
 msgstr "Hiçbir yerleşim {0:0} kolonist ayıramaz ({1:0} nüfus gerekir ve yolda kolonisti olmamalıdır)."
 
 # maschinell vorübersetzt
 #. EN: Settling of {0} cancelled; the colonists return home.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:435
+#: src/Worldfounders.Core/Simulation/GameSession.cs:437
 msgid "Besiedlung von {0} abgebrochen; die Kolonisten kehren heim."
 msgstr "{0} yerleşimi iptal edildi; kolonistler eve dönüyor."
 
 # maschinell vorübersetzt
 #. EN: {0}: construction of {1} cancelled, half of the goods come back.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:478
+#: src/Worldfounders.Core/Simulation/GameSession.cs:480
 msgid "{0}: Bau von {1} abgebrochen, die Hälfte der Güter kommt zurück."
 msgstr "{0}: {1} inşaatı iptal edildi, malların yarısı geri geliyor."
 
 # maschinell vorübersetzt
 #. EN: The settlers from {0} land in {1} and found {2}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:540
+#: src/Worldfounders.Core/Simulation/GameSession.cs:545
 msgid "Die Siedler von {0} landen in {1} und gründen {2}."
 msgstr "{0} yerleşimcileri {1} bölgesine çıkıyor ve {2} kuruyor."
 
 # maschinell vorübersetzt
 #. EN: {0} has been settled by {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:684
+#: src/Worldfounders.Core/Simulation/GameSession.cs:695
 msgid "{0} wurde von {1} besiedelt."
 msgstr "{0}, {1} tarafından iskân edildi."
 
 # maschinell vorübersetzt
 #. EN: {0} now belongs to {1}: outpost {2} founded.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:687
+#: src/Worldfounders.Core/Simulation/GameSession.cs:698
 msgid "{0} gehört jetzt zu {1}: Außenposten {2} gegründet."
 msgstr "{0} artık {1} devletine ait: {2} karakolu kuruldu."
 
 # maschinell vorübersetzt
 #. EN: {0} is now a {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:718
+#: src/Worldfounders.Core/Simulation/GameSession.cs:729
 msgid "{0} ist jetzt eine {1}."
 msgstr "{0} artık: {1}."
 
 # maschinell vorübersetzt
 #. EN: Scouts: the continent is fully explored.
-#: src/Worldfounders.Core/Simulation/GameSession.cs:844
+#: src/Worldfounders.Core/Simulation/GameSession.cs:855
 msgid "Kundschafter: Der Kontinent ist vollständig erkundet."
 msgstr "Keşifçiler: kıta tamamen keşfedildi."
 
@@ -9458,20 +9887,110 @@ msgid "Sektionen und Lehrbücher: Ärzte wissen, was sie behandeln (Sterblichkei
 msgstr "Diseksiyonlar ve ders kitapları: hekimler neyi tedavi ettiklerini bilir (ölüm −%7, salgınlar daha az öldürür)."
 
 # maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:188
+msgid "Wegebau"
+msgstr "Yol yapımı"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:189
+msgid "Gräben, Kies und Knüppeldämme: Fahrwege für Karren und Fuhrwerke zwischen den Siedlungen."
+msgstr "Hendekler, çakıl ve kütük yollar: yerleşimler arasında el arabaları ve yük arabaları için araba yolları."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:189
+msgid "Fahrwege (der Statthalter baut sie aus)"
+msgstr "Araba yolları (vali yapar)"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:190
+msgid "Fährwesen"
+msgstr "Feribotçuluk"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:191
+msgid "Fährboote, Seile und Anleger: Fähren über schmale Meerengen und Seen."
+msgstr "Feribot tekneleri, halatlar ve iskeleler: dar boğazlar ve göller üzerinden feribotlar."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:191
+msgid "Fähren über schmales Wasser"
+msgstr "Dar sular üzerinden feribotlar"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:192
+msgid "Brückenbau"
+msgstr "Köprü yapımı"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:193
+msgid "Joche aus Eichenstämmen: Holzbrücken über die schmalsten Meerengen und Seen."
+msgstr "Meşe gövdelerinden ayaklar: en dar boğazlar ve göller üzerinde ahşap köprüler."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:193
+msgid "Holzbrücken"
+msgstr "Ahşap köprüler"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:194
+msgid "Chausseebau"
+msgstr "Şose yapımı"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:195
+msgid "Gewölbte Steinbahnen mit Gräben und Meilensteinen: schnell und bei jedem Wetter befahrbar."
+msgstr "Hendekli ve mil taşlı kubbeli taş yollar: hızlı ve her havada kullanılabilir."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:195
+msgid "Chausseen"
+msgstr "Şoseler"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:196
+msgid "Steinbrückenbau"
+msgstr "Taş köprü yapımı"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:197
+msgid "Gemauerte Bögen auf Pfeilern: Steinbrücken auch über breitere Meerengen."
+msgstr "Ayaklar üzerinde örme kemerler: daha geniş boğazlarda bile taş köprüler."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:197
+msgid "Steinbrücken"
+msgstr "Taş köprüler"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:198
+msgid "Tunnelbau"
+msgstr "Tünel yapımı"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:199
+msgid "Vortrieb mit Schlägel, Eisen und Pulver: Tunnel unter Gebirgen hindurch."
+msgstr "Balyoz, demir ve barutla kazı: dağların altından tüneller."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:199
+msgid "Tunnel im Gebirge"
+msgstr "Dağlarda tüneller"
+
+# maschinell vorübersetzt
 #. EN: Agriculture & medicine
-#: src/Worldfounders.Core/Simulation/Research.cs:200
+#: src/Worldfounders.Core/Simulation/Research.cs:214
 msgid "Landwirtschaft & Medizin"
 msgstr "Tarım ve tıp"
 
 # maschinell vorübersetzt
 #. EN: Natural science
-#: src/Worldfounders.Core/Simulation/Research.cs:202
+#: src/Worldfounders.Core/Simulation/Research.cs:216
 msgid "Naturwissenschaft"
 msgstr "Doğa bilimleri"
 
 # maschinell vorübersetzt
 #. EN: Society & administration
-#: src/Worldfounders.Core/Simulation/Research.cs:203
+#: src/Worldfounders.Core/Simulation/Research.cs:217
 msgid "Gesellschaft & Verwaltung"
 msgstr "Toplum ve yönetim"
 
@@ -10238,3 +10757,98 @@ msgstr "Orta (yaklaşık 940 kara bölgesi)"
 #: src/Worldfounders.Core/Simulation/StartOptions.cs:79
 msgid "Welt {0}, {1}, Besiedlung {2}, Seuchen {3}, {4} NPC-Staaten"
 msgstr "Dünya {0}, {1}, yerleşim {2}, salgınlar {3}, {4} yapay zekâ devleti"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:92
+msgid "Pfad"
+msgstr "Patika"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:93 src/Worldfounders.Core/Simulation/Ways.cs:107
+msgid "Fahrweg"
+msgstr "Araba yolu"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:94 src/Worldfounders.Core/Simulation/Ways.cs:108
+msgid "Chaussee"
+msgstr "Şose"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:95
+msgid "kein Weg"
+msgstr "yol yok"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:100 src/Worldfounders.Core/Simulation/Ways.cs:111
+msgid "Holzbrücke"
+msgstr "Ahşap köprü"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:101 src/Worldfounders.Core/Simulation/Ways.cs:112
+msgid "Steinbrücke"
+msgstr "Taş köprü"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:109
+msgid "Tunnel"
+msgstr "Tünel"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:117
+msgid "über Land"
+msgstr "karadan"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:118
+msgid "Verladen aufs Schiff"
+msgstr "Gemiye yükleme"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:119
+msgid "per Schiff"
+msgstr "gemiyle"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:120
+msgid "Entladen"
+msgstr "Boşaltma"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:121
+msgid "per Fähre"
+msgstr "feribotla"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:122
+msgid "über die Brücke"
+msgstr "köprüden"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:85
+msgid "Die neue Version ist nicht signiert."
+msgstr "Yeni sürüm imzalı değil."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:86
+msgid "Die Signatur der neuen Version ist ungültig."
+msgstr "Yeni sürümün imzası geçersiz."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:87
+msgid "Das Setup fehlt in der signierten Prüfsummenliste."
+msgstr "Kurulum dosyası imzalı sağlama toplamı listesinde yok."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:88
+msgid "Prüfsummen von GitHub und Signatur stimmen nicht überein."
+msgstr "GitHub'daki sağlama toplamları ile imza uyuşmuyor."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:92
+msgid "Für die neue Version liegt keine Prüfsumme vor."
+msgstr "Yeni sürüm için sağlama toplamı yok."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:93
+msgid "Prüfsumme von GitHub"
+msgstr "GitHub'dan sağlama toplamı"

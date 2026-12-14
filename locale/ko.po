@@ -10,13 +10,13 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Test version
-#: game/scripts/BuildInfo.cs:35 game/scripts/Main.cs:1101 game/scripts/TesterServices.cs:75
+#: game/scripts/BuildInfo.cs:39 game/scripts/Main.cs:1213 game/scripts/TesterServices.cs:79
 msgid "Testversion"
 msgstr "테스트 버전"
 
 # maschinell vorübersetzt
 #. EN: Developer build
-#: game/scripts/BuildInfo.cs:36
+#: game/scripts/BuildInfo.cs:40
 msgid "Entwicklerversion"
 msgstr "개발 버전"
 
@@ -50,7 +50,7 @@ msgstr "레벨 {0}: {1} · {2:0}일 · 노동자 {3}명"
 
 # maschinell vorübersetzt
 #. EN: Build
-#: game/scripts/BuildWindow.cs:43
+#: game/scripts/BuildWindow.cs:43 game/scripts/TrafficTab.cs:74
 msgid "Bauen"
 msgstr "건설"
 
@@ -74,7 +74,7 @@ msgstr "총독이 꺼져 있습니다."
 
 # maschinell vorübersetzt
 #. EN: Close
-#: game/scripts/BuildWindow.cs:56 game/scripts/DiplomacyWindow.cs:155 game/scripts/EconomyWindow.cs:38 game/scripts/Feedback.cs:248 game/scripts/MainMenu.cs:658 game/scripts/ResearchWindow.cs:89 game/scripts/StateWindow.cs:47
+#: game/scripts/BuildWindow.cs:56 game/scripts/DiplomacyWindow.cs:155 game/scripts/EconomyWindow.cs:45 game/scripts/Feedback.cs:248 game/scripts/MainMenu.cs:722 game/scripts/ResearchWindow.cs:89 game/scripts/StateWindow.cs:47
 msgid "Schließen"
 msgstr "닫기"
 
@@ -103,6 +103,7 @@ msgid "Diplomatische Anfrage"
 msgstr "외교 요청"
 
 # maschinell vorübersetzt
+#. EN: Effect:
 #: game/scripts/DiplomacyWindow.cs:17 game/scripts/ResearchWindow.cs:95 game/scripts/StateWindow.cs:388 game/scripts/StateWindow.cs:410
 msgid "Wirkung: "
 msgstr "효과: "
@@ -116,13 +117,13 @@ msgstr "답하지 않으면 요청은 {0}일 후 만료됩니다(거절로 간�
 
 # maschinell vorübersetzt
 #. EN: Accept
-#: game/scripts/DiplomacyWindow.cs:19 game/scripts/DiplomacyWindow.cs:73 game/scripts/EconomyWindow.cs:297 game/scripts/StateWindow.cs:414
+#: game/scripts/DiplomacyWindow.cs:19 game/scripts/DiplomacyWindow.cs:73 game/scripts/EconomyWindow.cs:304 game/scripts/StateWindow.cs:414
 msgid "Annehmen"
 msgstr "수락"
 
 # maschinell vorübersetzt
 #. EN: Decline
-#: game/scripts/DiplomacyWindow.cs:22 game/scripts/DiplomacyWindow.cs:72 game/scripts/DiplomacyWindow.cs:81 game/scripts/DiplomacyWindow.cs:170 game/scripts/EconomyWindow.cs:296 game/scripts/GameUi.cs:495 game/scripts/StateWindow.cs:312
+#: game/scripts/DiplomacyWindow.cs:22 game/scripts/DiplomacyWindow.cs:72 game/scripts/DiplomacyWindow.cs:81 game/scripts/DiplomacyWindow.cs:170 game/scripts/EconomyWindow.cs:303 game/scripts/GameUi.cs:495 game/scripts/StateWindow.cs:312
 msgid "Ablehnen"
 msgstr "거절"
 
@@ -225,7 +226,7 @@ msgstr "아직 다른 국가를 발견하지 못했습니다. 국가는 자동�
 
 # maschinell vorübersetzt
 #. EN: Cancel treaty
-#: game/scripts/DiplomacyWindow.cs:115 game/scripts/EconomyWindow.cs:311
+#: game/scripts/DiplomacyWindow.cs:115 game/scripts/EconomyWindow.cs:318
 msgid "Kündigen"
 msgstr "조약 파기"
 
@@ -249,7 +250,7 @@ msgstr "아마 거절할 것입니다."
 
 # maschinell vorübersetzt
 #. EN: Offer
-#: game/scripts/DiplomacyWindow.cs:120 game/scripts/EconomyWindow.cs:339
+#: game/scripts/DiplomacyWindow.cs:120 game/scripts/EconomyWindow.cs:346
 msgid "Anbieten"
 msgstr "제안"
 
@@ -325,7 +326,7 @@ msgstr "전쟁과 그 밖의 조약(연맹, 조공)은 추후 추가됩니다. �
 
 # maschinell vorübersetzt
 #. EN: The game is paused while this window is open.
-#: game/scripts/DiplomacyWindow.cs:154 game/scripts/EconomyWindow.cs:37 game/scripts/StateWindow.cs:46
+#: game/scripts/DiplomacyWindow.cs:154 game/scripts/EconomyWindow.cs:44 game/scripts/StateWindow.cs:46
 msgid "Das Spiel ist pausiert, solange dieses Fenster offen ist."
 msgstr "이 창이 열려 있는 동안 게임이 일시 정지됩니다."
 
@@ -555,7 +556,7 @@ msgstr "창설"
 
 # maschinell vorübersetzt
 #. EN: Cancel
-#: game/scripts/DiplomacyWindow.cs:261 game/scripts/EmblemEditor.cs:101 game/scripts/Feedback.cs:211 game/scripts/MainMenu.cs:247 game/scripts/NameDialog.cs:40
+#: game/scripts/DiplomacyWindow.cs:261 game/scripts/EmblemEditor.cs:101 game/scripts/Feedback.cs:211 game/scripts/MainMenu.cs:309 game/scripts/NameDialog.cs:40
 msgid "Abbrechen"
 msgstr "취소"
 
@@ -597,591 +598,595 @@ msgid "Lieferverträge"
 msgstr "공급 계약"
 
 # maschinell vorübersetzt
+#: game/scripts/EconomyWindow.cs:34
+msgid "Verkehr"
+msgstr "교통"
+
+# maschinell vorübersetzt
 #. EN: Key figures
-#: game/scripts/EconomyWindow.cs:80
+#: game/scripts/EconomyWindow.cs:87
 msgid "Kennzahlen"
 msgstr "주요 지표"
 
 # maschinell vorübersetzt
 #. EN: Treasury
-#: game/scripts/EconomyWindow.cs:85
+#: game/scripts/EconomyWindow.cs:92
 msgid "Schatzkammer"
 msgstr "국고"
 
 # maschinell vorübersetzt
 #. EN: Annual balance
-#: game/scripts/EconomyWindow.cs:86
+#: game/scripts/EconomyWindow.cs:93
 msgid "Jahresbilanz"
 msgstr "연간 수지"
 
 # maschinell vorübersetzt
 #. EN: – (after the first month)
-#: game/scripts/EconomyWindow.cs:86 game/scripts/EconomyWindow.cs:90
+#: game/scripts/EconomyWindow.cs:93 game/scripts/EconomyWindow.cs:97
 msgid "– (nach dem ersten Monat)"
 msgstr "– (첫 달 이후)"
 
 # maschinell vorübersetzt
 #. EN: {0} / year
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:86
+#: game/scripts/EconomyWindow.cs:93
 msgid "{0} / Jahr"
 msgstr "{0} / 년"
 
 # maschinell vorübersetzt
 #. EN: Debt
-#: game/scripts/EconomyWindow.cs:87
+#: game/scripts/EconomyWindow.cs:94
 msgid "Schulden"
 msgstr "부채"
 
 # maschinell vorübersetzt
 #. EN: none
-#: game/scripts/EconomyWindow.cs:87 game/scripts/GameUi.cs:388 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
+#: game/scripts/EconomyWindow.cs:94 game/scripts/GameUi.cs:388 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
 msgid "keine"
 msgstr "없음"
 
 # maschinell vorübersetzt
 #. EN: {0}, interest {1} / month
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:87
+#: game/scripts/EconomyWindow.cs:94
 msgid "{0}, Zinsen {1} / Monat"
 msgstr "{0}, 이자 {1} / 월"
 
 # maschinell vorübersetzt
 #. EN: Inflation (previous year)
-#: game/scripts/EconomyWindow.cs:88
+#: game/scripts/EconomyWindow.cs:95
 msgid "Teuerung (Vorjahr)"
 msgstr "물가 상승률(전년)"
 
 # maschinell vorübersetzt
 #. EN: Inhabitants
-#: game/scripts/EconomyWindow.cs:89 game/scripts/StateWindow.cs:122 game/scripts/StateWindow.cs:166 game/scripts/StateWindow.cs:467
+#: game/scripts/EconomyWindow.cs:96 game/scripts/StateWindow.cs:122 game/scripts/StateWindow.cs:166 game/scripts/StateWindow.cs:467
 msgid "Einwohner"
 msgstr "주민"
 
 # maschinell vorübersetzt
 #. EN: {0:N0} in {1} settlements
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:89
+#: game/scripts/EconomyWindow.cs:96
 msgid "{0:N0} in {1} Siedlungen"
 msgstr "정착지 {1}곳에 {0:N0}명"
 
 # maschinell vorübersetzt
 #. EN: Supplies last
-#: game/scripts/EconomyWindow.cs:90
+#: game/scripts/EconomyWindow.cs:97
 msgid "Vorräte reichen"
 msgstr "비축 지속 기간"
 
 # maschinell vorübersetzt
 #. EN: {0:0} months
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:90
+#: game/scripts/EconomyWindow.cs:97
 msgid "{0:0} Monate"
 msgstr "{0:0}개월"
 
 # maschinell vorübersetzt
 #. EN: Cloth for clothing
-#: game/scripts/EconomyWindow.cs:91 src/Worldfounders.Core/Simulation/GameSession.Society.cs:397
+#: game/scripts/EconomyWindow.cs:98 src/Worldfounders.Core/Simulation/GameSession.Society.cs:397
 msgid "Tuch für Kleidung"
 msgstr "의복용 천"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % of demand covered
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:91
+#: game/scripts/EconomyWindow.cs:98
 msgid "{0:0} % des Bedarfs gedeckt"
 msgstr "수요의 {0:0} % 충족"
 
 # maschinell vorübersetzt
 #. EN: Contentment / order
-#: game/scripts/EconomyWindow.cs:92
+#: game/scripts/EconomyWindow.cs:99
 msgid "Zufriedenheit / Ordnung"
 msgstr "만족도 / 질서"
 
 # maschinell vorübersetzt
 #. EN: Salt · household goods · beer
-#: game/scripts/EconomyWindow.cs:93
+#: game/scripts/EconomyWindow.cs:100
 msgid "Salz · Hausrat · Bier"
 msgstr "소금 · 살림살이 · 맥주"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % · {1:0} % · {2:0} % covered
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:93
+#: game/scripts/EconomyWindow.cs:100
 msgid "{0:0} % · {1:0} % · {2:0} % gedeckt"
 msgstr "{0:0} % · {1:0} % · {2:0} % 충족"
 
 # maschinell vorübersetzt
 #. EN: Glass · paper
-#: game/scripts/EconomyWindow.cs:94
+#: game/scripts/EconomyWindow.cs:101
 msgid "Glas · Papier"
 msgstr "유리 · 종이"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % · {1:0} % covered
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:94
+#: game/scripts/EconomyWindow.cs:101
 msgid "{0:0} % · {1:0} % gedeckt"
 msgstr "{0:0} % · {1:0} % 충족"
 
 # maschinell vorübersetzt
 #. EN: GDP (year)
-#: game/scripts/EconomyWindow.cs:97
+#: game/scripts/EconomyWindow.cs:104
 msgid "BIP (Jahr)"
 msgstr "GDP(연간)"
 
 # maschinell vorübersetzt
 #. EN: Growth
-#: game/scripts/EconomyWindow.cs:98
+#: game/scripts/EconomyWindow.cs:105
 msgid "Wachstum"
 msgstr "성장률"
 
 # maschinell vorübersetzt
 #. EN: – (from the second year)
-#: game/scripts/EconomyWindow.cs:98
+#: game/scripts/EconomyWindow.cs:105
 msgid "– (ab dem zweiten Jahr)"
 msgstr "– (2년 차부터)"
 
 # maschinell vorübersetzt
 #. EN: Unemployment
-#: game/scripts/EconomyWindow.cs:99
+#: game/scripts/EconomyWindow.cs:106
 msgid "Arbeitslosigkeit"
 msgstr "실업률"
 
 # maschinell vorübersetzt
 #. EN: Debt ratio / credit rating
-#: game/scripts/EconomyWindow.cs:100
+#: game/scripts/EconomyWindow.cs:107
 msgid "Schuldenquote / Bonität"
 msgstr "부채 비율 / 신용도"
 
 # maschinell vorübersetzt
 #. EN: {0} of GDP / {1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:100
+#: game/scripts/EconomyWindow.cs:107
 msgid "{0} des BIP / {1}"
 msgstr "GDP 대비 {0} / {1}"
 
 # maschinell vorübersetzt
 #. EN: Around 1650 nobody knows economic indicators such as GDP, growth or unemployment yet. They are unlocked later through research ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:104
+#: game/scripts/EconomyWindow.cs:111
 msgid "Volkswirtschaftliche Kennzahlen wie BIP, Wachstum oder Arbeitslosigkeit kennt um 1650 noch niemand. Sie werden später über die Forschung ({0}) freigeschaltet."
 msgstr "1650년경에는 아직 아무도 GDP, 성장률, 실업률 같은 경제 지표를 모릅니다. 나중에 연구({0})를 통해 해금됩니다."
 
 # maschinell vorübersetzt
 #. EN: Tax rate
-#: game/scripts/EconomyWindow.cs:107
+#: game/scripts/EconomyWindow.cs:114
 msgid "Steuersatz"
 msgstr "세율"
 
 # maschinell vorübersetzt
 #. EN: {0:0} % levies on harvest, crafts and trade
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:110
+#: game/scripts/EconomyWindow.cs:117
 msgid "{0:0} % Abgaben auf Ernte, Handwerk und Handel"
 msgstr "수확, 수공업, 교역에 {0:0} % 공납"
 
 # maschinell vorübersetzt
 #. EN: Higher taxes fill the treasury but cost contentment (about 1.2 points per percentage point above 15 %).
-#: game/scripts/EconomyWindow.cs:116
+#: game/scripts/EconomyWindow.cs:123
 msgid "Höhere Steuern füllen die Kasse, kosten aber Zufriedenheit (je Prozentpunkt über 15 % etwa 1,2 Punkte)."
 msgstr "세금을 올리면 국고는 차지만 만족도가 떨어집니다(15 %를 넘는 1퍼센트포인트마다 약 1.2점)."
 
 # maschinell vorübersetzt
 #. EN: Budget last month
-#: game/scripts/EconomyWindow.cs:119
+#: game/scripts/EconomyWindow.cs:126
 msgid "Haushalt im letzten Monat"
 msgstr "지난달 재정"
 
 # maschinell vorübersetzt
 #. EN: Income
-#: game/scripts/EconomyWindow.cs:121
+#: game/scripts/EconomyWindow.cs:128
 msgid "Einnahmen"
 msgstr "수입"
 
 # maschinell vorübersetzt
 #. EN: Expenses
-#: game/scripts/EconomyWindow.cs:123
+#: game/scripts/EconomyWindow.cs:130
 msgid "Ausgaben"
 msgstr "지출"
 
 # maschinell vorübersetzt
 #. EN: Total
-#: game/scripts/EconomyWindow.cs:134 game/scripts/EconomyWindow.cs:136
+#: game/scripts/EconomyWindow.cs:141 game/scripts/EconomyWindow.cs:143
 msgid "Summe"
 msgstr "합계"
 
 # maschinell vorübersetzt
 #. EN: The storehouses automatically buy what falls below the minimum stock and sell what is far above it. Trade only happens with states you have a trade agreement with, at market price; purchases go first to where freight is cheapest (close, with harbours). There is no overseas market: what nobody sells cannot be bought. You only set the direction.
-#: game/scripts/EconomyWindow.cs:146
+#: game/scripts/EconomyWindow.cs:153
 msgid "Die Magazine kaufen automatisch ein, was unter den Mindestvorrat fällt, und verkaufen, was weit darüber liegt. Gehandelt wird nur mit Staaten, mit denen ihr ein Handelsabkommen habt, zum Marktpreis; gekauft wird zuerst dort, wo die Fracht am billigsten ist (nah, mit Häfen). Einen Markt in Übersee gibt es nicht: Was niemand verkauft, kann man nicht kaufen. Du legst nur die Richtung fest."
 msgstr "창고는 최소 재고 아래로 떨어진 것을 자동으로 사고, 크게 넘는 것은 팝니다. 교역은 교역 협정을 맺은 국가와만 시장 가격으로 이루어지며, 구매는 운임이 가장 싼 곳(가깝고 항구가 있는 곳)부터 합니다. 해외 시장은 없습니다. 아무도 팔지 않는 것은 살 수 없습니다. 당신은 방향만 정합니다."
 
 # maschinell vorübersetzt
 #. EN: Good
-#: game/scripts/EconomyWindow.cs:150 game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:157 game/scripts/EconomyWindow.cs:270
 msgid "Gut"
 msgstr "품목"
 
 # maschinell vorübersetzt
 #. EN: Stock
-#: game/scripts/EconomyWindow.cs:150
+#: game/scripts/EconomyWindow.cs:157
 msgid "Bestand"
 msgstr "재고"
 
 # maschinell vorübersetzt
 #. EN: Storage
-#: game/scripts/EconomyWindow.cs:150 game/scripts/ResearchWindow.cs:113
+#: game/scripts/EconomyWindow.cs:157 game/scripts/ResearchWindow.cs:113
 msgid "Lager"
 msgstr "보관량"
 
 # maschinell vorübersetzt
 #. EN: Minimum stock
-#: game/scripts/EconomyWindow.cs:150
+#: game/scripts/EconomyWindow.cs:157
 msgid "Mindestvorrat"
 msgstr "최소 재고"
 
 # maschinell vorübersetzt
 #. EN: Market price
-#: game/scripts/EconomyWindow.cs:150
+#: game/scripts/EconomyWindow.cs:157
 msgid "Marktpreis"
 msgstr "시장 가격"
 
 # maschinell vorübersetzt
 #. EN: Purchase
-#: game/scripts/EconomyWindow.cs:150 game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:157 game/scripts/EconomyWindow.cs:246
 msgid "Einkauf"
 msgstr "구매"
 
 # maschinell vorübersetzt
 #. EN: Sale
-#: game/scripts/EconomyWindow.cs:150 game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:157 game/scripts/EconomyWindow.cs:246
 msgid "Verkauf"
 msgstr "판매"
 
 # maschinell vorübersetzt
 #. EN: very high
-#: game/scripts/EconomyWindow.cs:152
+#: game/scripts/EconomyWindow.cs:159
 msgid "sehr hoch"
 msgstr "매우 높음"
 
 # maschinell vorübersetzt
 #. EN: Target: about {0:N0} units
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:163 game/scripts/EconomyWindow.cs:177
+#: game/scripts/EconomyWindow.cs:170 game/scripts/EconomyWindow.cs:184
 msgid "Ziel: etwa {0:N0} Einheiten"
 msgstr "목표: 약 {0:N0}단위"
 
 # maschinell vorübersetzt
 #. EN: Buy automatically when stock falls below the target
-#: game/scripts/EconomyWindow.cs:170
+#: game/scripts/EconomyWindow.cs:177
 msgid "Automatisch einkaufen, wenn der Vorrat unter das Ziel fällt"
 msgstr "재고가 목표 아래로 떨어지면 자동 구매"
 
 # maschinell vorübersetzt
 #. EN: Sell surpluses (more than twice the target) automatically
-#: game/scripts/EconomyWindow.cs:171
+#: game/scripts/EconomyWindow.cs:178
 msgid "Überschüsse (mehr als das Doppelte des Ziels) automatisch verkaufen"
 msgstr "잉여(목표의 2배 초과) 자동 판매"
 
 # maschinell vorübersetzt
 #. EN: ⚒ = processed goods from workshops. Per partner state and good at most {0:0} units a month (more with harbours and trade rights). Anything above the storage limit spoils; granaries and warehouses extend storage.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:180
+#: game/scripts/EconomyWindow.cs:187
 msgid "⚒ = verarbeitete Güter aus Werkstätten. Je Partnerstaat und Gut höchstens {0:0} Einheiten im Monat (mehr mit Häfen und Handelsrecht). Was über die Lagergrenze hinausgeht, verdirbt; Speicher erweitern die Lager."
 msgstr "⚒ = 작업장의 가공품. 상대국과 품목마다 월 최대 {0:0}단위(항구와 교역권이 있으면 더 많이). 보관 한도를 넘는 것은 상합니다. 곡물 창고와 창고가 보관량을 늘립니다."
 
 # maschinell vorübersetzt
 #. EN: Governor
-#: game/scripts/EconomyWindow.cs:187
+#: game/scripts/EconomyWindow.cs:194
 msgid "Statthalter"
 msgstr "총독"
 
 # maschinell vorübersetzt
 #. EN: The governor builds on his own whatever is lacking: estates when food is short, sawmills for building materials, smithies for tools, weaving mills for cloth, schools for research, mines on discovered deposits, breweries, coppersmiths, glassworks and paper mills as soon as the settlers ask for them. He keeps one month of expenses in the treasury. You can build yourself at any time.
-#: game/scripts/EconomyWindow.cs:188
+#: game/scripts/EconomyWindow.cs:195
 msgid "Der Statthalter baut selbstständig, was gerade fehlt: Gutshöfe bei knapper Nahrung, Sägemühlen für Baustoffe, Schmieden für Werkzeug, Webereien für Tuch, Schulen für die Forschung, Gruben auf entdeckten Vorkommen, Brauereien, Kupferschmieden, Glashütten und Papiermühlen, sobald die Siedler danach verlangen. Er hält einen Monat Ausgaben in der Kasse zurück. Du kannst jederzeit selbst bauen."
 msgstr "총독은 부족한 것을 스스로 건설합니다. 식량이 부족하면 농장, 건축 자재에는 제재소, 도구에는 대장간, 천에는 직조소, 연구에는 학교, 발견된 매장지에는 광산, 정착민이 원하면 양조장·구리 공방·유리 공방·제지소를 짓습니다. 국고에는 한 달 치 지출을 남겨 둡니다. 직접 건설은 언제든 할 수 있습니다."
 
 # maschinell vorübersetzt
 #. EN: Governor builds automatically
-#: game/scripts/EconomyWindow.cs:191
+#: game/scripts/EconomyWindow.cs:198
 msgid "Statthalter baut automatisch"
 msgstr "총독이 자동으로 건설"
 
 # maschinell vorübersetzt
 #. EN:    Focus:
-#: game/scripts/EconomyWindow.cs:198
+#: game/scripts/EconomyWindow.cs:205
 msgid "   Schwerpunkt:"
 msgstr "   중점:"
 
 # maschinell vorübersetzt
 #. EN: The focus also guides the scholars if you set no research goal.
-#: game/scripts/EconomyWindow.cs:199
+#: game/scripts/EconomyWindow.cs:206
 msgid "Der Schwerpunkt lenkt auch die Gelehrten, wenn du kein Forschungsziel vorgibst."
 msgstr "연구 목표를 정하지 않으면 중점이 학자들의 방향도 정합니다."
 
 # maschinell vorübersetzt
 #. EN: Settlers move into new land on their own
-#: game/scripts/EconomyWindow.cs:200
+#: game/scripts/EconomyWindow.cs:207
 msgid "Siedler ziehen selbstständig in neues Land"
 msgstr "정착민이 스스로 새 땅으로 이주"
 
 # maschinell vorübersetzt
 #. EN: Young people without land of their own gather in the settlements. Once a group is together, it moves to the best free region within reach and founds an outpost for the state there. On the map you can prefer regions, block them or wish for one; the pace depends on the land ordinance.
-#: game/scripts/EconomyWindow.cs:203
+#: game/scripts/EconomyWindow.cs:210
 msgid "Junge Leute ohne eigenes Land sammeln sich in den Siedlungen. Ist eine Gruppe beisammen, zieht sie in die beste erreichbare freie Region und gründet dort einen Außenposten für den Staat. Auf der Karte kannst du Regionen bevorzugen, sperren oder dir eine wünschen; das Tempo hängt an der Landordnung."
 msgstr "자기 땅이 없는 젊은이들이 정착지에 모입니다. 무리가 갖춰지면 닿을 수 있는 가장 좋은 빈 지역으로 옮겨 가 국가를 위한 전초기지를 세웁니다. 지도에서 지역을 선호·차단·희망할 수 있으며, 속도는 토지 법령에 따라 다릅니다."
 
 # maschinell vorübersetzt
 #. EN: Buildings in the settlements
-#: game/scripts/EconomyWindow.cs:208
+#: game/scripts/EconomyWindow.cs:215
 msgid "Bauten in den Siedlungen"
 msgstr "정착지의 건물"
 
 # maschinell vorübersetzt
 #. EN: Settlement
-#: game/scripts/EconomyWindow.cs:210 game/scripts/GameUi.cs:380 game/scripts/StateWindow.cs:467 src/Worldfounders.Core/Simulation/Entities.cs:124
+#: game/scripts/EconomyWindow.cs:217 game/scripts/GameUi.cs:380 game/scripts/StateWindow.cs:467 src/Worldfounders.Core/Simulation/Entities.cs:124
 msgid "Siedlung"
 msgstr "정착지"
 
 # maschinell vorübersetzt
 #. EN: Slots
-#: game/scripts/EconomyWindow.cs:210
+#: game/scripts/EconomyWindow.cs:217
 msgid "Plätze"
 msgstr "부지"
 
 # maschinell vorübersetzt
 #. EN: Buildings
-#: game/scripts/EconomyWindow.cs:210
+#: game/scripts/EconomyWindow.cs:217
 msgid "Bauten"
 msgstr "건물"
 
 # maschinell vorübersetzt
 #. EN: Under construction
-#: game/scripts/EconomyWindow.cs:210
+#: game/scripts/EconomyWindow.cs:217 game/scripts/TrafficTab.cs:53
 msgid "Im Bau"
 msgstr "건설 중"
 
 # maschinell vorübersetzt
 #. EN: (G) = commissioned by the governor. You expand single settlements via their panel on the map (“Expand …”).
-#: game/scripts/EconomyWindow.cs:223
+#: game/scripts/EconomyWindow.cs:230
 msgid "(S) = vom Statthalter in Auftrag gegeben. Einzelne Siedlungen baust du über ihr Feld auf der Karte aus („Ausbauen …“)."
 msgstr "(총) = 총독이 발주. 각 정착지는 지도의 패널(“확장…”)에서 확장합니다."
 
 # maschinell vorübersetzt
 #. EN: Last twelve months: bought for {0}, sold for {1}, trade balance {2}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:233
+#: game/scripts/EconomyWindow.cs:240
 msgid "Letzte zwölf Monate: eingekauft für {0}, verkauft für {1}, Handelsbilanz {2}."
 msgstr "최근 12개월: 구매 {0}, 판매 {1}, 무역 수지 {2}."
 
 # maschinell vorübersetzt
 #. EN: Trade partners (last twelve months)
-#: game/scripts/EconomyWindow.cs:237
+#: game/scripts/EconomyWindow.cs:244
 msgid "Handelspartner (letzte zwölf Monate)"
 msgstr "교역 상대(최근 12개월)"
 
 # maschinell vorübersetzt
 #. EN: State
-#: game/scripts/EconomyWindow.cs:239 game/scripts/GameUi.cs:210 game/scripts/GameUi.cs:594
+#: game/scripts/EconomyWindow.cs:246 game/scripts/GameUi.cs:210 game/scripts/GameUi.cs:594
 msgid "Staat"
 msgstr "국가"
 
 # maschinell vorübersetzt
 #. EN: Balance
-#: game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:246
 msgid "Bilanz"
 msgstr "수지"
 
 # maschinell vorübersetzt
 #. EN: Freight
-#: game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:246 game/scripts/TrafficTab.cs:35
 msgid "Fracht"
 msgstr "운임"
 
 # maschinell vorübersetzt
 #. EN: Duty
-#: game/scripts/EconomyWindow.cs:239
+#: game/scripts/EconomyWindow.cs:246
 msgid "Zoll"
 msgstr "관세"
 
 # maschinell vorübersetzt
 #. EN:  (dependent)
-#: game/scripts/EconomyWindow.cs:244
+#: game/scripts/EconomyWindow.cs:251
 msgid " (abhängig)"
 msgstr " (의존)"
 
 # maschinell vorübersetzt
-#. EN: Freight: share of the goods' value the buyer pays for transport (distance between capitals, harbours, trading posts). Duty: depends on the foreign trade law (protective tariffs 20 %, trade privileges 5 %); most-favoured-nation status and leagues remove it. “dependent”: more than half of the purchases come from this state.
-#: game/scripts/EconomyWindow.cs:252
-msgid "Fracht: Anteil am Warenwert, den der Käufer für den Transport zahlt (Entfernung der Hauptstädte, Häfen, Kontore). Zoll: richtet sich nach dem Gesetz Außenhandel (Schutzzölle 20 %, Handelsprivilegien 5 %); Meistbegünstigung und Staatenbund heben ihn auf. „abhängig“: mehr als die Hälfte der Einkäufe kommt von diesem Staat."
-msgstr "운임: 구매자가 운송비로 내는 상품 가치의 비율(수도 간 거리, 항구, 상관). 관세: 대외 교역법에 따름(보호 관세 20 %, 교역 특권 5 %). 최혜국 대우와 연맹이 이를 없앱니다. “의존”: 구매의 절반 이상이 이 국가에서 옵니다."
+#: game/scripts/EconomyWindow.cs:259
+msgid "Fracht: Anteil am Warenwert, den der Käufer für den Transport zahlt (billigster Weg über Land, Fähre, Brücke oder Schiff; Häfen, Kontore; siehe Verkehr). Zoll: richtet sich nach dem Gesetz Außenhandel (Schutzzölle 20 %, Handelsprivilegien 5 %); Meistbegünstigung und Staatenbund heben ihn auf. „abhängig“: mehr als die Hälfte der Einkäufe kommt von diesem Staat."
+msgstr "운임: 구매자가 운송을 위해 지불하는 상품 가치의 비율(육로, 나룻배, 다리, 선박 중 가장 싼 경로. 항구, 상관. \"교통\" 참조). 관세: 대외 무역법에 따라 달라짐(보호 관세 20 %, 무역 특권 5 %). 최혜국 대우와 연맹이 관세를 없앰. \"의존\": 구매의 절반 이상이 이 국가에서 옴."
 
 # maschinell vorübersetzt
 #. EN: No deals yet. As soon as a stock falls below its target or a surplus builds up, the storehouses trade automatically (always on the first of the month).
-#: game/scripts/EconomyWindow.cs:259
+#: game/scripts/EconomyWindow.cs:266
 msgid "Noch keine Geschäfte. Sobald ein Vorrat unter das Ziel fällt oder ein Überschuss entsteht, handeln die Magazine automatisch (immer zum Monatsersten)."
 msgstr "아직 거래가 없습니다. 재고가 목표 아래로 떨어지거나 잉여가 쌓이면 창고가 자동으로 거래합니다(항상 매달 1일)."
 
 # maschinell vorübersetzt
 #. EN: Date
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Datum"
 msgstr "날짜"
 
 # maschinell vorübersetzt
 #. EN: Deal
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Geschäft"
 msgstr "거래"
 
 # maschinell vorübersetzt
 #. EN: Quantity
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Menge"
 msgstr "수량"
 
 # maschinell vorübersetzt
 #. EN: Price
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Preis"
 msgstr "가격"
 
 # maschinell vorübersetzt
 #. EN: Value
-#: game/scripts/EconomyWindow.cs:263
+#: game/scripts/EconomyWindow.cs:270
 msgid "Wert"
 msgstr "금액"
 
 # maschinell vorübersetzt
 #. EN: Purchase from {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:270
+#: game/scripts/EconomyWindow.cs:277
 msgid "Einkauf bei {0}"
 msgstr "{0}에서 구매"
 
 # maschinell vorübersetzt
 #. EN: Sale to {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:270
+#: game/scripts/EconomyWindow.cs:277
 msgid "Verkauf an {0}"
 msgstr "{0}에 판매"
 
 # maschinell vorübersetzt
 #. EN: Why? Purchase: stock below the minimum. Sale: stock above twice the target. Partners: only states with a trade agreement.
-#: game/scripts/EconomyWindow.cs:277
+#: game/scripts/EconomyWindow.cs:284
 msgid "Warum? Einkauf: Vorrat unter dem Mindestvorrat. Verkauf: Vorrat über dem Doppelten. Partner: nur Staaten mit Handelsabkommen."
 msgstr "이유: 구매는 재고가 최소 아래일 때, 판매는 목표의 2배를 넘을 때. 상대: 교역 협정이 있는 국가만."
 
 # maschinell vorübersetzt
 #. EN: Supply contracts commit one state to deliver a fixed quantity to another every month at a fixed price, over several years. They are fulfilled before the month's free trade. Whoever delivers less pays a penalty and loses reputation. NPC states offer them on their own when they lack something permanently or have surpluses.
-#: game/scripts/EconomyWindow.cs:284
+#: game/scripts/EconomyWindow.cs:291
 msgid "Lieferverträge legen fest, dass ein Staat dem anderen jeden Monat eine feste Menge zu einem festen Preis liefert, über mehrere Jahre. Sie werden vor dem freien Handel des Monats erfüllt. Wer weniger liefert, zahlt eine Vertragsstrafe und verliert Ansehen. NPC-Staaten bieten sie von sich aus an, wenn ihnen etwas dauerhaft fehlt oder sie Überschüsse haben."
 msgstr "공급 계약은 한 국가가 다른 국가에 여러 해 동안 매달 정해진 양을 고정 가격으로 납품하도록 약속하는 것입니다. 그달의 자유 교역보다 먼저 이행됩니다. 덜 납품하면 위약금을 내고 평판을 잃습니다. NPC 국가는 무언가가 계속 부족하거나 남을 때 스스로 제안합니다."
 
 # maschinell vorübersetzt
 #. EN: Offers to us
-#: game/scripts/EconomyWindow.cs:289
+#: game/scripts/EconomyWindow.cs:296
 msgid "Angebote an uns"
 msgstr "우리에게 온 제안"
 
 # maschinell vorübersetzt
 #. EN: {0}: {1} {2:N0} {3} a month at {4:0.##} T (market {5:0.##} T), {6} years · {7} days left
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:293
+#: game/scripts/EconomyWindow.cs:300
 msgid "{0}: {1} {2:N0} {3} im Monat zu {4:0.##} T (Markt {5:0.##} T), {6} Jahre · noch {7} Tage"
 msgstr "{0}: {1} {2:N0} {3}/월, 단가 {4:0.##} T(시장 {5:0.##} T), {6}년 · {7}일 남음"
 
 # maschinell vorübersetzt
 #. EN: we deliver
-#: game/scripts/EconomyWindow.cs:293 game/scripts/EconomyWindow.cs:325
+#: game/scripts/EconomyWindow.cs:300 game/scripts/EconomyWindow.cs:332
 msgid "wir liefern"
 msgstr "우리가 납품"
 
 # maschinell vorübersetzt
 #. EN: we receive
-#: game/scripts/EconomyWindow.cs:293
+#: game/scripts/EconomyWindow.cs:300
 msgid "wir bekommen"
 msgstr "우리가 수령"
 
 # maschinell vorübersetzt
 #. EN: Running contracts
-#: game/scripts/EconomyWindow.cs:302
+#: game/scripts/EconomyWindow.cs:309
 msgid "Laufende Verträge"
 msgstr "진행 중인 계약"
 
 # maschinell vorübersetzt
 #. EN: None.
-#: game/scripts/EconomyWindow.cs:304
+#: game/scripts/EconomyWindow.cs:311
 msgid "Keine."
 msgstr "없음."
 
 # maschinell vorübersetzt
 #. EN: {0} {1}: {2:N0} {3} a month at {4:0.##} T · {5} months left · last delivered {6:N0}{7}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid "{0} {1}: {2:N0} {3} im Monat zu {4:0.##} T · noch {5} Monate · zuletzt geliefert {6:N0}{7}"
 msgstr "{0} {1}: {2:N0} {3}/월, 단가 {4:0.##} T · {5}개월 남음 · 최근 납품 {6:N0}{7}"
 
 # maschinell vorübersetzt
 #. EN: To
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid "An"
 msgstr "납품처"
 
 # maschinell vorübersetzt
 #. EN: From
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid "Von"
 msgstr "공급처"
 
 # maschinell vorübersetzt
 #. EN:  · {0}× short
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:309
+#: game/scripts/EconomyWindow.cs:316
 msgid " · {0}× zu wenig"
 msgstr " · 부족 {0}회"
 
 # maschinell vorübersetzt
 #. EN: Cancelling early costs reputation and worsens relations.
-#: game/scripts/EconomyWindow.cs:311
+#: game/scripts/EconomyWindow.cs:318
 msgid "Vorzeitig kündigen kostet Ansehen und verschlechtert die Beziehung."
 msgstr "기한 전에 파기하면 평판이 떨어지고 관계가 나빠집니다."
 
 # maschinell vorübersetzt
 #. EN: Offer contract
-#: game/scripts/EconomyWindow.cs:315
+#: game/scripts/EconomyWindow.cs:322
 msgid "Vertrag anbieten"
 msgstr "계약 제안"
 
 # maschinell vorübersetzt
 #. EN: Only possible with a trade agreement (Diplomacy).
-#: game/scripts/EconomyWindow.cs:319
+#: game/scripts/EconomyWindow.cs:326
 msgid "Erst mit einem Handelsabkommen möglich (Diplomatie)."
 msgstr "교역 협정이 있을 때만 가능합니다(외교)."
 
 # maschinell vorübersetzt
 #. EN: we buy
-#: game/scripts/EconomyWindow.cs:326
+#: game/scripts/EconomyWindow.cs:333
 msgid "wir kaufen"
 msgstr "우리가 구매"
 
 # maschinell vorübersetzt
 #. EN: /month
-#: game/scripts/EconomyWindow.cs:329
+#: game/scripts/EconomyWindow.cs:336
 msgid "/Monat"
 msgstr "/월"
 
 # maschinell vorübersetzt
 #. EN: Price: market price {0:0.##} T per unit, term {1} years. NPC states answer at once.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/EconomyWindow.cs:334
+#: game/scripts/EconomyWindow.cs:341
 msgid "Preis: Marktpreis {0:0.##} T je Einheit, Laufzeit {1} Jahre. NPC-Staaten antworten sofort."
 msgstr "가격: 시장 가격 단위당 {0:0.##} T, 기간 {1}년. NPC 국가는 즉시 답합니다."
 
 # maschinell vorübersetzt
 #. EN: Offer sent; the answer will appear in the messages.
-#: game/scripts/EconomyWindow.cs:343
+#: game/scripts/EconomyWindow.cs:350
 msgid "Angebot geschickt, die Antwort steht in den Meldungen."
 msgstr "제안을 보냈습니다. 답변은 메시지에 표시됩니다."
 
@@ -1193,7 +1198,7 @@ msgstr "문장 / 로고"
 
 # maschinell vorübersetzt
 #. EN: Default
-#: game/scripts/EmblemEditor.cs:60 game/scripts/MainMenu.cs:606
+#: game/scripts/EmblemEditor.cs:60 game/scripts/MainMenu.cs:670
 msgid "Standard"
 msgstr "기본"
 
@@ -1283,7 +1288,7 @@ msgstr "이미지 선택…"
 
 # maschinell vorübersetzt
 #. EN: Apply
-#: game/scripts/EmblemEditor.cs:100 game/scripts/MainMenu.cs:596 game/scripts/NameDialog.cs:18
+#: game/scripts/EmblemEditor.cs:100 game/scripts/MainMenu.cs:660 game/scripts/NameDialog.cs:18
 msgid "Übernehmen"
 msgstr "적용"
 
@@ -1549,7 +1554,7 @@ msgstr "조작"
 
 # maschinell vorübersetzt
 #. EN: Graphics
-#: game/scripts/Feedback.cs:150
+#: game/scripts/Feedback.cs:150 game/scripts/MainMenu.cs:811
 msgid "Grafik"
 msgstr "그래픽"
 
@@ -1630,7 +1635,7 @@ msgstr "{0} · 자동으로 전송되는 것은 없습니다."
 # maschinell vorübersetzt
 #. EN: Saving failed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Feedback.cs:226 game/scripts/Main.cs:767 game/scripts/MainMenu.cs:413
+#: game/scripts/Feedback.cs:226 game/scripts/Main.cs:832 game/scripts/MainMenu.cs:475
 msgid "Speichern fehlgeschlagen: {0}"
 msgstr "저장 실패: {0}"
 
@@ -1660,7 +1665,7 @@ msgstr "GitHub에 보고"
 
 # maschinell vorübersetzt
 #. EN: Open folder
-#: game/scripts/Feedback.cs:245 game/scripts/MainMenu.cs:382 game/scripts/MainMenu.cs:427
+#: game/scripts/Feedback.cs:245 game/scripts/MainMenu.cs:444 game/scripts/MainMenu.cs:489
 msgid "Ordner öffnen"
 msgstr "폴더 열기"
 
@@ -2301,7 +2306,7 @@ msgstr "집계: {0}. 투표는 {1}일 후 끝나며, 투표하지 않으면 기�
 
 # maschinell vorübersetzt
 #. EN: Later
-#: game/scripts/GameUi.cs:510 game/scripts/MainMenu.cs:264 game/scripts/TesterServices.cs:257
+#: game/scripts/GameUi.cs:510 game/scripts/MainMenu.cs:326 game/scripts/TesterServices.cs:276
 msgid "Später"
 msgstr "나중에"
 
@@ -3117,16 +3122,18 @@ msgstr "정착민들이 미지의 세계에 도착했습니다. 국가와 첫 �
 
 # maschinell vorübersetzt
 #. EN: Choose landing site
-#: game/scripts/GameUi.cs:1007 game/scripts/Main.cs:1131
+#: game/scripts/GameUi.cs:1007 game/scripts/Main.cs:1257
 msgid "Landeplatz wählen"
 msgstr "상륙 지점 선택"
 
 # maschinell vorübersetzt
+#. EN: State name:
 #: game/scripts/GameUi.cs:1013 src/Worldfounders.Core/Simulation/GameSession.cs:166
 msgid "Staatsname: "
 msgstr "국가 이름: "
 
 # maschinell vorübersetzt
+#. EN: Settlement name:
 #: game/scripts/GameUi.cs:1014 src/Worldfounders.Core/Simulation/GameSession.cs:167 src/Worldfounders.Core/Simulation/GameSession.cs:198
 msgid "Siedlungsname: "
 msgstr "정착지 이름: "
@@ -3181,7 +3188,7 @@ msgstr "메인 메뉴로 돌아가기"
 
 # maschinell vorübersetzt
 #. EN: WORLDFOUNDERS
-#: game/scripts/Hud.cs:46 game/scripts/MainMenu.cs:135 game/scripts/MainMenu.cs:672
+#: game/scripts/Hud.cs:46 game/scripts/MainMenu.cs:175 game/scripts/MainMenu.cs:780
 msgid "WORLDFOUNDERS"
 msgstr "WORLDFOUNDERS"
 
@@ -3199,7 +3206,7 @@ msgstr "생성"
 
 # maschinell vorübersetzt
 #. EN: Random
-#: game/scripts/Hud.cs:58 game/scripts/MainMenu.cs:283
+#: game/scripts/Hud.cs:58 game/scripts/MainMenu.cs:345
 msgid "Zufall"
 msgstr "무작위"
 
@@ -3211,7 +3218,7 @@ msgstr "새 무작위 시드"
 
 # maschinell vorübersetzt
 #. EN: Map mode
-#: game/scripts/Hud.cs:78 game/scripts/MainMenu.cs:586
+#: game/scripts/Hud.cs:78 game/scripts/MainMenu.cs:650
 msgid "Kartenmodus"
 msgstr "지도 모드"
 
@@ -3252,6 +3259,7 @@ msgid "Klick: Provinz wählen · Ziehen: drehen · Mausrad/Q/E: Zoom · WASD: dr
 msgstr "클릭: 지방 선택 · 드래그: 회전 · 마우스 휠/Q/E: 확대·축소 · WASD: 회전 · L: 햇빛 · N: 사건 · F12: 스크린샷"
 
 # maschinell vorübersetzt
+#. EN: Seed:
 #: game/scripts/Hud.cs:122
 msgid "Seed: "
 msgstr "시드: "
@@ -3382,50 +3390,50 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: ROBKAS PLAYABLE STUDIO
-#: game/scripts/Intro.cs:68
+#: game/scripts/Intro.cs:77
 msgid "ROBKAS PLAYABLE STUDIO"
 msgstr "ROBKAS PLAYABLE STUDIO"
 
 # maschinell vorübersetzt
 #. EN: presents
-#: game/scripts/Intro.cs:69
+#: game/scripts/Intro.cs:78
 msgid "präsentiert"
 msgstr "제공"
 
 # maschinell vorübersetzt
 #. EN: in cooperation with
-#: game/scripts/Intro.cs:74
+#: game/scripts/Intro.cs:83
 msgid "in Zusammenarbeit mit"
 msgstr "협력"
 
 # maschinell vorübersetzt
 #. EN: Hier Juckelts
-#: game/scripts/Intro.cs:98
+#: game/scripts/Intro.cs:107
 msgid "Hier Juckelts"
 msgstr "Hier Juckelts"
 
 # maschinell vorübersetzt
 #. EN: Made with
-#: game/scripts/Intro.cs:104
+#: game/scripts/Intro.cs:113
 msgid "Erstellt mit"
 msgstr "제작 엔진"
 
 # maschinell vorübersetzt
 #. EN: GODOT ENGINE
-#: game/scripts/Intro.cs:108
+#: game/scripts/Intro.cs:117
 msgid "GODOT ENGINE"
 msgstr "GODOT ENGINE"
 
 # maschinell vorübersetzt
 #. EN: Godot Engine {0} · C# / .NET {1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Intro.cs:109
+#: game/scripts/Intro.cs:118
 msgid "Godot Engine {0} · C# / .NET {1}"
 msgstr "Godot Engine {0} · C# / .NET {1}"
 
 # maschinell vorübersetzt
 #. EN: Key or click: skip
-#: game/scripts/Intro.cs:111
+#: game/scripts/Intro.cs:120
 msgid "Taste oder Klick: überspringen"
 msgstr "키 또는 클릭: 건너뛰기"
 
@@ -3550,123 +3558,133 @@ msgstr "세계를 생성할 수 없습니다: {0}"
 # maschinell vorübersetzt
 #. EN: Saved as “{0}”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:120 game/scripts/MainMenu.cs:411
+#: game/scripts/Main.cs:124 game/scripts/MainMenu.cs:473
 msgid "Gespeichert als „{0}“."
 msgstr "“{0}”(으)로 저장했습니다."
 
 # maschinell vorübersetzt
 #. EN: Saved game
-#: game/scripts/Main.cs:122 game/scripts/MainMenu.cs:388 game/scripts/SaveStore.cs:88
+#: game/scripts/Main.cs:126 game/scripts/MainMenu.cs:450 game/scripts/SaveStore.cs:88
 msgid "Spielstand"
 msgstr "저장된 게임"
 
 # maschinell vorübersetzt
 #. EN: A new world is being mapped
-#: game/scripts/Main.cs:218 game/scripts/Main.cs:224
+#: game/scripts/Main.cs:222 game/scripts/Main.cs:228
 msgid "Eine neue Welt wird kartiert"
 msgstr "새로운 세계의 지도를 그리고 있습니다"
 
 # maschinell vorübersetzt
 #. EN: System {0} with {1} worlds. Home world {2}: {3} land regions, {4} of them on the coast.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:240
+#: game/scripts/Main.cs:244
 msgid "System {0} mit {1} Welten. Heimatwelt {2}: {3} Landregionen, davon {4} an der Küste."
 msgstr "항성계 {0}, 세계 {1}개. 고향 세계 {2}: 육지 지역 {3}개, 그중 해안 {4}개."
 
 # maschinell vorübersetzt
 #. EN: Generating {0} …
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:311
+#: game/scripts/Main.cs:316
 msgid "Erzeuge {0} …"
 msgstr "{0} 생성 중…"
 
 # maschinell vorübersetzt
 #. EN: unknown error
-#: game/scripts/Main.cs:336
+#: game/scripts/Main.cs:341
 msgid "unbekannter Fehler"
 msgstr "알 수 없는 오류"
 
 # maschinell vorübersetzt
 #. EN: Click: select · Drag: rotate · Mouse wheel/Q/E: zoom · Space: pause · +/−: speed · F5/F9: save/load · Print/F10: screenshot
-#: game/scripts/Main.cs:352
+#: game/scripts/Main.cs:357
 msgid "Klick: auswählen · Ziehen: drehen · Mausrad/Q/E: Zoom · Leertaste: Pause · +/−: Tempo · F5/F9: Speichern/Laden · Druck/F10: Bildschirmfoto"
 msgstr "클릭: 선택 · 드래그: 회전 · 마우스 휠/Q/E: 확대·축소 · Space: 일시 정지 · +/−: 속도 · F5/F9: 저장/불러오기 · Print/F10: 스크린샷"
 
 # maschinell vorübersetzt
 #. EN: Screenshot saved: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:402
+#: game/scripts/Main.cs:407
 msgid "Bildschirmfoto gespeichert: {0}"
 msgstr "스크린샷 저장됨: {0}"
 
 # maschinell vorübersetzt
+#: game/scripts/Main.cs:440
+msgid "Tag und Nacht aus: Licht folgt der Kamera"
+msgstr "낮과 밤 끔: 빛이 카메라를 따라감"
+
+# maschinell vorübersetzt
+#: game/scripts/Main.cs:440
+msgid "Tag und Nacht an"
+msgstr "낮과 밤 켬"
+
+# maschinell vorübersetzt
 #. EN: Game loaded.
-#: game/scripts/Main.cs:565
+#: game/scripts/Main.cs:628
 msgid "Spielstand geladen."
 msgstr "게임을 불러왔습니다."
 
 # maschinell vorübersetzt
 #. EN: Loading failed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:571
+#: game/scripts/Main.cs:634
 msgid "Laden fehlgeschlagen: {0}"
 msgstr "불러오기 실패: {0}"
 
 # maschinell vorübersetzt
 #. EN: Choose a coastal province marked in yellow for the landing · Enter: accept suggestion
-#: game/scripts/Main.cs:591
+#: game/scripts/Main.cs:654
 msgid "Wähle eine gelb markierte Küstenprovinz für die Landung · Enter: Vorschlag übernehmen"
 msgstr "상륙할 곳으로 노랗게 표시된 해안 지방을 고르세요 · Enter: 추천 수락"
 
 # maschinell vorübersetzt
 #. EN:  · Enter: accept suggestion
-#: game/scripts/Main.cs:609
+#: game/scripts/Main.cs:672
 msgid " · Enter: Vorschlag übernehmen"
 msgstr " · Enter: 추천 수락"
 
 # maschinell vorübersetzt
 #. EN: Saved automatically ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:754
+#: game/scripts/Main.cs:819
 msgid "Automatisch gespeichert ({0})."
 msgstr "자동 저장됨({0})."
 
 # maschinell vorübersetzt
 #. EN: Quicksaved ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:765
+#: game/scripts/Main.cs:830
 msgid "Schnell gespeichert ({0})."
 msgstr "빠른 저장됨({0})."
 
 # maschinell vorübersetzt
 #. EN: No quicksave available (F5 saves).
-#: game/scripts/Main.cs:775
+#: game/scripts/Main.cs:840
 msgid "Kein Schnellspeicherstand vorhanden (F5 speichert)."
 msgstr "빠른 저장 파일이 없습니다(F5로 저장)."
 
 # maschinell vorübersetzt
 #. EN: Loading saved game
-#: game/scripts/Main.cs:793 game/scripts/Main.cs:800
+#: game/scripts/Main.cs:858 game/scripts/Main.cs:865
 msgid "Spielstand wird geladen"
 msgstr "저장된 게임 불러오는 중"
 
 # maschinell vorübersetzt
 #. EN: Seed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:820
+#: game/scripts/Main.cs:885
 msgid "Seed: {0}"
 msgstr "시드: {0}"
 
 # maschinell vorübersetzt
 #. EN: Phase: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:820
+#: game/scripts/Main.cs:885
 msgid "Phase: {0}"
 msgstr "단계: {0}"
 
 # maschinell vorübersetzt
 #. EN: Worldfounders closed unexpectedly last time.\nWhat did you do just before?\n\n
-#: game/scripts/Main.cs:852
+#: game/scripts/Main.cs:917
 msgid ""
 "Worldfounders wurde beim letzten Mal unerwartet beendet.\n"
 "Was hast du kurz davor gemacht?\n"
@@ -3679,984 +3697,1149 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: Ambience {0}: {1} loops, {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:960
+#: game/scripts/Main.cs:1072
 msgid "Umgebung {0}: {1} Schleifen, {2}"
 msgstr "환경음 {0}: 루프 {1}개, {2}"
 
 # maschinell vorübersetzt
 #. EN: Cape of Arrival
-#: game/scripts/Main.cs:1189
+#: game/scripts/Main.cs:1315
 msgid "Kap der Ankunft"
 msgstr "도착의 곶"
 
 # maschinell vorübersetzt
 #. EN: Autotest: short feedback on an action of your own
-#: game/scripts/Main.cs:1305
+#: game/scripts/Main.cs:1431
 msgid "Autotest: kurze Rückmeldung zu einer eigenen Aktion"
 msgstr "자동 테스트: 내 행동에 대한 짧은 반응"
 
 # maschinell vorübersetzt
 #. EN: Autotest: ore runs short early.
-#: game/scripts/Main.cs:1479
+#: game/scripts/Main.cs:1605
 msgid "Autotest: Erz wird früh knapp."
 msgstr "자동 테스트: 광석이 일찍 부족해집니다."
 
 # maschinell vorübersetzt
 #. EN: Autotest
-#: game/scripts/Main.cs:1483
+#: game/scripts/Main.cs:1609
 msgid "Autotest"
 msgstr "자동 테스트"
 
 # maschinell vorübersetzt
 #. EN: Ore runs short early, cloth is missing.
-#: game/scripts/Main.cs:1494
+#: game/scripts/Main.cs:1620
 msgid "Erz wird früh knapp, Tuch fehlt. "
 msgstr "광석이 일찍 부족해지고 천이 모자랍니다. "
 
 # maschinell vorübersetzt
 #. EN: {0} (Prototype 5) · Godot Engine {1} · Robkas Playable Studio
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:94
+#: game/scripts/MainMenu.cs:95
 msgid "{0} (Prototyp 5) · Godot Engine {1} · Robkas Playable Studio"
 msgstr "{0}(프로토타입 5) · Godot Engine {1} · Robkas Playable Studio"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:172
+msgid "Worldfounders"
+msgstr "Worldfounders"
+
+# maschinell vorübersetzt
 #. EN: Found a state on an unknown world.
-#: game/scripts/MainMenu.cs:136
+#: game/scripts/MainMenu.cs:176
 msgid "Gründet einen Staat auf einer unbekannten Welt."
 msgstr "미지의 세계에 국가를 세우세요."
 
 # maschinell vorübersetzt
 #. EN: TEST VERSION {0} · unfinished, bugs possible · F8 for feedback
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:138
+#: game/scripts/MainMenu.cs:181
 msgid "TESTVERSION {0} · unfertig, Fehler möglich · F8 für Feedback"
 msgstr "테스트 버전 {0} · 미완성, 버그 가능성 있음 · F8로 피드백"
 
 # maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MainMenu.cs:188
+msgid "Weiterspielen · {0}"
+msgstr "계속하기 · {0}"
+
+# maschinell vorübersetzt
 #. EN: Continue game
-#: game/scripts/MainMenu.cs:142
+#: game/scripts/MainMenu.cs:188
 msgid "Weiterspielen"
 msgstr "이어하기"
 
 # maschinell vorübersetzt
 #. EN: New game
-#: game/scripts/MainMenu.cs:148 game/scripts/MainMenu.cs:274
+#: game/scripts/MainMenu.cs:194 game/scripts/MainMenu.cs:336
 msgid "Neues Spiel"
 msgstr "새 게임"
 
 # maschinell vorübersetzt
 #. EN: Load game
-#: game/scripts/MainMenu.cs:149 game/scripts/MainMenu.cs:377
+#: game/scripts/MainMenu.cs:195 game/scripts/MainMenu.cs:439
 msgid "Spiel laden"
 msgstr "불러오기"
 
 # maschinell vorübersetzt
 #. EN: Settings
-#: game/scripts/MainMenu.cs:150 game/scripts/MainMenu.cs:173 game/scripts/MainMenu.cs:506
+#: game/scripts/MainMenu.cs:196 game/scripts/MainMenu.cs:235 game/scripts/MainMenu.cs:568
 msgid "Einstellungen"
 msgstr "설정"
 
 # maschinell vorübersetzt
 #. EN: About the game
-#: game/scripts/MainMenu.cs:151
+#: game/scripts/MainMenu.cs:203
 msgid "Über das Spiel"
 msgstr "게임 정보"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:203 game/scripts/MainMenu.cs:732
+msgid "Mitwirkende"
+msgstr "참여자"
+
+# maschinell vorübersetzt
 #. EN: What's new
-#: game/scripts/MainMenu.cs:152 game/scripts/MainMenu.cs:647
+#: game/scripts/MainMenu.cs:204 game/scripts/MainMenu.cs:711
 msgid "Was ist neu"
 msgstr "새로운 소식"
 
 # maschinell vorübersetzt
-#. EN: Give feedback (F8)
-#: game/scripts/MainMenu.cs:153 game/scripts/MainMenu.cs:174
-msgid "Feedback geben (F8)"
-msgstr "피드백 보내기(F8)"
-
-# maschinell vorübersetzt
 #. EN: Quit
-#: game/scripts/MainMenu.cs:154
+#: game/scripts/MainMenu.cs:213
 msgid "Beenden"
 msgstr "종료"
 
 # maschinell vorübersetzt
 #. EN: Game menu
-#: game/scripts/MainMenu.cs:167
+#: game/scripts/MainMenu.cs:229
 msgid "Spielmenü"
 msgstr "게임 메뉴"
 
 # maschinell vorübersetzt
 #. EN: The game is paused.
-#: game/scripts/MainMenu.cs:168
+#: game/scripts/MainMenu.cs:230
 msgid "Das Spiel ist pausiert."
 msgstr "게임이 일시 정지되었습니다."
 
 # maschinell vorübersetzt
 #. EN: Resume
-#: game/scripts/MainMenu.cs:170
+#: game/scripts/MainMenu.cs:232
 msgid "Fortsetzen"
 msgstr "계속"
 
 # maschinell vorübersetzt
 #. EN: Save
-#: game/scripts/MainMenu.cs:171 game/scripts/MainMenu.cs:390 game/scripts/MainMenu.cs:415
+#: game/scripts/MainMenu.cs:233 game/scripts/MainMenu.cs:452 game/scripts/MainMenu.cs:477
 msgid "Speichern"
 msgstr "저장"
 
 # maschinell vorübersetzt
 #. EN: Load
-#: game/scripts/MainMenu.cs:172 game/scripts/MainMenu.cs:466
+#: game/scripts/MainMenu.cs:234 game/scripts/MainMenu.cs:528
 msgid "Laden"
 msgstr "불러오기"
 
 # maschinell vorübersetzt
+#. EN: Give feedback (F8)
+#: game/scripts/MainMenu.cs:236
+msgid "Feedback geben (F8)"
+msgstr "피드백 보내기(F8)"
+
+# maschinell vorübersetzt
 #. EN: To main menu
-#: game/scripts/MainMenu.cs:175
+#: game/scripts/MainMenu.cs:237
 msgid "Zum Hauptmenü"
 msgstr "메인 메뉴로"
 
 # maschinell vorübersetzt
 #. EN: Return to the main menu?
-#: game/scripts/MainMenu.cs:175
+#: game/scripts/MainMenu.cs:237
 msgid "Zum Hauptmenü zurückkehren?"
 msgstr "메인 메뉴로 돌아갈까요?"
 
 # maschinell vorübersetzt
 #. EN: Quit game
-#: game/scripts/MainMenu.cs:176
+#: game/scripts/MainMenu.cs:238
 msgid "Spiel beenden"
 msgstr "게임 종료"
 
 # maschinell vorübersetzt
 #. EN: Quit the game?
-#: game/scripts/MainMenu.cs:176
+#: game/scripts/MainMenu.cs:238
 msgid "Das Spiel beenden?"
 msgstr "게임을 종료할까요?"
 
 # maschinell vorübersetzt
 #. EN: Progress since the last save will be lost.
-#: game/scripts/MainMenu.cs:246 game/scripts/MainMenu.cs:258
+#: game/scripts/MainMenu.cs:308 game/scripts/MainMenu.cs:320
 msgid "Fortschritt seit dem letzten Speichern geht verloren."
 msgstr "마지막 저장 이후의 진행 상황은 사라집니다."
 
 # maschinell vorübersetzt
 #. EN: Save first …
-#: game/scripts/MainMenu.cs:247 game/scripts/MainMenu.cs:265
+#: game/scripts/MainMenu.cs:309 game/scripts/MainMenu.cs:327
 msgid "Erst speichern …"
 msgstr "먼저 저장…"
 
 # maschinell vorübersetzt
 #. EN: Leave
-#: game/scripts/MainMenu.cs:247
+#: game/scripts/MainMenu.cs:309
 msgid "Verlassen"
 msgstr "나가기"
 
 # maschinell vorübersetzt
 #. EN: Language changed
-#: game/scripts/MainMenu.cs:255
+#: game/scripts/MainMenu.cs:317
 msgid "Sprache geändert"
 msgstr "언어가 변경되었습니다"
 
 # maschinell vorübersetzt
 #. EN: The new language applies everywhere after restarting the game.
-#: game/scripts/MainMenu.cs:256
+#: game/scripts/MainMenu.cs:318
 msgid "Die neue Sprache gilt nach einem Neustart des Spiels überall."
 msgstr "새 언어는 게임을 다시 시작한 뒤 모든 곳에 적용됩니다."
 
 # maschinell vorübersetzt
 #. EN: Restart now
-#: game/scripts/MainMenu.cs:266
+#: game/scripts/MainMenu.cs:328
 msgid "Jetzt neu starten"
 msgstr "지금 다시 시작"
 
 # maschinell vorübersetzt
 #. EN: Choose a world and the starting conditions. In the next step you name your state and the first settlement and choose the landing site.
-#: game/scripts/MainMenu.cs:275
+#: game/scripts/MainMenu.cs:337
 msgid "Wählt eine Welt und die Startbedingungen. Im nächsten Schritt benennt ihr euren Staat und die erste Siedlung und wählt den Landeplatz."
 msgstr "세계와 시작 조건을 고르세요. 다음 단계에서 국가와 첫 정착지의 이름을 정하고 상륙 지점을 고릅니다."
 
 # maschinell vorübersetzt
 #. EN: World
-#: game/scripts/MainMenu.cs:277
+#: game/scripts/MainMenu.cs:339
 msgid "Welt"
 msgstr "세계"
 
 # maschinell vorübersetzt
 #. EN: Number or text
-#: game/scripts/MainMenu.cs:279
+#: game/scripts/MainMenu.cs:341
 msgid "Zahl oder Text"
 msgstr "숫자 또는 텍스트"
 
 # maschinell vorübersetzt
 #. EN: Same seed = same world
-#: game/scripts/MainMenu.cs:279
+#: game/scripts/MainMenu.cs:341
 msgid "Gleicher Seed = gleiche Welt"
 msgstr "같은 시드 = 같은 세계"
 
 # maschinell vorübersetzt
 #. EN: Seed
-#: game/scripts/MainMenu.cs:282
+#: game/scripts/MainMenu.cs:344
 msgid "Seed"
 msgstr "시드"
 
 # maschinell vorübersetzt
 #. EN: View
-#: game/scripts/MainMenu.cs:284
+#: game/scripts/MainMenu.cs:346
 msgid "Ansehen"
 msgstr "보기"
 
 # maschinell vorübersetzt
 #. EN: Shows the world in the background
-#: game/scripts/MainMenu.cs:284
+#: game/scripts/MainMenu.cs:346
 msgid "Zeigt die Welt im Hintergrund"
 msgstr "배경에 세계를 표시합니다"
 
 # maschinell vorübersetzt
 #. EN: How many regions the home world has. Larger worlds offer more room for settling, the neighbours are further away and the game lasts longer.
-#: game/scripts/MainMenu.cs:285
+#: game/scripts/MainMenu.cs:347
 msgid "Wie viele Regionen die Heimatwelt hat. Größere Welten bieten mehr Platz zum Siedeln, die Nachbarn sind weiter weg und die Partie dauert länger."
 msgstr "고향 세계의 지역 수. 세계가 클수록 정착할 공간이 넓고, 이웃은 멀며, 게임이 길어집니다."
 
 # maschinell vorübersetzt
 #. EN: World size
-#: game/scripts/MainMenu.cs:289
+#: game/scripts/MainMenu.cs:351
 msgid "Weltgröße"
 msgstr "세계 크기"
 
 # maschinell vorübersetzt
 #. EN: Click “View” to show the world in the background.
-#: game/scripts/MainMenu.cs:290
+#: game/scripts/MainMenu.cs:352
 msgid "Klickt „Ansehen“, um die Welt im Hintergrund zu zeigen."
 msgstr "“보기”를 누르면 배경에 세계가 표시됩니다."
 
 # maschinell vorübersetzt
 #. EN: Starting conditions
-#: game/scripts/MainMenu.cs:293
+#: game/scripts/MainMenu.cs:355
 msgid "Startbedingungen"
 msgstr "시작 조건"
 
 # maschinell vorübersetzt
 #. EN: The landing fleet brings more supplies (×1.5) and more settlers (×1.25).
-#: game/scripts/MainMenu.cs:300
+#: game/scripts/MainMenu.cs:362
 msgid "Die Landungsflotte bringt mehr Vorräte (×1,5) und mehr Siedler (×1,25) mit."
 msgstr "상륙 함대가 물자(×1.5)와 정착민(×1.25)을 더 많이 싣고 옵니다."
 
 # maschinell vorübersetzt
 #. EN: Scarce supplies (×0.6) and fewer settlers (×0.8). Every decision counts.
-#: game/scripts/MainMenu.cs:301
+#: game/scripts/MainMenu.cs:363
 msgid "Knappe Vorräte (×0,6) und weniger Siedler (×0,8). Jede Entscheidung zählt."
 msgstr "부족한 물자(×0.6)와 적은 정착민(×0.8). 모든 결정이 중요합니다."
 
 # maschinell vorübersetzt
 #. EN: A balanced cargo for the landing fleet. After that the colony is on its own: there is no help from outside.
-#: game/scripts/MainMenu.cs:302
+#: game/scripts/MainMenu.cs:364
 msgid "Ausgewogene Ladung der Landungsflotte. Danach ist die Kolonie auf sich gestellt: Hilfe von außen gibt es nicht."
 msgstr "상륙 함대의 균형 잡힌 화물. 그 뒤로 식민지는 스스로 꾸려 가야 하며, 외부의 도움은 없습니다."
 
 # maschinell vorübersetzt
 #. EN: Difficulty
-#: game/scripts/MainMenu.cs:306
+#: game/scripts/MainMenu.cs:368
 msgid "Schwierigkeit"
 msgstr "난이도"
 
 # maschinell vorübersetzt
 #. EN: How often groups of settlers set out on their own and how long clearing a region takes.
-#: game/scripts/MainMenu.cs:312
+#: game/scripts/MainMenu.cs:374
 msgid "Wie oft Siedlergruppen von selbst losziehen und wie lange das Roden einer Region dauert."
 msgstr "정착민 무리가 스스로 출발하는 빈도와 지역 개간에 걸리는 시간."
 
 # maschinell vorübersetzt
 #. EN: Settling pace
-#: game/scripts/MainMenu.cs:313
+#: game/scripts/MainMenu.cs:375
 msgid "Besiedlungstempo"
 msgstr "정착 속도"
 
 # maschinell vorübersetzt
 #. EN: Mild: rarer and less deadly. Harsh: epidemics come more often and hit harder. Medicine and epidemic policy help in any case.
-#: game/scripts/MainMenu.cs:317
+#: game/scripts/MainMenu.cs:379
 msgid "Mild: seltener und weniger tödlich. Hart: Seuchen kommen öfter und treffen härter. Heilkunde und Seuchenpolitik helfen in jedem Fall."
 msgstr "온화: 드물고 덜 치명적. 혹독: 전염병이 더 자주, 더 심하게 덮칩니다. 의학과 방역 정책은 어느 쪽이든 도움이 됩니다."
 
 # maschinell vorübersetzt
 #. EN: Epidemics
-#: game/scripts/MainMenu.cs:318 game/scripts/StateWindow.cs:218 src/Worldfounders.Core/Simulation/Demography.cs:342
+#: game/scripts/MainMenu.cs:380 game/scripts/StateWindow.cs:218 src/Worldfounders.Core/Simulation/Demography.cs:342
 msgid "Seuchen"
 msgstr "전염병"
 
 # maschinell vorübersetzt
 #. EN: Computer-controlled settler states that land on other coasts. They settle land and trade with you automatically.
-#: game/scripts/MainMenu.cs:319
+#: game/scripts/MainMenu.cs:381
 msgid "Computergesteuerte Siedlerstaaten, die an anderen Küsten landen. Sie besiedeln Land und handeln automatisch mit euch."
 msgstr "다른 해안에 상륙하는 컴퓨터 조종 정착 국가. 땅에 정착하고 당신과 자동으로 교역합니다."
 
 # maschinell vorübersetzt
 #. EN: None
-#: game/scripts/MainMenu.cs:320
+#: game/scripts/MainMenu.cs:382
 msgid "Keine"
 msgstr "없음"
 
 # maschinell vorübersetzt
 #. EN: Start date
-#: game/scripts/MainMenu.cs:323
+#: game/scripts/MainMenu.cs:385
 msgid "Startdatum"
 msgstr "시작 날짜"
 
 # maschinell vorübersetzt
 #. EN: Begin game
-#: game/scripts/MainMenu.cs:327
+#: game/scripts/MainMenu.cs:389
 msgid "Partie beginnen"
 msgstr "게임 시작"
 
 # maschinell vorübersetzt
 #. EN: Please enter a seed.
-#: game/scripts/MainMenu.cs:331
+#: game/scripts/MainMenu.cs:393
 msgid "Bitte einen Seed eingeben."
 msgstr "시드를 입력하세요."
 
 # maschinell vorübersetzt
 #. EN: Back
-#: game/scripts/MainMenu.cs:343 game/scripts/MainMenu.cs:382 game/scripts/MainMenu.cs:427 game/scripts/MainMenu.cs:605 game/scripts/MainMenu.cs:739
+#: game/scripts/MainMenu.cs:405 game/scripts/MainMenu.cs:444 game/scripts/MainMenu.cs:489 game/scripts/MainMenu.cs:669 game/scripts/MainMenu.cs:765 game/scripts/MainMenu.cs:882 game/scripts/MainMenu.cs:893
 msgid "Zurück"
 msgstr "뒤로"
 
 # maschinell vorübersetzt
 #. EN: No saved games yet. In the game you save via the menu (Esc) or with F5.
-#: game/scripts/MainMenu.cs:379
+#: game/scripts/MainMenu.cs:441
 msgid "Noch keine Spielstände vorhanden. Im Spiel speichert ihr über das Menü (Esc) oder mit F5."
 msgstr "아직 저장된 게임이 없습니다. 게임 중에는 메뉴(Esc)나 F5로 저장합니다."
 
 # maschinell vorübersetzt
 #. EN: Save game
-#: game/scripts/MainMenu.cs:387
+#: game/scripts/MainMenu.cs:449
 msgid "Spiel speichern"
 msgstr "게임 저장"
 
 # maschinell vorübersetzt
 #. EN: Please enter a name.
-#: game/scripts/MainMenu.cs:395
+#: game/scripts/MainMenu.cs:457
 msgid "Bitte einen Namen eingeben."
 msgstr "이름을 입력하세요."
 
 # maschinell vorübersetzt
 #. EN: Overwrite
-#: game/scripts/MainMenu.cs:399
+#: game/scripts/MainMenu.cs:461
 msgid "Überschreiben"
 msgstr "덮어쓰기"
 
 # maschinell vorübersetzt
 #. EN: “{0}” already exists. Click again to overwrite.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:400
+#: game/scripts/MainMenu.cs:462
 msgid "„{0}“ gibt es schon. Nochmals klicken zum Überschreiben."
 msgstr "“{0}”이(가) 이미 있습니다. 덮어쓰려면 다시 누르세요."
 
 # maschinell vorübersetzt
 #. EN: No game running.
-#: game/scripts/MainMenu.cs:405
+#: game/scripts/MainMenu.cs:467
 msgid "Kein laufendes Spiel."
 msgstr "진행 중인 게임이 없습니다."
 
 # maschinell vorübersetzt
 #. EN: Existing saves (click to use the name):
-#: game/scripts/MainMenu.cs:423
+#: game/scripts/MainMenu.cs:485
 msgid "Vorhandene Spielstände (anklicken übernimmt den Namen):"
 msgstr "기존 저장 파일(클릭하면 이름 사용):"
 
 # maschinell vorübersetzt
 #. EN: {0} · {1} · {2} settlements · {3:N0} inhabitants
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:452
+#: game/scripts/MainMenu.cs:514
 msgid "{0} · {1} · {2} Siedlungen · {3:N0} Einwohner"
 msgstr "{0} · {1} · 정착지 {2}곳 · 주민 {3:N0}명"
 
 # maschinell vorübersetzt
 #. EN: Unnamed state
-#: game/scripts/MainMenu.cs:452
+#: game/scripts/MainMenu.cs:514
 msgid "Unbenannter Staat"
 msgstr "이름 없는 국가"
 
 # maschinell vorübersetzt
 #. EN: Saved {0:g} · seed {1} · {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:453
+#: game/scripts/MainMenu.cs:515
 msgid "Gespeichert {0:dd.MM.yyyy HH:mm} · Seed {1} · {2}"
 msgstr "저장 {0:g} · 시드 {1} · {2}"
 
 # maschinell vorübersetzt
 #. EN: Not readable: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:455
+#: game/scripts/MainMenu.cs:517
 msgid "Nicht lesbar: {0}"
 msgstr "읽을 수 없음: {0}"
 
 # maschinell vorübersetzt
 #. EN: Use name
-#: game/scripts/MainMenu.cs:463
+#: game/scripts/MainMenu.cs:525
 msgid "Name übernehmen"
 msgstr "이름 사용"
 
 # maschinell vorübersetzt
 #. EN: Delete
-#: game/scripts/MainMenu.cs:470
+#: game/scripts/MainMenu.cs:532
 msgid "Löschen"
 msgstr "삭제"
 
 # maschinell vorübersetzt
 #. EN: Really delete?
-#: game/scripts/MainMenu.cs:475
+#: game/scripts/MainMenu.cs:537
 msgid "Wirklich löschen?"
 msgstr "정말 삭제할까요?"
 
 # maschinell vorübersetzt
 #. EN: Yes, delete
-#: game/scripts/MainMenu.cs:476
+#: game/scripts/MainMenu.cs:538
 msgid "Ja, löschen"
 msgstr "예, 삭제"
 
 # maschinell vorübersetzt
 #. EN: No
-#: game/scripts/MainMenu.cs:482
+#: game/scripts/MainMenu.cs:544
 msgid "Nein"
 msgstr "아니요"
 
 # maschinell vorübersetzt
 #. EN: Display
-#: game/scripts/MainMenu.cs:513
+#: game/scripts/MainMenu.cs:575
 msgid "Anzeige"
 msgstr "화면"
 
 # maschinell vorübersetzt
 #. EN: Window
-#: game/scripts/MainMenu.cs:515
+#: game/scripts/MainMenu.cs:577
 msgid "Fenster"
 msgstr "창 모드"
 
 # maschinell vorübersetzt
 #. EN: Fullscreen (borderless)
-#: game/scripts/MainMenu.cs:516
+#: game/scripts/MainMenu.cs:578
 msgid "Vollbild (randlos)"
 msgstr "전체 화면(테두리 없음)"
 
 # maschinell vorübersetzt
 #. EN: Exclusive fullscreen
-#: game/scripts/MainMenu.cs:517
+#: game/scripts/MainMenu.cs:579
 msgid "Exklusives Vollbild"
 msgstr "전용 전체 화면"
 
 # maschinell vorübersetzt
 #. EN: Window mode
-#: game/scripts/MainMenu.cs:520
+#: game/scripts/MainMenu.cs:582
 msgid "Fenstermodus"
 msgstr "창 모드"
 
 # maschinell vorübersetzt
 #. EN: Vertical sync
-#: game/scripts/MainMenu.cs:521
+#: game/scripts/MainMenu.cs:583
 msgid "Vertikale Synchronisation"
 msgstr "수직 동기화"
 
 # maschinell vorübersetzt
 #. EN: Unlimited
-#: game/scripts/MainMenu.cs:523
+#: game/scripts/MainMenu.cs:585
 msgid "Unbegrenzt"
 msgstr "제한 없음"
 
 # maschinell vorübersetzt
 #. EN: {0} FPS
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:523
+#: game/scripts/MainMenu.cs:585
 msgid "{0} FPS"
 msgstr "{0} FPS"
 
 # maschinell vorübersetzt
 #. EN: Limit frame rate
-#: game/scripts/MainMenu.cs:526
+#: game/scripts/MainMenu.cs:588
 msgid "Bildrate begrenzen"
 msgstr "프레임 속도 제한"
 
 # maschinell vorübersetzt
 #. EN: 3D resolution
-#: game/scripts/MainMenu.cs:527
+#: game/scripts/MainMenu.cs:589
 msgid "3D-Auflösung"
 msgstr "3D 해상도"
 
 # maschinell vorübersetzt
 #. EN: Off
-#: game/scripts/MainMenu.cs:529 game/scripts/MainMenu.cs:551
+#: game/scripts/MainMenu.cs:591 game/scripts/MainMenu.cs:615
 msgid "Aus"
 msgstr "끔"
 
 # maschinell vorübersetzt
 #. EN: Anti-aliasing
-#: game/scripts/MainMenu.cs:534
+#: game/scripts/MainMenu.cs:596
 msgid "Kantenglättung"
 msgstr "안티에일리어싱"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:597
+msgid "Tag und Nacht"
+msgstr "낮과 밤"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:598
+msgid "Wolken"
+msgstr "구름"
+
+# maschinell vorübersetzt
 #. EN: Scale interface with resolution
-#: game/scripts/MainMenu.cs:535
+#: game/scripts/MainMenu.cs:599
 msgid "Oberfläche an Auflösung anpassen"
 msgstr "해상도에 맞춰 UI 크기 조정"
 
 # maschinell vorübersetzt
 #. EN: Interface size
-#: game/scripts/MainMenu.cs:536
+#: game/scripts/MainMenu.cs:600
 msgid "Größe der Oberfläche"
 msgstr "UI 크기"
 
 # maschinell vorübersetzt
 #. EN: Audio
-#: game/scripts/MainMenu.cs:539
+#: game/scripts/MainMenu.cs:603
 msgid "Audio"
 msgstr "오디오"
 
 # maschinell vorübersetzt
 #. EN: Master volume
-#: game/scripts/MainMenu.cs:540
+#: game/scripts/MainMenu.cs:604
 msgid "Gesamtlautstärke"
 msgstr "전체 음량"
 
 # maschinell vorübersetzt
 #. EN: Background music
-#: game/scripts/MainMenu.cs:541
+#: game/scripts/MainMenu.cs:605
 msgid "Hintergrundmusik"
 msgstr "배경 음악"
 
 # maschinell vorübersetzt
 #. EN: Music volume
-#: game/scripts/MainMenu.cs:542
+#: game/scripts/MainMenu.cs:606
 msgid "Musiklautstärke"
 msgstr "음악 음량"
 
 # maschinell vorübersetzt
 #. EN: Sounds
-#: game/scripts/MainMenu.cs:543
+#: game/scripts/MainMenu.cs:607
 msgid "Klänge"
 msgstr "효과음"
 
 # maschinell vorübersetzt
 #. EN: Ambience
-#: game/scripts/MainMenu.cs:544
+#: game/scripts/MainMenu.cs:608
 msgid "Umgebung"
 msgstr "환경음"
 
 # maschinell vorübersetzt
 #. EN: Mute in background
-#: game/scripts/MainMenu.cs:545
+#: game/scripts/MainMenu.cs:609
 msgid "Stumm im Hintergrund"
 msgstr "백그라운드에서 음소거"
 
 # maschinell vorübersetzt
 #. EN: The music is deliberately set quietly. Sounds: buttons, windows, research, settlements, laws and seals, messengers with requests, unrest and “Land ahoy” when a world has finished loading. Ambience: sea, wind, forest and settlements, depending on what lies under the camera and how close it is.
-#: game/scripts/MainMenu.cs:546
+#: game/scripts/MainMenu.cs:610
 msgid "Die Musik ist bewusst leise eingestellt. Klänge: Knöpfe, Fenster, Forschung, Siedlungen, Gesetze und Siegel, Boten mit Anfragen, Unruhen sowie „Land in Sicht“, wenn eine Welt fertig geladen ist. Umgebung: Meer, Wind, Wald und Siedlungen, je nachdem, was unter der Kamera liegt und wie nah sie ist."
 msgstr "음악은 일부러 작게 설정되어 있습니다. 효과음: 버튼, 창, 연구, 정착지, 법률과 인장, 요청을 전하는 전령, 소요, 세계 로딩이 끝났을 때의 “육지다!”. 환경음: 카메라 아래에 무엇이 있고 얼마나 가까운지에 따라 바다, 바람, 숲, 정착지."
 
 # maschinell vorübersetzt
 #. EN: Game
-#: game/scripts/MainMenu.cs:549
+#: game/scripts/MainMenu.cs:613
 msgid "Spiel"
 msgstr "게임"
 
 # maschinell vorübersetzt
 #. EN: Every game year
-#: game/scripts/MainMenu.cs:551
+#: game/scripts/MainMenu.cs:615
 msgid "Jedes Spieljahr"
 msgstr "게임 연도마다"
 
 # maschinell vorübersetzt
 #. EN: Every {0} game years
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:551
+#: game/scripts/MainMenu.cs:615
 msgid "Alle {0} Spieljahre"
 msgstr "게임 {0}년마다"
 
 # maschinell vorübersetzt
 #. EN: Save automatically
-#: game/scripts/MainMenu.cs:554
+#: game/scripts/MainMenu.cs:618
 msgid "Automatisch speichern"
 msgstr "자동 저장"
 
 # maschinell vorübersetzt
 #. EN: Automatic saves to keep
-#: game/scripts/MainMenu.cs:555
+#: game/scripts/MainMenu.cs:619
 msgid "Automatische Spielstände behalten"
 msgstr "보관할 자동 저장 수"
 
 # maschinell vorübersetzt
 #. EN: Speed at start
-#: game/scripts/MainMenu.cs:560
+#: game/scripts/MainMenu.cs:624
 msgid "Geschwindigkeit beim Start"
 msgstr "시작 시 속도"
 
 # maschinell vorübersetzt
 #. EN: Intro at program start
-#: game/scripts/MainMenu.cs:561
+#: game/scripts/MainMenu.cs:625
 msgid "Intro beim Programmstart"
 msgstr "프로그램 시작 시 인트로"
 
 # maschinell vorübersetzt
 #. EN: Automatic ({0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:564
+#: game/scripts/MainMenu.cs:628
 msgid "Automatisch ({0})"
 msgstr "자동({0})"
 
 # maschinell vorübersetzt
 #. EN: Community translations are made by players and may be incomplete. Join in: github.com/robka87owl/worldfounders-translations
-#: game/scripts/MainMenu.cs:570
+#: game/scripts/MainMenu.cs:634
 msgid "Community-Übersetzungen werden von Spielerinnen und Spielern erstellt und können unvollständig sein. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr "커뮤니티 번역은 플레이어가 만들며 불완전할 수 있습니다. 참여하기: github.com/robka87owl/worldfounders-translations"
 
 # maschinell vorübersetzt
 #. EN: Language
-#: game/scripts/MainMenu.cs:571
+#: game/scripts/MainMenu.cs:635 game/scripts/MainMenu.cs:808
 msgid "Sprache"
 msgstr "언어"
 
 # maschinell vorübersetzt
 #. EN: Controls
-#: game/scripts/MainMenu.cs:574
+#: game/scripts/MainMenu.cs:638
 msgid "Steuerung"
 msgstr "조작"
 
 # maschinell vorübersetzt
 #. EN: Left click
-#: game/scripts/MainMenu.cs:577
+#: game/scripts/MainMenu.cs:641
 msgid "Linksklick"
 msgstr "왼쪽 클릭"
 
 # maschinell vorübersetzt
 #. EN: Select region, settlement or unit
-#: game/scripts/MainMenu.cs:577
+#: game/scripts/MainMenu.cs:641
 msgid "Region, Siedlung oder Einheit auswählen"
 msgstr "지역, 정착지 또는 부대 선택"
 
 # maschinell vorübersetzt
 #. EN: Right click
-#: game/scripts/MainMenu.cs:578
+#: game/scripts/MainMenu.cs:642
 msgid "Rechtsklick"
 msgstr "오른쪽 클릭"
 
 # maschinell vorübersetzt
 #. EN: Move selected unit
-#: game/scripts/MainMenu.cs:578
+#: game/scripts/MainMenu.cs:642
 msgid "Ausgewählte Einheit bewegen"
 msgstr "선택한 부대 이동"
 
 # maschinell vorübersetzt
 #. EN: Drag / WASD / arrow keys
-#: game/scripts/MainMenu.cs:579
+#: game/scripts/MainMenu.cs:643
 msgid "Ziehen / WASD / Pfeiltasten"
 msgstr "드래그 / WASD / 방향키"
 
 # maschinell vorübersetzt
 #. EN: Rotate globe
-#: game/scripts/MainMenu.cs:579
+#: game/scripts/MainMenu.cs:643
 msgid "Globus drehen"
 msgstr "지구본 회전"
 
 # maschinell vorübersetzt
 #. EN: Zoom
-#: game/scripts/MainMenu.cs:580
+#: game/scripts/MainMenu.cs:644
 msgid "Zoomen"
 msgstr "확대·축소"
 
 # maschinell vorübersetzt
 #. EN: Double click
-#: game/scripts/MainMenu.cs:581
+#: game/scripts/MainMenu.cs:645
 msgid "Doppelklick"
 msgstr "더블 클릭"
 
 # maschinell vorübersetzt
 #. EN: Centre on region
-#: game/scripts/MainMenu.cs:581
+#: game/scripts/MainMenu.cs:645
 msgid "Auf Region zentrieren"
 msgstr "지역을 가운데로"
 
 # maschinell vorübersetzt
 #. EN: Space
-#: game/scripts/MainMenu.cs:582
+#: game/scripts/MainMenu.cs:646
 msgid "Leertaste"
 msgstr "Space"
 
 # maschinell vorübersetzt
 #. EN: Pause / resume
-#: game/scripts/MainMenu.cs:582
+#: game/scripts/MainMenu.cs:646
 msgid "Pause / weiter"
 msgstr "일시 정지 / 계속"
 
 # maschinell vorübersetzt
 #. EN: + / − (also numpad)
-#: game/scripts/MainMenu.cs:583
+#: game/scripts/MainMenu.cs:647
 msgid "+ / − (auch Ziffernblock)"
 msgstr "+ / − (숫자 키패드도 가능)"
 
 # maschinell vorübersetzt
 #. EN: Game speed faster / slower
-#: game/scripts/MainMenu.cs:583
+#: game/scripts/MainMenu.cs:647
 msgid "Spielgeschwindigkeit schneller / langsamer"
 msgstr "게임 속도 빠르게 / 느리게"
 
 # maschinell vorübersetzt
 #. EN: Esc
-#: game/scripts/MainMenu.cs:584
+#: game/scripts/MainMenu.cs:648
 msgid "Esc"
 msgstr "Esc"
 
 # maschinell vorübersetzt
 #. EN: Clear selection, then game menu
-#: game/scripts/MainMenu.cs:584
+#: game/scripts/MainMenu.cs:648
 msgid "Auswahl aufheben, dann Spielmenü"
 msgstr "선택 해제, 그다음 게임 메뉴"
 
 # maschinell vorübersetzt
 #. EN: Quicksave / quickload
-#: game/scripts/MainMenu.cs:585
+#: game/scripts/MainMenu.cs:649
 msgid "Schnellspeichern / Schnellladen"
 msgstr "빠른 저장 / 빠른 불러오기"
 
 # maschinell vorübersetzt
-#. EN: Light follows the camera on/off
-#: game/scripts/MainMenu.cs:587
-msgid "Licht folgt der Kamera an/aus"
-msgstr "빛이 카메라를 따라감 켜기/끄기"
+#: game/scripts/MainMenu.cs:651
+msgid "Tag und Nacht an/aus (aus: Licht folgt der Kamera)"
+msgstr "낮과 밤 켜기/끄기(끔: 빛이 카메라를 따라감)"
 
 # maschinell vorübersetzt
 #. EN: Screenshot (folder “screenshots” in the game data)
-#: game/scripts/MainMenu.cs:588
+#: game/scripts/MainMenu.cs:652
 msgid "Bildschirmfoto (Ordner „screenshots“ in den Spieldaten)"
 msgstr "스크린샷(게임 데이터의 “screenshots” 폴더)"
 
 # maschinell vorübersetzt
 #. EN: Discard changes
-#: game/scripts/MainMenu.cs:605
+#: game/scripts/MainMenu.cs:669
 msgid "Änderungen verwerfen"
 msgstr "변경 취소"
 
 # maschinell vorübersetzt
 #. EN: Reset all settings
-#: game/scripts/MainMenu.cs:606
+#: game/scripts/MainMenu.cs:670
 msgid "Alle Einstellungen zurücksetzen"
 msgstr "모든 설정 초기화"
 
 # maschinell vorübersetzt
 #. EN: {0} · last implemented
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:648
+#: game/scripts/MainMenu.cs:712
 msgid "{0} · zuletzt umgesetzt"
 msgstr "{0} · 최근 변경 사항"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:742
+msgid "Noch keine Einträge. Du testest mit? Schick deinen GitHub-Namen an ptest@robkas-playable.com, dann erscheinst du hier."
+msgstr "아직 항목이 없습니다. 테스트에 참여하고 있나요? GitHub 이름을 ptest@robkas-playable.com으로 보내면 여기에 표시됩니다."
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:764
+msgid "Mitmachen als Tester: ptest@robkas-playable.com · Content Creator: pcontent@robkas-playable.com"
+msgstr "테스터로 참여: ptest@robkas-playable.com · 콘텐츠 크리에이터: pcontent@robkas-playable.com"
+
+# maschinell vorübersetzt
 #. EN: About Worldfounders
-#: game/scripts/MainMenu.cs:666
+#: game/scripts/MainMenu.cs:772
 msgid "Über Worldfounders"
 msgstr "Worldfounders 정보"
 
 # maschinell vorübersetzt
 #. EN: {0} · Prototype 5 “Population and health”
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:673
+#: game/scripts/MainMenu.cs:781
 msgid "{0} · Prototyp 5 „Bevölkerung und Gesundheit“"
 msgstr "{0} · 프로토타입 5 “인구와 보건”"
 
 # maschinell vorübersetzt
 #. EN: Working title · © 2026 Robkas Playable Studio
-#: game/scripts/MainMenu.cs:674
+#: game/scripts/MainMenu.cs:782
 msgid "Arbeitstitel · © 2026 Robkas Playable Studio"
 msgstr "가제 · © 2026 Robkas Playable Studio"
 
 # maschinell vorübersetzt
 #. EN: The game
-#: game/scripts/MainMenu.cs:680
+#: game/scripts/MainMenu.cs:788
 msgid "Das Spiel"
 msgstr "게임"
 
 # maschinell vorübersetzt
 #. EN: Worldfounders is a building and nation simulation on a 3D globe. From the year 1650 your pioneers land on an unknown, uninhabited world with nothing but what their ships carry. You explore the land, settle region after region, grow settlements into cities and shape the colony into a state of your own, through the epochs up to the early space age.
-#: game/scripts/MainMenu.cs:682
+#: game/scripts/MainMenu.cs:790
 msgid "Worldfounders ist eine Aufbau- und Staatensimulation auf einem 3D-Globus. Ab dem Jahr 1650 landen eure Pioniere auf einer unbekannten, unbewohnten Welt, nur mit dem, was ihre Schiffe tragen. Ihr erkundet das Land, besiedelt Region um Region, baut Siedlungen zu Städten aus und formt aus der Kolonie einen eigenen Staat, über die Epochen hinweg bis ins frühe Raumzeitalter."
 msgstr "Worldfounders는 3D 지구본 위에서 펼쳐지는 건설·국가 시뮬레이션입니다. 1650년부터 당신의 개척자들은 배에 실은 것만 가지고 미지의 무인 세계에 상륙합니다. 땅을 탐험하고, 지역을 하나씩 정착하고, 정착지를 도시로 키우며, 식민지를 당신만의 국가로 만들어 갑니다. 시대는 초기 우주 시대까지 이어집니다."
 
 # maschinell vorübersetzt
 #. EN: This prototype contains: world and star system generator, founding a state with its own name and coat of arms, landing, automatic exploration, independent settling by the settlers, population with age pyramid, births and deaths, health care and epidemics, agriculture, raw materials with hidden deposits and workshops as a production chain, expansion of settlements with a governor, research with {0} insights in two epochs, economy with budget and key figures, population groups with demands and unrest, laws, constitutions and elections, member states, leagues, NPC settler states with diplomacy, treaties and trade with freight and duties, settlement levels as well as saved games and settings.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:686
+#: game/scripts/MainMenu.cs:794
 msgid "Dieser Prototyp enthält: Welt- und Sternsystem-Generator, Staatsgründung mit eigenem Namen und Wappen, Landung, automatische Erkundung, selbstständige Besiedlung durch die Siedler, Bevölkerung mit Alterspyramide, Geburten und Sterbefällen, Gesundheitswesen und Seuchen, Landwirtschaft, Rohstoffe mit verborgenen Lagerstätten und Werkstätten als Güterkette, Ausbau der Siedlungen mit Statthalter, Forschung mit {0} Erkenntnissen in zwei Epochen, Volkswirtschaft mit Haushalt und Kennzahlen, Bevölkerungsgruppen mit Forderungen und Unruhen, Gesetze, Verfassungen und Wahlen, Gliedstaaten, Staatenbünde, NPC-Siedlerstaaten mit Diplomatie, Verträgen und Handel mit Fracht und Zöllen, Siedlungsstufen sowie Spielstände und Einstellungen."
 msgstr "이 프로토타입에 포함된 것: 세계·항성계 생성기, 고유한 이름과 문장으로 건국, 상륙, 자동 탐험, 정착민의 자율 정착, 연령 피라미드와 출생·사망이 있는 인구, 보건과 전염병, 농업, 숨겨진 매장지와 작업장으로 이어지는 생산 사슬, 총독을 통한 정착지 확장, 두 시대에 걸친 지식 {0}개의 연구, 재정과 지표가 있는 경제, 요구와 소요가 있는 인구 집단, 법률·헌법·선거, 구성국, 연맹, 외교·조약·운임과 관세가 있는 교역을 하는 NPC 정착 국가, 정착지 레벨, 그리고 저장과 설정."
 
 # maschinell vorübersetzt
 #. EN: Development
-#: game/scripts/MainMenu.cs:689
+#: game/scripts/MainMenu.cs:797
 msgid "Entwicklung"
 msgstr "개발"
 
 # maschinell vorübersetzt
 #. EN: Studio
-#: game/scripts/MainMenu.cs:690
+#: game/scripts/MainMenu.cs:798
 msgid "Studio"
 msgstr "스튜디오"
 
 # maschinell vorübersetzt
 #. EN: Robkas Playable Studio
-#: game/scripts/MainMenu.cs:690
+#: game/scripts/MainMenu.cs:798
 msgid "Robkas Playable Studio"
 msgstr "Robkas Playable Studio"
 
 # maschinell vorübersetzt
 #. EN: Engine
-#: game/scripts/MainMenu.cs:691
+#: game/scripts/MainMenu.cs:799 game/scripts/MainMenu.cs:807
 msgid "Engine"
 msgstr "엔진"
 
 # maschinell vorübersetzt
 #. EN: Godot Engine {0} (.NET version)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:691
+#: game/scripts/MainMenu.cs:799
 msgid "Godot Engine {0} (.NET-Version)"
 msgstr "Godot Engine {0}(.NET 버전)"
 
 # maschinell vorübersetzt
 #. EN: Programming language
-#: game/scripts/MainMenu.cs:692
+#: game/scripts/MainMenu.cs:800
 msgid "Programmiersprache"
 msgstr "프로그래밍 언어"
 
 # maschinell vorübersetzt
 #. EN: C# on .NET {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:692
+#: game/scripts/MainMenu.cs:800
 msgid "C# auf .NET {0}"
 msgstr "C#(.NET {0})"
 
 # maschinell vorübersetzt
 #. EN: Renderer
-#: game/scripts/MainMenu.cs:693
+#: game/scripts/MainMenu.cs:801
 msgid "Renderer"
 msgstr "렌더러"
 
 # maschinell vorübersetzt
 #. EN: System
-#: game/scripts/MainMenu.cs:694
+#: game/scripts/MainMenu.cs:802
 msgid "System"
 msgstr "시스템"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:804
+msgid "Eingesetzte Technologien"
+msgstr "사용 기술"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:807
+msgid "Godot 4.8 (MIT-Lizenz)"
+msgstr "Godot 4.8 (MIT 라이선스)"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:808
+msgid "C# auf .NET 10"
+msgstr ".NET 10 기반 C#"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:809
+msgid "Plattformen"
+msgstr "플랫폼"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:809
+msgid "Windows und Linux, 64 Bit (Steam geplant)"
+msgstr "Windows 및 Linux, 64비트 (Steam 예정)"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:810
+msgid "Simulation"
+msgstr "시뮬레이션"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:810
+msgid "eigene Simulationsbibliothek mit automatischen Tests"
+msgstr "자동 테스트를 갖춘 자체 시뮬레이션 라이브러리"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:811
+msgid "Forward+ (Vulkan / Direct3D 12) mit eigenen Shadern"
+msgstr "자체 셰이더를 사용하는 Forward+ (Vulkan / Direct3D 12)"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:812 game/scripts/MainMenu.cs:847
+msgid "Musik und Klänge"
+msgstr "음악과 효과음"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:812
+msgid "Kowalski Special · www.kowalski-special.com, synthetisch erzeugt"
+msgstr "Kowalski Special · www.kowalski-special.com, 신시사이저로 제작"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:813 game/scripts/MainMenu.cs:860
+msgid "Datenschutz"
+msgstr "개인정보"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:813
+msgid "kein Tracking; die anonyme Spielerzählung ist freiwillig"
+msgstr "추적 없음. 익명 플레이어 집계는 선택 사항"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:817
+msgid "Systemanforderungen"
+msgstr "시스템 요구 사항"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:818
+msgid "Minimum"
+msgstr "최소"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:818
+msgid "Windows 10 64 Bit oder Linux (z. B. Ubuntu 22.04) · Zweikern-Prozessor ab etwa 2 GHz · 4 GB RAM · Grafik mit Vulkan 1.0 oder DirectX 12 (z. B. Intel UHD 620) · 500 MB Speicher · 1280×720"
+msgstr "Windows 10 64비트 또는 Linux (예: Ubuntu 22.04) · 약 2 GHz 이상 듀얼 코어 프로세서 · 4 GB RAM · Vulkan 1.0 또는 DirectX 12 지원 그래픽 (예: Intel UHD 620) · 500 MB 저장 공간 · 1280×720"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:820
+msgid "Empfohlen"
+msgstr "권장"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:820
+msgid "Windows 11 64 Bit oder aktuelles Linux · Vierkern-Prozessor ab etwa 3 GHz · 8 GB RAM · Grafikkarte mit 2 GB (z. B. GTX 1050 oder RX 560) · 1 GB Speicher · 1920×1080"
+msgstr "Windows 11 64비트 또는 최신 Linux · 약 3 GHz 이상 쿼드 코어 프로세서 · 8 GB RAM · 2 GB 그래픽 카드 (예: GTX 1050 또는 RX 560) · 1 GB 저장 공간 · 1920×1080"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:822
+msgid "Internet"
+msgstr "인터넷"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:822
+msgid "nicht nötig (nur für Update-Prüfung und Feedback)"
+msgstr "필요 없음 (업데이트 확인과 피드백에만 사용)"
+
+# maschinell vorübersetzt
 #. EN: Updates and feedback
-#: game/scripts/MainMenu.cs:696
+#: game/scripts/MainMenu.cs:824
 msgid "Updates und Feedback"
 msgstr "업데이트와 피드백"
 
 # maschinell vorübersetzt
 #. EN: Not checked yet.
-#: game/scripts/MainMenu.cs:697
+#: game/scripts/MainMenu.cs:825
 msgid "Noch nicht geprüft."
 msgstr "아직 확인하지 않았습니다."
 
 # maschinell vorübersetzt
 #. EN: No update source configured.
-#: game/scripts/MainMenu.cs:697 game/scripts/TesterServices.cs:163
+#: game/scripts/MainMenu.cs:825 game/scripts/TesterServices.cs:179
 msgid "Keine Update-Quelle eingestellt."
 msgstr "업데이트 출처가 설정되지 않았습니다."
 
 # maschinell vorübersetzt
 #. EN: Check for updates
-#: game/scripts/MainMenu.cs:700
+#: game/scripts/MainMenu.cs:828
 msgid "Nach Updates suchen"
 msgstr "업데이트 확인"
 
 # maschinell vorübersetzt
 #. EN: Give feedback
-#: game/scripts/MainMenu.cs:701
+#: game/scripts/MainMenu.cs:829
 msgid "Feedback geben"
 msgstr "피드백 보내기"
 
 # maschinell vorübersetzt
 #. EN: Open feedback folder
-#: game/scripts/MainMenu.cs:702
+#: game/scripts/MainMenu.cs:830
 msgid "Feedback-Ordner öffnen"
 msgstr "피드백 폴더 열기"
 
 # maschinell vorübersetzt
 #. EN: Open logs
-#: game/scripts/MainMenu.cs:703
+#: game/scripts/MainMenu.cs:831
 msgid "Protokolle öffnen"
 msgstr "로그 열기"
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:835
+msgid "Beim Start automatisch nach Updates suchen (fragt GitHub, dabei wird deine IP-Adresse übertragen)"
+msgstr "시작할 때 자동으로 업데이트 확인 (GitHub에 문의하며, 이때 IP 주소가 전송됨)"
+
+# maschinell vorübersetzt
 #. EN: Count me anonymously as an active player (at most one report a day, no identifier)
-#: game/scripts/MainMenu.cs:707
+#: game/scripts/MainMenu.cs:842
 msgid "Anonym als aktiver Spieler mitzählen (höchstens eine Meldung am Tag, ohne Kennung)"
 msgstr "익명으로 활성 플레이어로 집계(하루 최대 한 번, 식별자 없음)"
 
 # maschinell vorübersetzt
-#. EN: Music
-#: game/scripts/MainMenu.cs:712
-msgid "Musik"
-msgstr "음악"
-
-# maschinell vorübersetzt
-#. EN: {0}, “Kartenzimmer” (loading screen) and all sounds and ambient noises: original compositions by Robkas Playable Studio. Everything is composed specially for Worldfounders and generated entirely synthetically, without samples or third-party recordings. © 2026 Robkas Playable Studio.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:714
-msgid "{0}, „Kartenzimmer“ (Ladebildschirm) sowie alle Klänge und Umgebungsgeräusche: Eigenkompositionen von Robkas Playable Studio. Alles ist eigens für Worldfounders komponiert und vollständig synthetisch erzeugt, ohne Samples oder fremde Aufnahmen. © 2026 Robkas Playable Studio."
-msgstr "{0}, “Kartenzimmer”(로딩 화면) 및 모든 효과음과 환경음: Robkas Playable Studio의 오리지널 작품. 모두 Worldfounders를 위해 작곡되었으며 샘플이나 타인의 녹음 없이 완전히 합성으로 생성되었습니다. © 2026 Robkas Playable Studio."
+#: game/scripts/MainMenu.cs:849
+msgid "{0}, „Kartenzimmer“ (Ladebildschirm) sowie alle Klänge und Umgebungsgeräusche: Kowalski Special · www.kowalski-special.com. Alles ist eigens für Worldfounders komponiert und vollständig synthetisch erzeugt, ohne Samples oder fremde Aufnahmen. © 2026 Kowalski Special."
+msgstr "{0}, \"Kartenzimmer\"(로딩 화면) 및 모든 효과음과 환경음: Kowalski Special · www.kowalski-special.com. 모두 Worldfounders를 위해 작곡되었으며, 샘플이나 타인의 녹음 없이 전부 신시사이저로 제작되었습니다. © 2026 Kowalski Special."
 
 # maschinell vorübersetzt
 #. EN: Note on development
-#: game/scripts/MainMenu.cs:716
+#: game/scripts/MainMenu.cs:851
 msgid "Hinweis zur Entwicklung"
 msgstr "개발 관련 안내"
 
 # maschinell vorübersetzt
 #. EN: AI-assisted tools are used in the development of Worldfounders.
-#: game/scripts/MainMenu.cs:717
+#: game/scripts/MainMenu.cs:852
 msgid "Bei der Entwicklung von Worldfounders kommen KI-gestützte Werkzeuge zum Einsatz."
 msgstr "Worldfounders 개발에는 AI 지원 도구가 사용됩니다."
 
 # maschinell vorübersetzt
 #. EN: AI-assisted tools are used in the development of Worldfounders.
-#: game/scripts/MainMenu.cs:718
+#: game/scripts/MainMenu.cs:853
 msgid "AI-assisted tools are used in the development of Worldfounders."
 msgstr "AI-assisted tools are used in the development of Worldfounders."
 
 # maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:855
+msgid "Rechtliches"
+msgstr "법적 고지"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MainMenu.cs:856
+msgid "Nutzungsbedingungen Fassung {0}{1}"
+msgstr "이용 약관 {0}판{1}"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MainMenu.cs:856
+msgid ", zugestimmt (Fassung {0})"
+msgstr ", 동의함({0}판)"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:858 game/scripts/MainMenu.cs:890 game/scripts/Terms.cs:88
+msgid "Nutzungsbedingungen"
+msgstr "이용 약관"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:859
+msgid "Creator-Richtlinie"
+msgstr "크리에이터 가이드라인"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:861
+msgid "Sicherheit"
+msgstr "보안"
+
+# maschinell vorübersetzt
 #. EN: Licences
-#: game/scripts/MainMenu.cs:720
+#: game/scripts/MainMenu.cs:863
 msgid "Lizenzen"
 msgstr "라이선스"
 
 # maschinell vorübersetzt
 #. EN: This game uses the Godot Engine, available under the MIT licence. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot logo by Andrea Calabró, licensed under CC BY 4.0.
-#: game/scripts/MainMenu.cs:721
+#: game/scripts/MainMenu.cs:864
 msgid "Dieses Spiel verwendet die Godot Engine, verfügbar unter der MIT-Lizenz. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot-Logo von Andrea Calabró, lizenziert unter CC BY 4.0."
 msgstr "이 게임은 MIT 라이선스로 제공되는 Godot Engine을 사용합니다. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot 로고는 Andrea Calabró 작, CC BY 4.0 라이선스."
 
 # maschinell vorübersetzt
 #. EN: Fonts for Chinese, Japanese and Korean: Noto Sans CJK by Adobe and Google, licensed under the SIL Open Font License 1.1.
-#: game/scripts/MainMenu.cs:724
+#: game/scripts/MainMenu.cs:867
 msgid "Schriften für Chinesisch, Japanisch und Koreanisch: Noto Sans CJK von Adobe und Google, lizenziert unter der SIL Open Font License 1.1."
 msgstr "중국어·일본어·한국어 글꼴: Adobe와 Google의 Noto Sans CJK, SIL Open Font License 1.1."
 
 # maschinell vorübersetzt
 #. EN: Translations: Robkas Playable Studio and the community. Join in: github.com/robka87owl/worldfounders-translations
-#: game/scripts/MainMenu.cs:725
+#: game/scripts/MainMenu.cs:868
 msgid "Übersetzungen: Robkas Playable Studio und die Community. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr "번역: Robkas Playable Studio와 커뮤니티. 참여하기: github.com/robka87owl/worldfounders-translations"
 
 # maschinell vorübersetzt
 #. EN: Show Godot Engine licence text
-#: game/scripts/MainMenu.cs:729 game/scripts/MainMenu.cs:733
+#: game/scripts/MainMenu.cs:872 game/scripts/MainMenu.cs:876
 msgid "Lizenztext der Godot Engine anzeigen"
 msgstr "Godot Engine 라이선스 전문 보기"
 
 # maschinell vorübersetzt
 #. EN: Hide licence text
-#: game/scripts/MainMenu.cs:733
+#: game/scripts/MainMenu.cs:876
 msgid "Lizenztext ausblenden"
 msgstr "라이선스 전문 숨기기"
+
+# maschinell vorübersetzt
+#: game/scripts/MainMenu.cs:893 game/scripts/Terms.cs:104
+msgid "Im Browser öffnen"
+msgstr "브라우저에서 열기"
 
 # maschinell vorübersetzt
 #. EN: Arrival
@@ -5527,6 +5710,7 @@ msgstr ""
 "효과: {1}"
 
 # maschinell vorübersetzt
+#. EN: In force:
 #: game/scripts/StateWindow.cs:375
 msgid "Gilt: "
 msgstr "현행: "
@@ -5705,169 +5889,334 @@ msgid "Gesamtstaat"
 msgstr "연방"
 
 # maschinell vorübersetzt
+#: game/scripts/Terms.cs:88
+msgid "Neue Nutzungsbedingungen"
+msgstr "새 이용 약관"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/Terms.cs:90
+msgid "Die Nutzungsbedingungen wurden geändert (Fassung {0}). Bitte lies sie und stimme zu, um weiterzuspielen."
+msgstr "이용 약관이 변경되었습니다({0}판). 계속 플레이하려면 읽고 동의해 주세요."
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:91
+msgid "Bevor es losgeht: Bitte lies die Nutzungsbedingungen und stimme ihnen zu."
+msgstr "시작하기 전에: 이용 약관을 읽고 동의해 주세요."
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:99
+msgid "Kurz gesagt: Die Testversion ist kostenlos und unfertig, sichere wichtige Daten. Videos und Streams sind ausdrücklich erlaubt. Die Bedingungen findest du jederzeit unter „Über das Spiel“ und auf robkas-playable.com."
+msgstr "요약: 테스트 버전은 무료이며 미완성입니다. 중요한 데이터는 백업하세요. 영상과 방송은 명시적으로 허용됩니다. 약관은 언제든 \"게임 정보\"와 robkas-playable.com에서 볼 수 있습니다."
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:101
+msgid "Ich stimme zu"
+msgstr "동의합니다"
+
+# maschinell vorübersetzt
+#: game/scripts/Terms.cs:105
+msgid "Ablehnen und beenden"
+msgstr "거부하고 종료"
+
+# maschinell vorübersetzt
 #. EN: unknown
-#: game/scripts/TesterServices.cs:24
+#: game/scripts/TesterServices.cs:25
 msgid "unbekannt"
 msgstr "알 수 없음"
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:64
+msgid "Diese Testversion entspricht nicht der Verordnung (EU) 2024/2847 (Cyber Resilience Act) und wird nur befristet zu Testzwecken bereitgestellt."
+msgstr "이 테스트 버전은 규정 (EU) 2024/2847(사이버 복원력법)을 준수하지 않으며, 테스트 목적으로 한시적으로만 제공됩니다."
+
+# maschinell vorübersetzt
 #. EN: Worldfounders {0} is a TEST VERSION, not the finished game.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:76
+#: game/scripts/TesterServices.cs:80
 msgid "Worldfounders {0} ist eine TESTVERSION, nicht das fertige Spiel."
 msgstr "Worldfounders {0}은(는) 테스트 버전이며 완성된 게임이 아닙니다."
 
 # maschinell vorübersetzt
 #. EN: The game is in the middle of development. It is unfinished, may contain bugs and crashes, content is missing or still changing, and saves may become unusable or get lost with updates.
-#: game/scripts/TesterServices.cs:78
+#: game/scripts/TesterServices.cs:82
 msgid "Das Spiel ist mitten in der Entwicklung. Es ist unfertig, kann Fehler und Abstürze enthalten, Inhalte fehlen oder ändern sich noch, und Spielstände können bei Updates unbrauchbar werden oder verloren gehen."
 msgstr "게임은 한창 개발 중입니다. 미완성이며 버그와 충돌이 있을 수 있고, 콘텐츠가 빠져 있거나 아직 바뀌는 중이며, 업데이트로 저장 파일을 쓸 수 없게 되거나 잃을 수 있습니다."
 
 # maschinell vorübersetzt
-#. EN: The test version is for testing only. Please do not pass it on. Report anything you notice at any time with F8.
-#: game/scripts/TesterServices.cs:81
-msgid "Die Testversion dient nur zum Testen. Bitte gib sie nicht weiter. Was dir auffällt, meldest du jederzeit mit F8."
-msgstr "테스트 버전은 테스트 전용입니다. 다른 사람에게 전달하지 마세요. 눈에 띄는 점은 언제든 F8로 알려 주세요."
+#: game/scripts/TesterServices.cs:85
+msgid "Die Testversion dient nur zum Testen. Teile gern den offiziellen Download-Link, aber keine eigenen Kopien der Installationsdateien. Was dir auffällt, meldest du jederzeit mit F8."
+msgstr "테스트 버전은 테스트 전용입니다. 공식 다운로드 링크는 얼마든지 공유해도 되지만, 설치 파일을 직접 복사해 배포하지는 마세요. 발견한 점은 언제든 F8로 알려 주세요."
+
+# maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:87
+msgid "Datenschutz: Beim Start fragt das Spiel bei GitHub nach Updates (dabei sieht GitHub deine IP-Adresse; abschaltbar unter „Über das Spiel“). Mitgezählt wirst du nur, wenn du zustimmst, ohne Kennung. Feedback (F8) verlässt deinen PC nur, wenn du es selbst abschickst."
+msgstr "개인정보: 시작할 때 게임이 GitHub에 업데이트를 문의합니다(GitHub가 IP 주소를 봅니다. \"게임 정보\"에서 끌 수 있음). 동의한 경우에만 식별자 없이 집계됩니다. 피드백(F8)은 직접 보낼 때만 PC 밖으로 나갑니다."
 
 # maschinell vorübersetzt
 #. EN: Understood
-#: game/scripts/TesterServices.cs:82
+#: game/scripts/TesterServices.cs:90
 msgid "Verstanden"
 msgstr "확인"
 
 # maschinell vorübersetzt
 #. EN: {0} {1} · F8 feedback
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:106
+#: game/scripts/TesterServices.cs:114
 msgid "{0} {1} · F8 Feedback"
 msgstr "{0} {1} · F8 피드백"
 
 # maschinell vorübersetzt
 #. EN: Update check not possible.
-#: game/scripts/TesterServices.cs:173
+#: game/scripts/TesterServices.cs:189
 msgid "Update-Prüfung nicht möglich."
 msgstr "업데이트를 확인할 수 없습니다."
 
 # maschinell vorübersetzt
 #. EN: Checking for updates …
-#: game/scripts/TesterServices.cs:175
+#: game/scripts/TesterServices.cs:191
 msgid "Suche nach Updates …"
 msgstr "업데이트 확인 중…"
 
 # maschinell vorübersetzt
 #. EN: No test version published yet.
-#: game/scripts/TesterServices.cs:184
+#: game/scripts/TesterServices.cs:200
 msgid "Noch keine Testversion veröffentlicht."
 msgstr "아직 공개된 테스트 버전이 없습니다."
 
 # maschinell vorübersetzt
 #. EN: Update server not reachable.
-#: game/scripts/TesterServices.cs:184
+#: game/scripts/TesterServices.cs:200
 msgid "Update-Server nicht erreichbar."
 msgstr "업데이트 서버에 연결할 수 없습니다."
 
 # maschinell vorübersetzt
 #. EN: You have the latest version ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:194
+#: game/scripts/TesterServices.cs:210
 msgid "Du hast die neueste Version ({0})."
 msgstr "최신 버전입니다({0})."
 
 # maschinell vorübersetzt
 #. EN: Version {0} skipped.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:199
+#: game/scripts/TesterServices.cs:215
 msgid "Version {0} übersprungen."
 msgstr "버전 {0} 건너뜀."
 
 # maschinell vorübersetzt
 #. EN: New version {0} available.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:200
+#: game/scripts/TesterServices.cs:216
 msgid "Neue Version {0} verfügbar."
 msgstr "새 버전 {0} 사용 가능."
 
 # maschinell vorübersetzt
 #. EN: New test version available
-#: game/scripts/TesterServices.cs:235
+#: game/scripts/TesterServices.cs:254
 msgid "Neue Testversion verfügbar"
 msgstr "새 테스트 버전 사용 가능"
 
 # maschinell vorübersetzt
 #. EN: Version {0} has been released. You are playing {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:238
+#: game/scripts/TesterServices.cs:257
 msgid "Version {0} ist erschienen. Du spielst {1}."
 msgstr "버전 {0}이(가) 출시되었습니다. 현재 {1}을(를) 플레이 중입니다."
 
 # maschinell vorübersetzt
 #. EN: “Install now” downloads the setup, closes the game and updates it. Your saves are kept.
-#: game/scripts/TesterServices.cs:249
+#: game/scripts/TesterServices.cs:268
 msgid "„Jetzt installieren“ lädt das Setup herunter, beendet das Spiel und aktualisiert es. Deine Spielstände bleiben erhalten."
 msgstr "“지금 설치”를 누르면 설치 파일을 내려받고, 게임을 닫은 뒤 업데이트합니다. 저장 파일은 유지됩니다."
 
 # maschinell vorübersetzt
 #. EN: You can download the new version from the download page. Your saves are kept.
-#: game/scripts/TesterServices.cs:250
+#: game/scripts/TesterServices.cs:269
 msgid "Die neue Version kannst du auf der Download-Seite herunterladen. Deine Spielstände bleiben erhalten."
 msgstr "새 버전은 다운로드 페이지에서 받을 수 있습니다. 저장 파일은 유지됩니다."
 
 # maschinell vorübersetzt
 #. EN: Skip this version
-#: game/scripts/TesterServices.cs:258
+#: game/scripts/TesterServices.cs:277
 msgid "Diese Version überspringen"
 msgstr "이 버전 건너뛰기"
 
 # maschinell vorübersetzt
 #. EN: Install now
-#: game/scripts/TesterServices.cs:269
+#: game/scripts/TesterServices.cs:288
 msgid "Jetzt installieren"
 msgstr "지금 설치"
 
 # maschinell vorübersetzt
 #. EN: Open download page
-#: game/scripts/TesterServices.cs:275
+#: game/scripts/TesterServices.cs:294
 msgid "Download-Seite öffnen"
 msgstr "다운로드 페이지 열기"
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:320
+msgid "Die Download-Adresse gehört nicht zur offiziellen Testversion."
+msgstr "이 다운로드 주소는 공식 테스트 버전의 것이 아닙니다."
+
+# maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:323
+msgid "Prüfe die Signatur …"
+msgstr "서명 확인 중…"
+
+# maschinell vorübersetzt
 #. EN: The download could not be started.
-#: game/scripts/TesterServices.cs:293
+#: game/scripts/TesterServices.cs:347
 msgid "Download konnte nicht gestartet werden."
 msgstr "다운로드를 시작할 수 없습니다."
 
 # maschinell vorübersetzt
 #. EN: Downloading …
-#: game/scripts/TesterServices.cs:297
+#: game/scripts/TesterServices.cs:351
 msgid "Lade herunter …"
 msgstr "다운로드 중…"
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:358
+msgid " Aus Sicherheitsgründen wird nichts automatisch installiert. Lade das Setup bitte selbst von der Download-Seite."
+msgstr " 보안상 아무것도 자동으로 설치되지 않습니다. 다운로드 페이지에서 설치 파일을 직접 받아 주세요."
+
+# maschinell vorübersetzt
 #. EN: Downloading … {0:0.0} of {1:0.0} MB
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:306
+#: game/scripts/TesterServices.cs:374
 msgid "Lade herunter … {0:0.0} von {1:0.0} MB"
 msgstr "다운로드 중… {1:0.0} MB 중 {0:0.0} MB"
 
 # maschinell vorübersetzt
 #. EN: Download failed (HTTP {0}). You can also get the setup from the download page.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:317
+#: game/scripts/TesterServices.cs:385
 msgid "Download fehlgeschlagen (HTTP {0}). Du kannst das Setup auch von der Download-Seite laden."
 msgstr "다운로드 실패(HTTP {0}). 설치 파일은 다운로드 페이지에서도 받을 수 있습니다."
 
 # maschinell vorübersetzt
+#: game/scripts/TesterServices.cs:394
+msgid "Die heruntergeladene Datei ist beschädigt oder verändert."
+msgstr "다운로드한 파일이 손상되었거나 변경되었습니다."
+
+# maschinell vorübersetzt
 #. EN: Starting the installation …
-#: game/scripts/TesterServices.cs:321
+#: game/scripts/TesterServices.cs:397
 msgid "Starte die Installation …"
 msgstr "설치를 시작하는 중…"
 
 # maschinell vorübersetzt
 #. EN: The setup could not be started. It is here: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/TesterServices.cs:327
+#: game/scripts/TesterServices.cs:403
 msgid "Das Setup konnte nicht gestartet werden. Es liegt hier: {0}"
 msgstr "설치 파일을 실행할 수 없습니다. 위치: {0}"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:15
+msgid "Zwischen bewohnten Regionen entstehen Pfade von selbst. Der Statthalter baut Fahrwege und später Chausseen, wo viel Verkehr läuft, Tunnel durchs Gebirge, und Fähren oder Brücken, wo schmales Wasser das Land trennt. Waren gehen den billigsten Weg: über Land, per Fähre, über Brücken oder per Schiff (verladen wird nur in Siedlungen an der Küste, ein Hafen verlädt schneller). Ohne Weg kein Handel."
+msgstr "사람이 사는 지역 사이에는 오솔길이 저절로 생깁니다. 총독은 교통이 많은 곳에 수레길과 나중에는 포장도로를, 산에는 터널을, 좁은 물이 땅을 가르는 곳에는 나룻배나 다리를 건설합니다. 물자는 가장 싼 경로로 갑니다: 육로, 나룻배, 다리, 또는 선박(선적은 해안 정착지에서만 가능하며, 항구가 있으면 더 빠름). 길이 없으면 무역도 없습니다."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:23
+msgid "Wegenetz im eigenen Land"
+msgstr "자국 도로망"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:24
+msgid "Pfade {0} · Fahrwege {1} · Chausseen {2} · Tunnel {3} · Fähren {4} · Brücken {5}"
+msgstr "오솔길 {0} · 수레길 {1} · 포장도로 {2} · 터널 {3} · 나룻배 {4} · 다리 {5}"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:25
+msgid "Gute Wege und Brücken stärken die Staatsaufgabe Infrastruktur (+{0:0} Punkte)."
+msgstr "좋은 길과 다리는 국가 과제 \"기반 시설\"을 강화합니다(+{0:0}점)."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:29
+msgid "Handelswege"
+msgstr "무역로"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:31
+msgid "Noch keine Handelspartner (Handelsabkommen nötig) oder kein Weg zu ihnen."
+msgstr "아직 교역 상대가 없거나(교역 협정 필요) 그들에게 가는 길이 없습니다."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:35
+msgid "Partner"
+msgstr "상대"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:35
+msgid "Weg"
+msgstr "경로"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:35
+msgid "Reisetage"
+msgstr "이동 일수"
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:47
+msgid "Kein Weg zu: {0}. Wasser trennt uns, und keine Siedlung liegt dort am Meer. Eine Fähre oder Brücke würde helfen."
+msgstr "경로 없음: {0}. 물이 우리를 가르고 있으며, 그곳의 우리 정착지는 바다에 접해 있지 않습니다. 나룻배나 다리가 도움이 됩니다."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:55
+msgid "{0} zwischen {1} und {2} · {3:0} % · fertig {4}"
+msgstr "{1}와(과) {2} 사이 {0} · {3:0} % · 완공 {4}"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:60
+msgid "Vorschläge des Statthalters"
+msgstr "총독의 제안"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:63
+msgid "Im Moment lohnt sich kein neuer Weg (oder es fehlen die Erkenntnisse Wegebau, Fährwesen, Brückenbau)."
+msgstr "지금은 새 길을 낼 가치가 없습니다(또는 지식 도로 건설, 나룻배 운영, 교량 건설이 부족함)."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:67
+msgid "Der Statthalter baut diese Wege selbst, sobald Geld und Baustoffe reichen. Mit „Bauen“ gibst du einen sofort in Auftrag."
+msgstr "자금과 건축 자재가 충분해지면 총독이 이 길들을 자동으로 건설합니다. \"건설\"로 즉시 발주할 수 있습니다."
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:68
+msgid "Der Statthalter ist abgeschaltet: Wege entstehen nur, wenn du sie in Auftrag gibst."
+msgstr "총독이 꺼져 있습니다: 길은 직접 발주할 때만 건설됩니다."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/TrafficTab.cs:72
+msgid "{0} zwischen {1} und {2} · {3} · {4:0} Tage · Nutzen {5:0.0}"
+msgstr "{1}와(과) {2} 사이 {0} · {3} · {4:0}일 · 효용 {5:0.0}"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:87
+msgid "Schiff"
+msgstr "선박"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:88 src/Worldfounders.Core/Simulation/Ways.cs:102 src/Worldfounders.Core/Simulation/Ways.cs:110
+msgid "Fähre"
+msgstr "나룻배"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:89
+msgid "Brücke"
+msgstr "다리"
+
+# maschinell vorübersetzt
+#: game/scripts/TrafficTab.cs:90
+msgid "Land"
+msgstr "육로"
 
 # maschinell vorübersetzt
 #. EN: Or
@@ -6444,7 +6793,7 @@ msgstr "원자재"
 
 # maschinell vorübersetzt
 #. EN: Crafts & industry
-#: src/Worldfounders.Core/Simulation/Buildings.cs:130 src/Worldfounders.Core/Simulation/Entities.cs:193 src/Worldfounders.Core/Simulation/Research.cs:201
+#: src/Worldfounders.Core/Simulation/Buildings.cs:130 src/Worldfounders.Core/Simulation/Entities.cs:193 src/Worldfounders.Core/Simulation/Research.cs:215
 msgid "Handwerk & Industrie"
 msgstr "수공업과 산업"
 
@@ -7195,7 +7544,7 @@ msgstr "{1}의 정착민 {0:0}명이 {2}(으)로 이주해 {3}을(를) 세웁니
 
 # maschinell vorübersetzt
 #. EN: Unknown region.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:187
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:187 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:490
 msgid "Unbekannte Region."
 msgstr "알 수 없는 지역입니다."
 
@@ -7213,31 +7562,31 @@ msgstr "육지 지역만 표시할 수 있습니다."
 
 # maschinell vorübersetzt
 #. EN: The region already belongs to you.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:191 src/Worldfounders.Core/Simulation/GameSession.cs:283
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:191 src/Worldfounders.Core/Simulation/GameSession.cs:285
 msgid "Die Region gehört bereits dir."
 msgstr "이 지역은 이미 당신의 것입니다."
 
 # maschinell vorübersetzt
 #. EN: The region is unexplored.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:194 src/Worldfounders.Core/Simulation/GameSession.cs:282
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:194 src/Worldfounders.Core/Simulation/GameSession.cs:284
 msgid "Die Region ist unerforscht."
 msgstr "이 지역은 탐사되지 않았습니다."
 
 # maschinell vorübersetzt
 #. EN: The region belongs to another state.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:195 src/Worldfounders.Core/Simulation/GameSession.cs:283
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:195 src/Worldfounders.Core/Simulation/GameSession.cs:285
 msgid "Die Region gehört einem anderen Staat."
 msgstr "이 지역은 다른 국가의 것입니다."
 
 # maschinell vorübersetzt
 #. EN: Too hostile to life for a settlement.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:196 src/Worldfounders.Core/Simulation/GameSession.cs:286
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:196 src/Worldfounders.Core/Simulation/GameSession.cs:288
 msgid "Zu lebensfeindlich für eine Siedlung."
 msgstr "정착하기에는 생존 환경이 너무 혹독합니다."
 
 # maschinell vorübersetzt
 #. EN: Unknown command.
-#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:202 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:428 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:183 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:123 src/Worldfounders.Core/Simulation/GameSession.Society.cs:154 src/Worldfounders.Core/Simulation/GameSession.cs:250
+#: src/Worldfounders.Core/Simulation/GameSession.Colonization.cs:202 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:429 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:183 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:123 src/Worldfounders.Core/Simulation/GameSession.Society.cs:154 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:728 src/Worldfounders.Core/Simulation/GameSession.cs:252
 msgid "Unbekannter Befehl."
 msgstr "알 수 없는 명령입니다."
 
@@ -7262,255 +7611,255 @@ msgstr "총독은 스스로 정착하지 않습니다(경제 창에서 켜세요
 
 # maschinell vorübersetzt
 #. EN: unreliable
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:82
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:81
 msgid "unzuverlässig"
 msgstr "신뢰할 수 없음"
 
 # maschinell vorübersetzt
 #. EN: doubtful
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:83
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:82
 msgid "zweifelhaft"
 msgstr "의심스러움"
 
 # maschinell vorübersetzt
 #. EN: unrated
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:84
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:83
 msgid "unbeschrieben"
 msgstr "평가 없음"
 
 # maschinell vorübersetzt
 #. EN: reliable
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:85
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:84
 msgid "verlässlich"
 msgstr "신뢰할 수 있음"
 
 # maschinell vorübersetzt
 #. EN: highly respected
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:86
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:85
 msgid "hoch angesehen"
 msgstr "매우 존경받음"
 
 # maschinell vorübersetzt
 #. EN: Supply contract {0}: {1} delivered only {2:0} of {3:0} and pays a penalty of {4}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:138
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:139
 msgid "Liefervertrag {0}: {1} hat nur {2:0} von {3:0} geliefert und zahlt {4} Vertragsstrafe."
 msgstr "공급 계약 {0}: {1}이(가) {3:0} 중 {2:0}만 납품하고 위약금 {4}을(를) 냅니다."
 
 # maschinell vorübersetzt
 #. EN: The supply contract for {0} between {1} and {2} has expired{3}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:148
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:149
 msgid "Liefervertrag über {0} zwischen {1} und {2} ist ausgelaufen{3}."
 msgstr "{1}와(과) {2} 사이의 {0} 공급 계약이 만료되었습니다{3}."
 
 # maschinell vorübersetzt
 #. EN:  and was fulfilled
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:148
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:149
 msgid " und wurde erfüllt"
 msgstr " (이행 완료)"
 
 # maschinell vorübersetzt
 #. EN: {0} accepts the supply contract for {1:0} {2} a month.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:197
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:198
 msgid "{0} nimmt den Liefervertrag über {1:0} {2} im Monat an."
 msgstr "{0}이(가) 월 {1:0} {2} 공급 계약을 수락합니다."
 
 # maschinell vorübersetzt
 #. EN: {0} declines the supply contract for {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:198
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:199
 msgid "{0} lehnt den Liefervertrag über {1} ab."
 msgstr "{0}이(가) {1} 공급 계약을 거절합니다."
 
 # maschinell vorübersetzt
 #. EN: would like to buy {0:0} {1} a month from us
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:204
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:205
 msgid "möchte von uns {0:0} {1} im Monat kaufen"
 msgstr "우리에게서 월 {0:0} {1}을(를) 사고 싶어 합니다"
 
 # maschinell vorübersetzt
 #. EN: offers to deliver {0:0} {1} a month to us
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:205
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:206
 msgid "bietet an, uns {0:0} {1} im Monat zu liefern"
 msgstr "우리에게 월 {0:0} {1}을(를) 공급하겠다고 제안합니다"
 
 # maschinell vorübersetzt
 #. EN: {0} {1}, at {2:0.##} T per unit for {3} years (supply contract).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:206
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:207
 msgid "{0} {1}, zu {2:0.##} T je Einheit über {3} Jahre (Liefervertrag)."
 msgstr "{0} {1}, 단위당 {2:0.##} T, {3}년간(공급 계약)."
 
 # maschinell vorübersetzt
 #. EN: Supply contract with {0} concluded: {1:0} {2} a month at {3:0.##} T, {4} years.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:229
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:230
 msgid "Liefervertrag mit {0} geschlossen: {1:0} {2} im Monat zu {3:0.##} T, {4} Jahre."
 msgstr "{0}와(과) 공급 계약 체결: 월 {1:0} {2}, {3:0.##} T, {4}년."
 
 # maschinell vorübersetzt
 #. EN: The loan between {0} and {1} has been repaid.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:259
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:260
 msgid "Das Darlehen zwischen {0} und {1} ist zurückgezahlt."
 msgstr "{0}와(과) {1} 사이의 대출이 상환되었습니다."
 
 # maschinell vorübersetzt
 #. EN: {0} asks for a loan of {1}, to be repaid in {2} monthly instalments at {3:0} % interest.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:281
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:282
 msgid "{0} bittet um ein Darlehen über {1}, zurückzuzahlen in {2} Monatsraten mit {3:0} % Zins."
 msgstr "{0}이(가) {1}의 대출을 요청합니다. {2}회 월 분할 상환, 이자 {3:0} %."
 
 # maschinell vorübersetzt
 #. EN: Needs the insight “{0}”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:316 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:402 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:52 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:25 src/Worldfounders.Core/Simulation/GameSession.Society.cs:61 src/Worldfounders.Core/Simulation/GameSession.Society.cs:88 src/Worldfounders.Core/Simulation/GameSession.Society.cs:159
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:317 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:403 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:52 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:25 src/Worldfounders.Core/Simulation/GameSession.Society.cs:61 src/Worldfounders.Core/Simulation/GameSession.Society.cs:88 src/Worldfounders.Core/Simulation/GameSession.Society.cs:159 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:493
 msgid "Braucht die Erkenntnis „{0}“."
 msgstr "지식 \"{0}\"이(가) 필요합니다."
 
 # maschinell vorübersetzt
 #. EN: Needs a trade agreement first.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:318
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:319
 msgid "Braucht zuerst ein Handelsabkommen."
 msgstr "먼저 교역 협정이 필요합니다."
 
 # maschinell vorübersetzt
 #. EN: There is an embargo between the two states.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:319
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:320
 msgid "Zwischen beiden Staaten besteht ein Embargo."
 msgstr "두 국가 사이에 금수 조치가 있습니다."
 
 # maschinell vorübersetzt
 #. EN: Geologist exchange with {0}: we know {1} more deposits.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:366
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:367
 msgid "Geologenaustausch mit {0}: Wir kennen {1} weitere Vorkommen."
 msgstr "{0}와(과) 지질학자 교류: 매장지를 {1}곳 더 알게 되었습니다."
 
 # maschinell vorübersetzt
 #. EN: Unknown state.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:399 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:415 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:418 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:172 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:180 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:66 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:99 src/Worldfounders.Core/Simulation/GameSession.cs:172
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:400 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:416 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:419 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:172 src/Worldfounders.Core/Simulation/GameSession.Diplomacy.cs:180 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:66 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:99 src/Worldfounders.Core/Simulation/GameSession.cs:172
 msgid "Unbekannter Staat."
 msgstr "알 수 없는 국가입니다."
 
 # maschinell vorübersetzt
 #. EN: Needs a trade agreement (and no embargo).
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:400
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:401
 msgid "Braucht ein Handelsabkommen (und kein Embargo)."
 msgstr "교역 협정이 필요합니다(금수 조치가 없어야 함)."
 
 # maschinell vorübersetzt
 #. EN: Unknown good.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:403
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:404
 msgid "Unbekanntes Gut."
 msgstr "알 수 없는 물품입니다."
 
 # maschinell vorübersetzt
 #. EN: Quantity must be between 1 and 5000 a month.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:404
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:405
 msgid "Menge muss zwischen 1 und 5000 im Monat liegen."
 msgstr "수량은 월 1~5000이어야 합니다."
 
 # maschinell vorübersetzt
 #. EN: Term must be between 6 and 120 months.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:405
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:406
 msgid "Laufzeit muss zwischen 6 und 120 Monaten liegen."
 msgstr "기간은 6~120개월이어야 합니다."
 
 # maschinell vorübersetzt
 #. EN: Can be offered again in {0} days.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:407
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:408
 msgid "Erst in {0} Tagen wieder anbieten."
 msgstr "{0}일 후에 다시 제안할 수 있습니다."
 
 # maschinell vorübersetzt
 #. EN: This offer does not exist (any more).
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:411
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:412
 msgid "Dieses Angebot gibt es nicht (mehr)."
 msgstr "이 제안은 (더 이상) 존재하지 않습니다."
 
 # maschinell vorübersetzt
 #. EN: This contract does not exist.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:413
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:414
 msgid "Diesen Vertrag gibt es nicht."
 msgstr "이 계약은 존재하지 않습니다."
 
 # maschinell vorübersetzt
 #. EN: That already applies.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:416 src/Worldfounders.Core/Simulation/GameSession.Society.cs:105
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:417 src/Worldfounders.Core/Simulation/GameSession.Society.cs:105
 msgid "Das gilt bereits."
 msgstr "이미 적용 중입니다."
 
 # maschinell vorübersetzt
 #. EN: A gift should be worth at least 10 thalers.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:419
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:420
 msgid "Ein Geschenk sollte mindestens 10 Taler wert sein."
 msgstr "선물은 최소 10탈러의 가치가 있어야 합니다."
 
 # maschinell vorübersetzt
 #. EN: There is not that much money in the treasury.
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:420 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:425
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:421 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:426
 msgid "So viel Geld ist nicht in der Kasse."
 msgstr "국고에 그만큼의 돈이 없습니다."
 
 # maschinell vorübersetzt
 #. EN: This request does not exist (any more).
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:424
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:425
 msgid "Diese Bitte gibt es nicht (mehr)."
 msgstr "이 요청은 (더 이상) 존재하지 않습니다."
 
 # maschinell vorübersetzt
 #. EN: Supply contract for {0} with {1} cancelled early.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:458
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:459
 msgid "Liefervertrag über {0} mit {1} vorzeitig gekündigt."
 msgstr "{1}와(과)의 {0} 공급 계약을 조기 해지했습니다."
 
 # maschinell vorübersetzt
 #. EN: {0} cancels the supply contract for {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:459
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:460
 msgid "{0} kündigt den Liefervertrag über {1}."
 msgstr "{0}이(가) {1} 공급 계약을 해지합니다."
 
 # maschinell vorübersetzt
 #. EN: Embargo against {0}: no more trade between the two states.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:472
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:473
 msgid "Embargo gegen {0}: Kein Handel mehr zwischen beiden Staaten."
 msgstr "{0}에 금수 조치: 두 국가 간 무역이 중단됩니다."
 
 # maschinell vorübersetzt
 #. EN: {0} imposes an embargo on us: no more trade.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:473
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:474
 msgid "{0} verhängt ein Embargo gegen uns: Kein Handel mehr."
 msgstr "{0}이(가) 우리에게 금수 조치를 내립니다: 무역 중단."
 
 # maschinell vorübersetzt
 #. EN: Embargo against {0} lifted.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:479
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:480
 msgid "Embargo gegen {0} aufgehoben."
 msgstr "{0}에 대한 금수 조치를 해제했습니다."
 
 # maschinell vorübersetzt
 #. EN: Gift of {0} to {1}: relations improve by {2:0} points.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:491
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:492
 msgid "Geschenk über {0} an {1}: Die Beziehung bessert sich um {2:0} Punkte."
 msgstr "{1}에게 {0} 선물: 관계가 {2:0}점 개선됩니다."
 
 # maschinell vorübersetzt
 #. EN: Loan of {0} granted to {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:501
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:502
 msgid "Darlehen über {0} an {1} gewährt."
 msgstr "{1}에게 {0} 대출을 승인했습니다."
 
@@ -7748,7 +8097,7 @@ msgstr "이곳과 인접 주에 알려진 {0} 매장지가 없습니다."
 # maschinell vorübersetzt
 #. EN: Not enough supplies ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:76 src/Worldfounders.Core/Simulation/GameSession.cs:182 src/Worldfounders.Core/Simulation/GameSession.cs:290
+#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:76 src/Worldfounders.Core/Simulation/GameSession.cs:182 src/Worldfounders.Core/Simulation/GameSession.cs:292
 msgid "Nicht genug Vorräte ({0})."
 msgstr "보급품이 부족합니다({0})."
 
@@ -7794,6 +8143,7 @@ msgid "Dein Staat gehört schon zu einem Staatenbund."
 msgstr "당신의 국가는 이미 연맹에 속해 있습니다."
 
 # maschinell vorübersetzt
+#. EN: Name:
 #: src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:61 src/Worldfounders.Core/Simulation/GameSession.Society.cs:119 src/Worldfounders.Core/Simulation/GameSession.Society.cs:147
 msgid "Name: "
 msgstr "이름: "
@@ -8461,6 +8811,85 @@ msgid "{0} tritt in die {1} ein. {2}"
 msgstr "{0}이(가) {1}에 들어섭니다. {2}"
 
 # maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:491
+msgid "Wege führen nur über Land."
+msgstr "길은 육지로만 낼 수 있습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:496
+msgid "Eine Seite muss zum eigenen Land gehören, die andere zum eigenen Land oder zu einem Handelspartner."
+msgstr "한쪽은 자국에, 다른 쪽은 자국이나 교역 상대에 속해야 합니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:497
+msgid "Hier wird schon gebaut."
+msgstr "이곳은 이미 공사 중입니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:500
+msgid "Hier trennt kein schmales Wasser die beiden Regionen."
+msgstr "여기서는 좁은 물이 두 지역을 가르지 않습니다."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:502
+msgid "Das Wasser ist hier zu breit für eine {0}."
+msgstr "이곳의 물은 너무 넓어 건설할 수 없습니다: {0}."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:503
+msgid "Hier gibt es schon eine {0}."
+msgstr "이곳에 이미 있습니다: {0}."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:506
+msgid "Die beiden Regionen grenzen nicht aneinander."
+msgstr "두 지역은 서로 맞닿아 있지 않습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:511
+msgid "Hier gibt es schon einen Fahrweg."
+msgstr "이곳에 이미 수레길이 있습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:513
+msgid "Hier gibt es schon eine Chaussee."
+msgstr "이곳에 이미 포장도로가 있습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:513
+msgid "Erst einen Fahrweg bauen."
+msgstr "먼저 수레길을 건설하세요."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:515
+msgid "Hier gibt es schon einen Tunnel."
+msgstr "이곳에 이미 터널이 있습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:516
+msgid "Tunnel lohnen nur im Gebirge."
+msgstr "터널은 산악 지대에서만 가치가 있습니다."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:547
+msgid "Baubeginn: {0} zwischen {1} und {2}."
+msgstr "착공: {1}와(과) {2} 사이 {0}."
+
+# maschinell vorübersetzt
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:584
+msgid "{0} zwischen {1} und {2} ist fertig."
+msgstr "{1}와(과) {2} 사이 {0} 완공."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/GameSession.Ways.cs:727
+msgid "Nicht genug Baustoffe, Holz, Werkzeug oder Taler."
+msgstr "건축 자재, 목재, 도구 또는 탈러가 부족합니다."
+
+# maschinell vorübersetzt
 #. EN: January
 #: src/Worldfounders.Core/Simulation/GameSession.cs:139
 msgid "Januar"
@@ -8676,82 +9105,82 @@ msgstr "연구 예산은 0~{0:P0} 사이여야 합니다."
 
 # maschinell vorübersetzt
 #. EN: Only land regions can be settled.
-#: src/Worldfounders.Core/Simulation/GameSession.cs:281
+#: src/Worldfounders.Core/Simulation/GameSession.cs:283
 msgid "Nur Landregionen können besiedelt werden."
 msgstr "육지 지역에만 정착할 수 있습니다."
 
 # maschinell vorübersetzt
 #. EN: Settling is already under way.
-#: src/Worldfounders.Core/Simulation/GameSession.cs:285
+#: src/Worldfounders.Core/Simulation/GameSession.cs:287
 msgid "Die Besiedlung läuft bereits."
 msgstr "정착이 이미 진행 중입니다."
 
 # maschinell vorübersetzt
 #. EN: Not reachable: at most one free region away over land or {0:0} km by sea from your own territory.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:287
+#: src/Worldfounders.Core/Simulation/GameSession.cs:289
 msgid "Nicht erreichbar: höchstens eine freie Region weit über Land oder {0:0} km Seeweg zu eigenem Gebiet."
 msgstr "도달할 수 없습니다: 자국 영토에서 육로로 빈 지역 하나, 또는 해로로 {0:0} km까지입니다."
 
 # maschinell vorübersetzt
 #. EN: At most {0} settling(s) at the same time (every four settlements from the level “settlement” allow one more).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:289
+#: src/Worldfounders.Core/Simulation/GameSession.cs:291
 msgid "Höchstens {0} Besiedlung(en) gleichzeitig (je vier Siedlungen ab Stufe Siedlung erlauben eine weitere)."
 msgstr "동시 정착은 최대 {0}건입니다(\"마을\" 레벨 이상 정착지 4곳마다 1건 추가)."
 
 # maschinell vorübersetzt
 #. EN: No settlement can spare {0:0} colonists (needs {1:0} inhabitants and must not already have colonists on the way).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:292
+#: src/Worldfounders.Core/Simulation/GameSession.cs:294
 msgid "Keine Siedlung kann {0:0} Kolonisten abgeben (braucht {1:0} Einwohner und darf nicht schon Kolonisten unterwegs haben)."
 msgstr "정착민 {0:0}명을 내줄 수 있는 정착지가 없습니다(주민 {1:0}명 필요, 이동 중인 정착민이 없어야 함)."
 
 # maschinell vorübersetzt
 #. EN: Settling of {0} cancelled; the colonists return home.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:435
+#: src/Worldfounders.Core/Simulation/GameSession.cs:437
 msgid "Besiedlung von {0} abgebrochen; die Kolonisten kehren heim."
 msgstr "{0} 정착 취소. 정착민이 귀환합니다."
 
 # maschinell vorübersetzt
 #. EN: {0}: construction of {1} cancelled, half of the goods come back.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:478
+#: src/Worldfounders.Core/Simulation/GameSession.cs:480
 msgid "{0}: Bau von {1} abgebrochen, die Hälfte der Güter kommt zurück."
 msgstr "{0}: {1} 건설 취소, 물자의 절반이 돌아옵니다."
 
 # maschinell vorübersetzt
 #. EN: The settlers from {0} land in {1} and found {2}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:540
+#: src/Worldfounders.Core/Simulation/GameSession.cs:545
 msgid "Die Siedler von {0} landen in {1} und gründen {2}."
 msgstr "{0}의 정착민이 {1}에 상륙해 {2}을(를) 세웁니다."
 
 # maschinell vorübersetzt
 #. EN: {0} has been settled by {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:684
+#: src/Worldfounders.Core/Simulation/GameSession.cs:695
 msgid "{0} wurde von {1} besiedelt."
 msgstr "{0}은(는) {1}이(가) 정착했습니다."
 
 # maschinell vorübersetzt
 #. EN: {0} now belongs to {1}: outpost {2} founded.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:687
+#: src/Worldfounders.Core/Simulation/GameSession.cs:698
 msgid "{0} gehört jetzt zu {1}: Außenposten {2} gegründet."
 msgstr "{0}은(는) 이제 {1}의 것입니다: 전초기지 {2} 건설."
 
 # maschinell vorübersetzt
 #. EN: {0} is now a {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.cs:718
+#: src/Worldfounders.Core/Simulation/GameSession.cs:729
 msgid "{0} ist jetzt eine {1}."
 msgstr "{0}은(는) 이제 {1}입니다."
 
 # maschinell vorübersetzt
 #. EN: Scouts: the continent is fully explored.
-#: src/Worldfounders.Core/Simulation/GameSession.cs:844
+#: src/Worldfounders.Core/Simulation/GameSession.cs:855
 msgid "Kundschafter: Der Kontinent ist vollständig erkundet."
 msgstr "정찰병: 대륙이 완전히 탐사되었습니다."
 
@@ -9458,20 +9887,110 @@ msgid "Sektionen und Lehrbücher: Ärzte wissen, was sie behandeln (Sterblichkei
 msgstr "해부와 교본: 의사는 무엇을 치료하는지 안다(사망률 −7 %, 전염병 사망 감소)."
 
 # maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:188
+msgid "Wegebau"
+msgstr "도로 건설"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:189
+msgid "Gräben, Kies und Knüppeldämme: Fahrwege für Karren und Fuhrwerke zwischen den Siedlungen."
+msgstr "도랑, 자갈, 통나무길: 정착지 사이 손수레와 짐마차를 위한 수레길."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:189
+msgid "Fahrwege (der Statthalter baut sie aus)"
+msgstr "수레길(총독이 건설)"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:190
+msgid "Fährwesen"
+msgstr "나룻배 운영"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:191
+msgid "Fährboote, Seile und Anleger: Fähren über schmale Meerengen und Seen."
+msgstr "나룻배, 밧줄, 선착장: 좁은 해협과 호수를 건너는 나룻배."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:191
+msgid "Fähren über schmales Wasser"
+msgstr "좁은 물을 건너는 나룻배"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:192
+msgid "Brückenbau"
+msgstr "교량 건설"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:193
+msgid "Joche aus Eichenstämmen: Holzbrücken über die schmalsten Meerengen und Seen."
+msgstr "참나무 줄기로 만든 교각: 가장 좁은 해협과 호수에 놓는 목조 다리."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:193
+msgid "Holzbrücken"
+msgstr "목조 다리"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:194
+msgid "Chausseebau"
+msgstr "포장도로 건설"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:195
+msgid "Gewölbte Steinbahnen mit Gräben und Meilensteinen: schnell und bei jedem Wetter befahrbar."
+msgstr "배수로와 이정표가 있는 둥근 석조 도로: 빠르고 어떤 날씨에도 통행 가능."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:195
+msgid "Chausseen"
+msgstr "포장도로"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:196
+msgid "Steinbrückenbau"
+msgstr "석교 건설"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:197
+msgid "Gemauerte Bögen auf Pfeilern: Steinbrücken auch über breitere Meerengen."
+msgstr "교각 위의 석조 아치: 더 넓은 해협에도 석교를 놓을 수 있음."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:197
+msgid "Steinbrücken"
+msgstr "석교"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:198
+msgid "Tunnelbau"
+msgstr "터널 건설"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:199
+msgid "Vortrieb mit Schlägel, Eisen und Pulver: Tunnel unter Gebirgen hindurch."
+msgstr "망치, 쇠, 화약으로 굴진: 산 아래를 지나는 터널."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Research.cs:199
+msgid "Tunnel im Gebirge"
+msgstr "산악 터널"
+
+# maschinell vorübersetzt
 #. EN: Agriculture & medicine
-#: src/Worldfounders.Core/Simulation/Research.cs:200
+#: src/Worldfounders.Core/Simulation/Research.cs:214
 msgid "Landwirtschaft & Medizin"
 msgstr "농업과 의학"
 
 # maschinell vorübersetzt
 #. EN: Natural science
-#: src/Worldfounders.Core/Simulation/Research.cs:202
+#: src/Worldfounders.Core/Simulation/Research.cs:216
 msgid "Naturwissenschaft"
 msgstr "자연 과학"
 
 # maschinell vorübersetzt
 #. EN: Society & administration
-#: src/Worldfounders.Core/Simulation/Research.cs:203
+#: src/Worldfounders.Core/Simulation/Research.cs:217
 msgid "Gesellschaft & Verwaltung"
 msgstr "사회와 행정"
 
@@ -10238,3 +10757,98 @@ msgstr "중(육지 지역 약 940개)"
 #: src/Worldfounders.Core/Simulation/StartOptions.cs:79
 msgid "Welt {0}, {1}, Besiedlung {2}, Seuchen {3}, {4} NPC-Staaten"
 msgstr "세계 {0}, {1}, 정착 {2}, 전염병 {3}, AI 국가 {4}"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:92
+msgid "Pfad"
+msgstr "오솔길"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:93 src/Worldfounders.Core/Simulation/Ways.cs:107
+msgid "Fahrweg"
+msgstr "수레길"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:94 src/Worldfounders.Core/Simulation/Ways.cs:108
+msgid "Chaussee"
+msgstr "포장도로"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:95
+msgid "kein Weg"
+msgstr "경로 없음"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:100 src/Worldfounders.Core/Simulation/Ways.cs:111
+msgid "Holzbrücke"
+msgstr "목조 다리"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:101 src/Worldfounders.Core/Simulation/Ways.cs:112
+msgid "Steinbrücke"
+msgstr "석교"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:109
+msgid "Tunnel"
+msgstr "터널"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:117
+msgid "über Land"
+msgstr "육로로"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:118
+msgid "Verladen aufs Schiff"
+msgstr "선박에 선적"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:119
+msgid "per Schiff"
+msgstr "선박으로"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:120
+msgid "Entladen"
+msgstr "하역"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:121
+msgid "per Fähre"
+msgstr "나룻배로"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Simulation/Ways.cs:122
+msgid "über die Brücke"
+msgstr "다리를 건너"
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:85
+msgid "Die neue Version ist nicht signiert."
+msgstr "새 버전에 서명이 없습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:86
+msgid "Die Signatur der neuen Version ist ungültig."
+msgstr "새 버전의 서명이 유효하지 않습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:87
+msgid "Das Setup fehlt in der signierten Prüfsummenliste."
+msgstr "서명된 체크섬 목록에 설치 파일이 없습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:88
+msgid "Prüfsummen von GitHub und Signatur stimmen nicht überein."
+msgstr "GitHub의 체크섬과 서명이 일치하지 않습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:92
+msgid "Für die neue Version liegt keine Prüfsumme vor."
+msgstr "새 버전의 체크섬이 없습니다."
+
+# maschinell vorübersetzt
+#: src/Worldfounders.Core/Updates/UpdateVerifier.cs:93
+msgid "Prüfsumme von GitHub"
+msgstr "GitHub의 체크섬"
