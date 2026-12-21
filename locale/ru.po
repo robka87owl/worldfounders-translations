@@ -8,6 +8,151 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Source-Language: de\n"
 
+#: game/scripts/AdvisorPanel.cs:65
+msgid "Ratgeber einklappen oder aufklappen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:67
+msgid "Ratgeber abschalten (unter Menü › Einstellungen › Spiel wieder einschaltbar)"
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Show
+#: game/scripts/AdvisorPanel.cs:81 game/scripts/EventsWindow.cs:179 game/scripts/FameWindow.cs:129 game/scripts/FameWindow.cs:185 game/scripts/FameWindow.cs:215
+msgid "Zeigen"
+msgstr "Показать"
+
+#: game/scripts/AdvisorPanel.cs:81
+msgid "Öffnet das passende Fenster"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:83 game/scripts/AdvisorPanel.cs:155
+msgid "Überspringen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:83
+msgid "Diese Aufgabe auslassen und zur nächsten gehen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/AdvisorPanel.cs:151
+msgid "RATGEBER · Aufgabe {0} von {1}"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:160
+msgid "RATGEBER"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:161
+msgid "Einstieg geschafft"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:162
+msgid "Ihr kennt jetzt die wichtigsten Fenster. Weitere Erklärungen stehen in den Tooltips der Kopfleiste. Den Ratgeber könnt ihr unter Menü › Einstellungen › Spiel wieder einschalten."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:164
+msgid "Fertig"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:187
+msgid "Ratgeber aus. Unter Menü › Einstellungen › Spiel lässt er sich wieder einschalten."
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Choose landing site
+#: game/scripts/AdvisorPanel.cs:204 game/scripts/GameUi.cs:1286 game/scripts/Main.cs:1409
+msgid "Landeplatz wählen"
+msgstr "Выбрать место высадки"
+
+#: game/scripts/AdvisorPanel.cs:205
+msgid "Wählt auf der Karte eine freie Küstenprovinz für eure Landungsflotte. Dort entsteht eure Hauptstadt."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:206
+msgid "Eure Hauptstadt"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:207
+msgid "Klickt auf eure Hauptstadt. Das Feld rechts zeigt Einwohner, Vorräte, Bauten und was die Siedlung gerade braucht."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:209
+msgid "Meldungen lesen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:210
+msgid "Was in eurem Staat geschieht, steht im Ereignisfenster (Schriftrolle in der Kopfleiste oder Taste N). Ein Klick auf eine Meldung zeigt den Ort auf der Karte."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:212
+msgid "Etwas bauen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:213
+msgid "Der Statthalter baut von selbst, aber ihr gebt die Richtung vor. Öffnet den Ausbau eurer Hauptstadt und gebt selbst einen Bau in Auftrag."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:215
+msgid "Forschung wählen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:216
+msgid "Eure Gelehrten brauchen ein Ziel. Wählt im Forschungsbaum eine Erkenntnis; sie schaltet neue Bauten, Gesetze und Kennzahlen frei."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:218
+msgid "Haushalt und Steuern"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:219
+msgid "Unter „Wirtschaft“ seht ihr Einnahmen, Ausgaben und den Steuersatz. Höhere Steuern füllen die Kasse, kosten aber Zufriedenheit."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:221
+msgid "Das Land besiedeln"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:222
+msgid "Siedler ziehen von selbst in gute Nachbarprovinzen. Klickt eine Provinz neben eurer Hauptstadt an, um sie zu bevorzugen oder dort gezielt eine Siedlung zu gründen."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:224
+msgid "Ein Gesetz ändern"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:225
+msgid "Gesetze bestimmen, wie euer Staat geführt wird. Im Fenster „Staat“, Reiter „Gesetze“, seht ihr, welche Bevölkerungsgruppe eine Änderung freut und welche sie verärgert."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:227
+msgid "Einen Vertrag schließen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:228
+msgid "Unter „Diplomatie“ stehen alle bekannten Staaten. Ein Handelsabkommen öffnet den automatischen Handel, ein Liefervertrag sichert ein Gut über Jahre."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:230
+msgid "Noch kennt ihr keinen anderen Staat. Sobald eure Siedler auf Nachbarn stoßen, geht es hier weiter."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:231
+msgid "Heer und Sicherheit"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:232
+msgid "Im Fenster „Heer und Krieg“ legt ihr fest, wie viele Siedler im Frieden dienen. Ein kleines Heer kostet wenig, schreckt aber auch kaum ab."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:234
+msgid "Ruhm und Chronik"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:235
+msgid "Großbauten, entdeckte Naturwunder, die Chronik eures Staates und eure Erfolge findet ihr unter „Ruhm“."
+msgstr ""
+
 #. EN: no further consequences
 #: game/scripts/AgendaUi.cs:34
 msgid "keine weiteren Folgen"
@@ -64,7 +209,7 @@ msgstr ""
 
 #. EN: {0}: {1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/AgendaUi.cs:82 game/scripts/FameWindow.cs:305 game/scripts/MultiplayerPanel.cs:97 game/scripts/MultiplayerPanel.cs:108 game/scripts/MultiplayerPanel.cs:117
+#: game/scripts/AgendaUi.cs:82 game/scripts/FameWindow.cs:305 game/scripts/MapOverlay.cs:369 game/scripts/MultiplayerPanel.cs:97 game/scripts/MultiplayerPanel.cs:108 game/scripts/MultiplayerPanel.cs:117 src/Worldfounders.Core/Simulation/Lexicon.cs:278
 msgid "{0}: {1}"
 msgstr ""
 
@@ -155,7 +300,7 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Test version
-#: game/scripts/BuildInfo.cs:40 game/scripts/Main.cs:1362 game/scripts/TesterServices.cs:82
+#: game/scripts/BuildInfo.cs:40 game/scripts/Main.cs:1365 game/scripts/TesterServices.cs:82
 msgid "Testversion"
 msgstr "Тестовая версия"
 
@@ -219,7 +364,7 @@ msgstr "Наместник выключен."
 
 # maschinell vorübersetzt
 #. EN: Close
-#: game/scripts/BuildWindow.cs:57 game/scripts/DiplomacyWindow.cs:172 game/scripts/EconomyWindow.cs:47 game/scripts/FameWindow.cs:40 game/scripts/Feedback.cs:258 game/scripts/MainMenu.cs:910 game/scripts/MilitaryWindow.cs:38 game/scripts/ResearchWindow.cs:105 game/scripts/StateWindow.cs:52
+#: game/scripts/BuildWindow.cs:57 game/scripts/DiplomacyWindow.cs:172 game/scripts/EconomyWindow.cs:47 game/scripts/FameWindow.cs:40 game/scripts/Feedback.cs:258 game/scripts/LexiconWindow.cs:96 game/scripts/MainMenu.cs:912 game/scripts/MilitaryWindow.cs:38 game/scripts/ResearchWindow.cs:105 game/scripts/StateWindow.cs:52
 msgid "Schließen"
 msgstr "Закрыть"
 
@@ -274,13 +419,13 @@ msgstr "Принять"
 
 # maschinell vorübersetzt
 #. EN: Decline
-#: game/scripts/DiplomacyWindow.cs:24 game/scripts/DiplomacyWindow.cs:89 game/scripts/DiplomacyWindow.cs:98 game/scripts/DiplomacyWindow.cs:201 game/scripts/EconomyWindow.cs:307 game/scripts/GameUi.cs:610 game/scripts/MilitaryWindow.cs:57 game/scripts/MilitaryWindow.cs:283 game/scripts/StateWindow.cs:321 src/Worldfounders.Core/Simulation/Situations.cs:156 src/Worldfounders.Core/Simulation/Situations.cs:189
+#: game/scripts/DiplomacyWindow.cs:24 game/scripts/DiplomacyWindow.cs:89 game/scripts/DiplomacyWindow.cs:98 game/scripts/DiplomacyWindow.cs:201 game/scripts/EconomyWindow.cs:307 game/scripts/GameUi.cs:652 game/scripts/MilitaryWindow.cs:57 game/scripts/MilitaryWindow.cs:283 game/scripts/StateWindow.cs:321 src/Worldfounders.Core/Simulation/Situations.cs:156 src/Worldfounders.Core/Simulation/Situations.cs:189
 msgid "Ablehnen"
 msgstr "Отклонить"
 
 # maschinell vorübersetzt
 #. EN: Decide later
-#: game/scripts/DiplomacyWindow.cs:25 game/scripts/GameUi.cs:576 game/scripts/GameUi.cs:585 game/scripts/GameUi.cs:596 game/scripts/GameUi.cs:611 game/scripts/MilitaryWindow.cs:284
+#: game/scripts/DiplomacyWindow.cs:25 game/scripts/GameUi.cs:618 game/scripts/GameUi.cs:627 game/scripts/GameUi.cs:638 game/scripts/GameUi.cs:653 game/scripts/MilitaryWindow.cs:284
 msgid "Später entscheiden"
 msgstr "Решить позже"
 
@@ -315,7 +460,7 @@ msgstr[2] "{1} · государство поселенцев ({2}) · {0} по�
 # maschinell vorübersetzt
 #. EN:  · league {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/DiplomacyWindow.cs:54 game/scripts/GameUi.cs:410 game/scripts/GameUi.cs:852 game/scripts/GameUi.cs:916
+#: game/scripts/DiplomacyWindow.cs:54 game/scripts/GameUi.cs:438 game/scripts/GameUi.cs:936 game/scripts/GameUi.cs:1000
 msgid " · Staatenbund {0}"
 msgstr " · союз {0}"
 
@@ -328,7 +473,7 @@ msgstr "Отношение к нам: {0} ({1:+0;−0;0}) · Репутация:
 
 # maschinell vorübersetzt
 #. EN: Diplomacy
-#: game/scripts/DiplomacyWindow.cs:66 game/scripts/GameUi.cs:240 game/scripts/GameUi.cs:711
+#: game/scripts/DiplomacyWindow.cs:66 game/scripts/GameUi.cs:267 game/scripts/GameUi.cs:774
 msgid "Diplomatie"
 msgstr "Дипломатия"
 
@@ -534,7 +679,7 @@ msgstr "Приглашение в союз {0} ({1})"
 
 # maschinell vorübersetzt
 #. EN: Join
-#: game/scripts/DiplomacyWindow.cs:202 game/scripts/GameUi.cs:608
+#: game/scripts/DiplomacyWindow.cs:202 game/scripts/GameUi.cs:650
 msgid "Beitreten"
 msgstr "Вступить"
 
@@ -575,13 +720,13 @@ msgstr "Вы: против"
 
 # maschinell vorübersetzt
 #. EN: Against
-#: game/scripts/DiplomacyWindow.cs:215 game/scripts/GameUi.cs:624
+#: game/scripts/DiplomacyWindow.cs:215 game/scripts/GameUi.cs:666
 msgid "Dagegen"
 msgstr "Против"
 
 # maschinell vorübersetzt
 #. EN: For
-#: game/scripts/DiplomacyWindow.cs:216 game/scripts/GameUi.cs:622
+#: game/scripts/DiplomacyWindow.cs:216 game/scripts/GameUi.cs:664
 msgid "Dafür"
 msgstr "За"
 
@@ -693,7 +838,7 @@ msgstr "Название"
 
 # maschinell vorübersetzt
 #. EN: Suggestion
-#: game/scripts/DiplomacyWindow.cs:264 game/scripts/GameUi.cs:1215 game/scripts/GameUi.cs:1217 game/scripts/NameDialog.cs:36
+#: game/scripts/DiplomacyWindow.cs:264 game/scripts/GameUi.cs:1299 game/scripts/GameUi.cs:1301 game/scripts/NameDialog.cs:36
 msgid "Vorschlag"
 msgstr "Предложение"
 
@@ -748,7 +893,7 @@ msgstr "Основать"
 
 # maschinell vorübersetzt
 #. EN: Cancel
-#: game/scripts/DiplomacyWindow.cs:292 game/scripts/EmblemEditor.cs:102 game/scripts/Feedback.cs:221 game/scripts/MainMenu.cs:365 game/scripts/MainMenu.cs:868 game/scripts/MilitaryWindow.cs:266 game/scripts/NameDialog.cs:40
+#: game/scripts/DiplomacyWindow.cs:292 game/scripts/EmblemEditor.cs:102 game/scripts/Feedback.cs:221 game/scripts/MainMenu.cs:365 game/scripts/MainMenu.cs:870 game/scripts/MilitaryWindow.cs:266 game/scripts/NameDialog.cs:40
 msgid "Abbrechen"
 msgstr "Отмена"
 
@@ -834,7 +979,7 @@ msgstr "Долг"
 
 # maschinell vorübersetzt
 #. EN: none
-#: game/scripts/EconomyWindow.cs:96 game/scripts/GameUi.cs:417 game/scripts/MilitaryWindow.cs:84 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
+#: game/scripts/EconomyWindow.cs:96 game/scripts/GameUi.cs:445 game/scripts/MilitaryWindow.cs:84 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
 msgid "keine"
 msgstr "нет"
 
@@ -885,7 +1030,7 @@ msgstr[2] "{0:0} мес."
 
 # maschinell vorübersetzt
 #. EN: Cloth for clothing
-#: game/scripts/EconomyWindow.cs:100 src/Worldfounders.Core/Simulation/GameSession.Society.cs:409
+#: game/scripts/EconomyWindow.cs:100 src/Worldfounders.Core/Simulation/GameSession.Society.cs:405
 msgid "Tuch für Kleidung"
 msgstr "Ткань для одежды"
 
@@ -1156,7 +1301,7 @@ msgstr "Постройки в поселениях"
 
 # maschinell vorübersetzt
 #. EN: Settlement
-#: game/scripts/EconomyWindow.cs:221 game/scripts/GameUi.cs:409 game/scripts/StateWindow.cs:477 src/Worldfounders.Core/Simulation/Entities.cs:209
+#: game/scripts/EconomyWindow.cs:221 game/scripts/StateWindow.cs:477 game/scripts/WhyTooltips.cs:75 src/Worldfounders.Core/Simulation/Entities.cs:209
 msgid "Siedlung"
 msgstr "Поселение"
 
@@ -1168,7 +1313,7 @@ msgstr "Места"
 
 # maschinell vorübersetzt
 #. EN: Buildings
-#: game/scripts/EconomyWindow.cs:221
+#: game/scripts/EconomyWindow.cs:221 src/Worldfounders.Core/Simulation/Lexicon.cs:61
 msgid "Bauten"
 msgstr "Постройки"
 
@@ -1199,7 +1344,7 @@ msgstr "Торговые партнёры (последние двенадцат
 
 # maschinell vorübersetzt
 #. EN: State
-#: game/scripts/EconomyWindow.cs:250 game/scripts/GameUi.cs:236 game/scripts/GameUi.cs:722
+#: game/scripts/EconomyWindow.cs:250 game/scripts/GameUi.cs:263 game/scripts/GameUi.cs:785
 msgid "Staat"
 msgstr "Государство"
 
@@ -1406,13 +1551,13 @@ msgstr "Предложение отправлено; ответ появится
 
 # maschinell vorübersetzt
 #. EN: Coat of arms / logo
-#: game/scripts/EmblemEditor.cs:44 game/scripts/GameUi.cs:1221
+#: game/scripts/EmblemEditor.cs:44 game/scripts/GameUi.cs:1305
 msgid "Wappen / Logo"
 msgstr "Герб / логотип"
 
 # maschinell vorübersetzt
 #. EN: Default
-#: game/scripts/EmblemEditor.cs:61 game/scripts/MainMenu.cs:744
+#: game/scripts/EmblemEditor.cs:61 game/scripts/MainMenu.cs:746
 msgid "Standard"
 msgstr "Стандарт"
 
@@ -1502,7 +1647,7 @@ msgstr "Выбрать изображение …"
 
 # maschinell vorübersetzt
 #. EN: Apply
-#: game/scripts/EmblemEditor.cs:101 game/scripts/MainMenu.cs:734 game/scripts/NameDialog.cs:18
+#: game/scripts/EmblemEditor.cs:101 game/scripts/MainMenu.cs:736 game/scripts/NameDialog.cs:18
 msgid "Übernehmen"
 msgstr "Применить"
 
@@ -1671,12 +1816,6 @@ msgid "Ältere Ereignisse ({0}) sind ausgeblendet."
 msgstr "Старые события ({0}) скрыты."
 
 # maschinell vorübersetzt
-#. EN: Show
-#: game/scripts/EventsWindow.cs:179 game/scripts/FameWindow.cs:129 game/scripts/FameWindow.cs:185 game/scripts/FameWindow.cs:215
-msgid "Zeigen"
-msgstr "Показать"
-
-# maschinell vorübersetzt
 #. EN: Show on the map
 #: game/scripts/EventsWindow.cs:179
 msgid "Auf der Karte zeigen"
@@ -1705,12 +1844,12 @@ msgid "Ruhm · {0}"
 msgstr ""
 
 #. EN: Great works
-#: game/scripts/FameWindow.cs:32 src/Worldfounders.Core/Simulation/Economy.cs:191
+#: game/scripts/FameWindow.cs:32 src/Worldfounders.Core/Simulation/Economy.cs:191 src/Worldfounders.Core/Simulation/Lexicon.cs:68
 msgid "Großbauten"
 msgstr ""
 
 #. EN: Natural wonders
-#: game/scripts/FameWindow.cs:33
+#: game/scripts/FameWindow.cs:33 src/Worldfounders.Core/Simulation/Lexicon.cs:69
 msgid "Naturwunder"
 msgstr ""
 
@@ -1785,7 +1924,7 @@ msgstr ""
 
 #. EN: Effect: {0} · Prestige +{1:N0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/FameWindow.cs:120
+#: game/scripts/FameWindow.cs:120 src/Worldfounders.Core/Simulation/Lexicon.cs:387
 msgid "Wirkung: {0} · Ansehen +{1:N0}"
 msgstr ""
 
@@ -1835,7 +1974,7 @@ msgstr ""
 
 #. EN: Effect for the owner: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/FameWindow.cs:181 game/scripts/GameUi.cs:910
+#: game/scripts/FameWindow.cs:181 game/scripts/GameUi.cs:994
 msgid "Wirkung für den Besitzer: {0}"
 msgstr ""
 
@@ -1949,12 +2088,12 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Settlements
-#: game/scripts/FameWindow.cs:288 game/scripts/GameUi.cs:409 game/scripts/GameUi.cs:856 game/scripts/StateWindow.cs:129 game/scripts/StateWindow.cs:475
+#: game/scripts/FameWindow.cs:288 game/scripts/GameUi.cs:940 game/scripts/StateWindow.cs:129 game/scripts/StateWindow.cs:475 game/scripts/WhyTooltips.cs:75
 msgid "Siedlungen"
 msgstr "Поселения"
 
 #. EN: Insights
-#: game/scripts/FameWindow.cs:290
+#: game/scripts/FameWindow.cs:290 src/Worldfounders.Core/Simulation/Lexicon.cs:62
 msgid "Erkenntnisse"
 msgstr ""
 
@@ -1986,7 +2125,7 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Continue
-#: game/scripts/FameWindow.cs:310 game/scripts/GameUi.cs:549
+#: game/scripts/FameWindow.cs:310 game/scripts/GameUi.cs:591
 msgid "Weiter"
 msgstr "Продолжить"
 
@@ -2063,7 +2202,7 @@ msgstr "Управление"
 
 # maschinell vorübersetzt
 #. EN: Graphics
-#: game/scripts/Feedback.cs:157 game/scripts/MainMenu.cs:1000
+#: game/scripts/Feedback.cs:157 game/scripts/MainMenu.cs:1002
 msgid "Grafik"
 msgstr "Графика"
 
@@ -2144,7 +2283,7 @@ msgstr "{0} · Ничего не отправляется автоматичес
 # maschinell vorübersetzt
 #. EN: Saving failed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Feedback.cs:236 game/scripts/Main.cs:920 game/scripts/MainMenu.cs:546
+#: game/scripts/Feedback.cs:236 game/scripts/Main.cs:923 game/scripts/MainMenu.cs:546
 msgid "Speichern fehlgeschlagen: {0}"
 msgstr "Не удалось сохранить: {0}"
 
@@ -2224,384 +2363,381 @@ msgstr "Пауза"
 
 # maschinell vorübersetzt
 #. EN: Change coat of arms / logo
-#: game/scripts/GameUi.cs:169
+#: game/scripts/GameUi.cs:196
 msgid "Wappen / Logo ändern"
 msgstr "Изменить герб / логотип"
 
 # maschinell vorübersetzt
 #. EN: Rename state
-#: game/scripts/GameUi.cs:178 game/scripts/GameUi.cs:1160
+#: game/scripts/GameUi.cs:205 game/scripts/GameUi.cs:1244
 msgid "Staat umbenennen"
 msgstr "Переименовать государство"
 
 # maschinell vorübersetzt
 #. EN: COLONIAL COUNCIL
-#: game/scripts/GameUi.cs:184
+#: game/scripts/GameUi.cs:211
 msgid "KOLONIERAT"
 msgstr "КОЛОНИАЛЬНЫЙ СОВЕТ"
 
 # maschinell vorübersetzt
 #. EN: Form of government and epoch. At first a colonial council decides over a few levers; from a certain size on the state gives itself a constitution (State › Constitution).
-#: game/scripts/GameUi.cs:185
+#: game/scripts/GameUi.cs:212
 msgid "Staatsform und Epoche. Am Anfang entscheidet ein Kolonierat über wenige Hebel; ab einer gewissen Größe gibt sich der Staat eine Verfassung (Staat › Verfassung)."
 msgstr "Форма правления и эпоха. Сначала колониальный совет управляет несколькими рычагами; начиная с определённого размера государство принимает конституцию (Государство › Конституция)."
 
 # maschinell vorübersetzt
 #. EN: INHABITANTS
-#: game/scripts/GameUi.cs:195
+#: game/scripts/GameUi.cs:222
 msgid "EINWOHNER"
 msgstr "ЖИТЕЛИ"
 
 # maschinell vorübersetzt
 #. EN: Inhabitants of all your settlements. Details under “State › Population”.
-#: game/scripts/GameUi.cs:195
+#: game/scripts/GameUi.cs:222
 msgid "Einwohner aller eigenen Siedlungen. Details unter „Staat › Bevölkerung“."
 msgstr "Жители всех ваших поселений. Подробнее в разделе «Государство › Население»."
 
 # maschinell vorübersetzt
 #. EN: TREASURY
-#: game/scripts/GameUi.cs:197
+#: game/scripts/GameUi.cs:224
 msgid "SCHATZKAMMER"
 msgstr "КАЗНА"
 
 # maschinell vorübersetzt
 #. EN: The state's cash. Income: levies and sales by the storehouses to partner states.
-#: game/scripts/GameUi.cs:197
+#: game/scripts/GameUi.cs:224
 msgid "Bargeld des Staates. Einnahmen: Abgaben und Verkäufe der Magazine an Partnerstaaten."
 msgstr "Наличные деньги государства. Доходы: подати и продажи складов государствам-партнёрам."
 
 # maschinell vorübersetzt
 #. EN: ANNUAL BALANCE
-#: game/scripts/GameUi.cs:198
+#: game/scripts/GameUi.cs:225
 msgid "JAHRESBILANZ"
 msgstr "ГОДОВОЙ БАЛАНС"
 
 # maschinell vorübersetzt
 #. EN: Income minus expenses over the last twelve months (according to the colonial council's ledger).
-#: game/scripts/GameUi.cs:198
+#: game/scripts/GameUi.cs:225 game/scripts/WhyTooltips.cs:91
 msgid "Einnahmen minus Ausgaben der letzten zwölf Monate (laut Rechnungsbuch des Kolonierats)."
 msgstr "Доходы минус расходы за последние двенадцать месяцев (по книге колониального совета)."
 
 # maschinell vorübersetzt
 #. EN: DEBT
-#: game/scripts/GameUi.cs:199
+#: game/scripts/GameUi.cs:226
 msgid "SCHULDEN"
 msgstr "ДОЛГ"
 
 # maschinell vorübersetzt
 #. EN: Outstanding loans. If the treasury is empty, the colonial council borrows money automatically (0.4 % interest a month) and pays it back as soon as there are enough reserves.
-#: game/scripts/GameUi.cs:199
+#: game/scripts/GameUi.cs:226
 msgid "Offene Kredite. Ist die Schatzkammer leer, leiht der Kolonierat automatisch Geld (0,4 % Zinsen im Monat) und zahlt zurück, sobald genug Reserven da sind."
 msgstr "Непогашенные займы. Если казна пуста, колониальный совет автоматически занимает деньги (0,4 % в месяц) и возвращает их, как только появится достаточно резервов."
 
 # maschinell vorübersetzt
 #. EN: SUPPLY
-#: game/scripts/GameUi.cs:201
+#: game/scripts/GameUi.cs:228
 msgid "VERSORGUNG"
 msgstr "ЗАПАСЫ"
 
 # maschinell vorübersetzt
 #. EN: How long the storehouses' supplies last at today's consumption. When something runs short, the colonial council buys automatically (Economy → Storage & trade).
-#: game/scripts/GameUi.cs:201
+#: game/scripts/GameUi.cs:228 game/scripts/WhyTooltips.cs:102
 msgid "Wie lange die Vorräte der Magazine bei heutigem Verbrauch reichen. Bei Mangel kauft der Kolonierat automatisch zu (Wirtschaft → Lager & Handel)."
 msgstr "На сколько хватит запасов складов при нынешнем потреблении. Когда чего-то не хватает, колониальный совет покупает автоматически (Экономика → Склады и торговля)."
 
 # maschinell vorübersetzt
 #. EN: RESEARCH
-#: game/scripts/GameUi.cs:202 game/scripts/GameUi.cs:437
+#: game/scripts/GameUi.cs:229 game/scripts/GameUi.cs:463
 msgid "FORSCHUNG"
 msgstr "ИССЛЕДОВАНИЯ"
 
 # maschinell vorübersetzt
 #. EN: What the scholars are working on and how far they are. Click “Research” for the whole tree.
-#: game/scripts/GameUi.cs:202
+#: game/scripts/GameUi.cs:229 game/scripts/WhyTooltips.cs:122
 msgid "Woran die Gelehrten gerade arbeiten und wie weit sie sind. Klick auf „Forschung“ für den ganzen Baum."
 msgstr "Над чем работают учёные и как далеко продвинулись. Нажмите «Исследования», чтобы увидеть всё древо."
 
 # maschinell vorübersetzt
 #. EN: INFLATION
-#: game/scripts/GameUi.cs:203 game/scripts/GameUi.cs:441
+#: game/scripts/GameUi.cs:230 game/scripts/GameUi.cs:467
 msgid "TEUERUNG"
 msgstr "ИНФЛЯЦИЯ"
 
 # maschinell vorübersetzt
 #. EN: How much the prices of food, cloth, wood and tools have risen compared with last year. Scarce goods get more expensive.
-#: game/scripts/GameUi.cs:203
+#: game/scripts/GameUi.cs:230
 msgid "Wie stark die Preise für Nahrung, Tuch, Holz und Werkzeug gegenüber dem Vorjahr gestiegen sind. Knappe Güter werden teurer."
 msgstr "Насколько выросли цены на еду, ткань, дерево и инструменты по сравнению с прошлым годом. Дефицитные товары дорожают."
 
 # maschinell vorübersetzt
 #. EN: Gross domestic product: value of all goods and services produced, per year.
-#: game/scripts/GameUi.cs:206
+#: game/scripts/GameUi.cs:233
 msgid "Bruttoinlandsprodukt: Wert aller erzeugten Güter und Dienste, aufs Jahr gerechnet."
 msgstr "Валовой внутренний продукт: стоимость всех произведённых товаров и услуг за год."
 
 # maschinell vorübersetzt
 #. EN: GROWTH
-#: game/scripts/GameUi.cs:207
+#: game/scripts/GameUi.cs:234
 msgid "WACHSTUM"
 msgstr "РОСТ"
 
 # maschinell vorübersetzt
 #. EN: Change in GDP compared with the previous year (from the second year).
-#: game/scripts/GameUi.cs:207
+#: game/scripts/GameUi.cs:234
 msgid "Veränderung des BIP gegenüber dem Vorjahr (ab dem zweiten Jahr)."
 msgstr "Изменение ВВП по сравнению с прошлым годом (со второго года)."
 
 # maschinell vorübersetzt
 #. EN: UNEMPLOYED
-#: game/scripts/GameUi.cs:208
+#: game/scripts/GameUi.cs:235
 msgid "ARBEITSLOSE"
 msgstr "БЕЗРАБОТНЫЕ"
 
 # maschinell vorübersetzt
 #. EN: Share of the working-age population without work. Rises when settlements grow beyond what their land can support.
-#: game/scripts/GameUi.cs:208
+#: game/scripts/GameUi.cs:235
 msgid "Anteil der Erwerbsfähigen ohne Arbeit. Steigt, wenn Siedlungen über die Tragfähigkeit ihres Landes wachsen."
 msgstr "Доля трудоспособного населения без работы. Растёт, когда поселения разрастаются сверх того, что может прокормить их земля."
 
 # maschinell vorübersetzt
 #. EN: CONTENTMENT
-#: game/scripts/GameUi.cs:210
+#: game/scripts/GameUi.cs:237
 msgid "ZUFRIEDENHEIT"
 msgstr "ДОВОЛЬСТВО"
 
 # maschinell vorübersetzt
 #. EN: Settlers' mood: food, work, prices and levies. Below 30 % tax income drops.
-#: game/scripts/GameUi.cs:210
+#: game/scripts/GameUi.cs:237
 msgid "Stimmung der Siedler: Nahrung, Arbeit, Preise und Abgaben. Unter 30 % sinken die Steuereinnahmen."
 msgstr "Настроение поселенцев: еда, работа, цены и подати. Ниже 30 % налоговые доходы падают."
 
 # maschinell vorübersetzt
 #. EN: ORDER
-#: game/scripts/GameUi.cs:211
+#: game/scripts/GameUi.cs:238
 msgid "ORDNUNG"
 msgstr "ПОРЯДОК"
 
 # maschinell vorübersetzt
 #. EN: Internal order from contentment, debt and supply. Below 30 settlements grow more slowly.
-#: game/scripts/GameUi.cs:211
+#: game/scripts/GameUi.cs:238
 msgid "Innere Ordnung aus Zufriedenheit, Schulden und Versorgung. Unter 30 wachsen Siedlungen langsamer."
 msgstr "Внутренний порядок из довольства, долга и запасов. Ниже 30 поселения растут медленнее."
 
 # maschinell vorübersetzt
 #. EN: Pause (Space)
-#: game/scripts/GameUi.cs:222
+#: game/scripts/GameUi.cs:249
 msgid "Pause (Leertaste)"
 msgstr "Пауза (Пробел)"
 
 # maschinell vorübersetzt
 #. EN: Speed {0}: {1:0} days per second (+/−)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:222
+#: game/scripts/GameUi.cs:249
 msgid "Tempo {0}: {1:0} Tage pro Sekunde (+/−)"
 msgstr "Скорость {0}: {1:0} дн. в секунду (+/−)"
 
 # maschinell vorübersetzt
 #. EN: Population and statistics, estates, demands, laws, constitution, epoch, member states, supply and health
-#: game/scripts/GameUi.cs:236
+#: game/scripts/GameUi.cs:263
 msgid "Bevölkerung und Statistik, Stände, Forderungen, Gesetze, Verfassung, Epoche, Gliedstaaten, Versorgung und Gesundheit"
 msgstr "Население и статистика, сословия, требования, законы, конституция, эпоха, субъекты, обеспечение и здоровье"
 
 # maschinell vorübersetzt
 #. EN: Economy
-#: game/scripts/GameUi.cs:238
+#: game/scripts/GameUi.cs:265
 msgid "Wirtschaft"
 msgstr "Экономика"
 
 # maschinell vorübersetzt
 #. EN: Budget, taxes, storage and automatic trade, expansion and governor, trade report
-#: game/scripts/GameUi.cs:238
+#: game/scripts/GameUi.cs:265
 msgid "Haushalt, Steuern, Lager und automatischer Handel, Ausbau und Statthalter, Handelsbericht"
 msgstr "Бюджет, налоги, склады и автоматическая торговля, развитие и наместник, торговый отчёт"
 
 # maschinell vorübersetzt
 #. EN: Research
-#: game/scripts/GameUi.cs:239 game/scripts/ResearchWindow.cs:129 game/scripts/StateWindow.cs:335 src/Worldfounders.Core/Simulation/Economy.cs:176 src/Worldfounders.Core/Simulation/Situations.cs:248
+#: game/scripts/GameUi.cs:266 game/scripts/ResearchWindow.cs:129 game/scripts/StateWindow.cs:335 src/Worldfounders.Core/Simulation/Economy.cs:176 src/Worldfounders.Core/Simulation/Situations.cs:248
 msgid "Forschung"
 msgstr "Исследования"
 
 #. EN: Research tree: insights in agriculture, crafts, natural science, administration and warfare
-#: game/scripts/GameUi.cs:239
+#: game/scripts/GameUi.cs:266
 msgid "Forschungsbaum: Erkenntnisse in Landwirtschaft, Handwerk, Naturwissenschaft, Verwaltung und Kriegswesen"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Known states, relations, agreements and requests
-#: game/scripts/GameUi.cs:240
+#: game/scripts/GameUi.cs:267
 msgid "Bekannte Staaten, Beziehungen, Abkommen und Anfragen"
 msgstr "Известные государства, отношения, соглашения и запросы"
 
 #. EN: Army
-#: game/scripts/GameUi.cs:242 src/Worldfounders.Core/Simulation/Entities.cs:265
+#: game/scripts/GameUi.cs:269 src/Worldfounders.Core/Simulation/Entities.cs:265
 msgid "Heer"
 msgstr ""
 
 #. EN: Army and war: military constitution, armies, wars, peace talks and ranking
-#: game/scripts/GameUi.cs:242
+#: game/scripts/GameUi.cs:269
 msgid "Heer und Krieg: Wehrverfassung, Heere, Kriege, Friedensverhandlungen und Rangliste"
 msgstr ""
 
 #. EN: Fame
-#: game/scripts/GameUi.cs:243
+#: game/scripts/GameUi.cs:270
 msgid "Ruhm"
 msgstr ""
 
 #. EN: Great works, natural wonders, chronicle, history and achievements
-#: game/scripts/GameUi.cs:243
+#: game/scripts/GameUi.cs:270
 msgid "Großbauten, Naturwunder, Chronik, Verlauf und Erfolge"
+msgstr ""
+
+#: game/scripts/GameUi.cs:273 game/scripts/LexiconWindow.cs:66
+msgid "Lexikon"
+msgstr ""
+
+#: game/scripts/GameUi.cs:273
+msgid "Alle Spielbegriffe mit Suche und Querverweisen (F1)"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Menu
-#: game/scripts/GameUi.cs:245
+#: game/scripts/GameUi.cs:274
 msgid "Menü"
 msgstr "Меню"
 
 # maschinell vorübersetzt
 #. EN: Game menu: save, load, settings (Esc) · quicksave F5, quickload F9
-#: game/scripts/GameUi.cs:245
+#: game/scripts/GameUi.cs:274
 msgid "Spielmenü: Speichern, Laden, Einstellungen (Esc) · Schnellspeichern F5, Schnellladen F9"
 msgstr "Меню игры: сохранить, загрузить, настройки (Esc) · быстрое сохранение F5, быстрая загрузка F9"
 
 # maschinell vorübersetzt
 #. EN: Top bar {0:0}/{1:0} px, {2} key figures hidden
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:354
+#: game/scripts/GameUi.cs:383
 msgid "Kopfleiste {0:0}/{1:0} px, {2} Kennzahlen ausgeblendet"
 msgstr "Верхняя панель {0:0}/{1:0} px, скрыто показателей: {2}"
 
 # maschinell vorübersetzt
 #. EN: , row {0:0} px
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:356
+#: game/scripts/GameUi.cs:385
 msgid ", Zeile {0:0} px"
 msgstr ", строка {0:0} px"
 
 # maschinell vorübersetzt
 #. EN: “{0}” ({1:0}/{2:0} px)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:367
+#: game/scripts/GameUi.cs:396
 msgid "„{0}“ ({1:0}/{2:0} px)"
 msgstr "«{0}» ({1:0}/{2:0} px)"
 
 # maschinell vorübersetzt
 #. EN: Button “{0}” ({1:0}/{2:0} px)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:372
+#: game/scripts/GameUi.cs:401
 msgid "Knopf „{0}“ ({1:0}/{2:0} px)"
 msgstr "Кнопка «{0}» ({1:0}/{2:0} px)"
 
 # maschinell vorübersetzt
 #. EN: Jan
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Jan."
 msgstr "янв."
 
 # maschinell vorübersetzt
 #. EN: Feb
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Feb."
 msgstr "февр."
 
 # maschinell vorübersetzt
 #. EN: Mar
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "März"
 msgstr "мар."
 
 # maschinell vorübersetzt
 #. EN: Apr
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Apr."
 msgstr "апр."
 
 # maschinell vorübersetzt
 #. EN: May
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "Mai"
 msgstr "мая"
 
 # maschinell vorübersetzt
 #. EN: Jun
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "Juni"
 msgstr "июн."
 
 # maschinell vorübersetzt
 #. EN: Jul
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "Juli"
 msgstr "июл."
 
 # maschinell vorübersetzt
 #. EN: Aug
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Aug."
 msgstr "авг."
 
 # maschinell vorübersetzt
 #. EN: Sep
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Sep."
 msgstr "сент."
 
 # maschinell vorübersetzt
 #. EN: Oct
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Okt."
 msgstr "окт."
 
 # maschinell vorübersetzt
 #. EN: Nov
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Nov."
 msgstr "нояб."
 
 # maschinell vorübersetzt
 #. EN: Dec
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Dez."
 msgstr "дек."
 
 # maschinell vorübersetzt
 #. EN: {1} {0}, {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:399 src/Worldfounders.Core/Simulation/GameSession.cs:192
+#: game/scripts/GameUi.cs:428 src/Worldfounders.Core/Simulation/GameSession.cs:192
 msgid "{0}. {1} {2}"
 msgstr "{0} {1} {2}"
 
 # maschinell vorübersetzt
 #. EN: place
-#: game/scripts/GameUi.cs:408
+#: game/scripts/GameUi.cs:437
 msgid "Ort"
 msgstr "место"
 
 # maschinell vorübersetzt
 #. EN: places
-#: game/scripts/GameUi.cs:408
+#: game/scripts/GameUi.cs:437
 msgid "Orte"
 msgstr "мест"
 
 # maschinell vorübersetzt
-#. EN: {0:N0} inhabitants in {1} {2}.\nDetails under “State › Population”.
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:409
-msgid ""
-"{0:N0} Einwohner in {1} {2}.\n"
-"Details unter „Staat › Bevölkerung“."
-msgstr ""
-"{0:N0} жителей в {1} {2}.\n"
-"Подробнее в разделе «Государство › Население»."
-
-# maschinell vorübersetzt
 #. EN: {1} · {2} · {3:N0} inhabitants · {0} settlement{4}\nForm of government and epoch: see “State”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:410
+#: game/scripts/GameUi.cs:438
 msgid ""
 "{1} · {2} · {3:N0} Einwohner · {0} Siedlung{4}\n"
 "Staatsform und Epoche: siehe „Staat“."
@@ -2621,7 +2757,7 @@ msgstr[2] ""
 # maschinell vorübersetzt
 #. EN: The state's cash.\nLast month: income {0}, expenses {1}.\nDetails under “Economy”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:415
+#: game/scripts/GameUi.cs:443
 msgid ""
 "Bargeld des Staates.\n"
 "Letzter Monat: Einnahmen {0}, Ausgaben {1}.\n"
@@ -2633,21 +2769,21 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN:  / year
-#: game/scripts/GameUi.cs:416
+#: game/scripts/GameUi.cs:444
 msgid " / Jahr"
 msgstr " / год"
 
 # maschinell vorübersetzt
 #. EN: Outstanding loans. If the treasury is empty, the colonial council borrows money automatically (0.4 % interest a month) and pays it back as soon as there are enough reserves.{0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:419
+#: game/scripts/GameUi.cs:447
 msgid "Offene Kredite. Ist die Schatzkammer leer, leiht der Kolonierat automatisch Geld (0,4 % Zinsen im Monat) und zahlt zurück, sobald genug Reserven da sind.{0}"
 msgstr "Непогашенные займы. Если казна пуста, колониальный совет автоматически занимает деньги (0,4 % в месяц) и возвращает их, как только появится достаточно резервов.{0}"
 
 # maschinell vorübersetzt
 #. EN: \nDebt ratio {0} of GDP · credit rating {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:419
+#: game/scripts/GameUi.cs:447
 msgid ""
 "\n"
 "Schuldenquote {0} des BIP · Bonität {1}."
@@ -2657,230 +2793,178 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: secured
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450
 msgid "gesichert"
 msgstr "обеспечено"
 
 # maschinell vorübersetzt
 #. EN: secured · {0:0} mo.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450
 msgid "gesichert · {0:0} Mon."
 msgstr "обеспечено · {0:0} мес."
 
 # maschinell vorübersetzt
 #. EN: short · {0:0} mo.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450
 msgid "knapp · {0:0} Mon."
 msgstr "мало · {0:0} мес."
 
 # maschinell vorübersetzt
 #. EN: Famine threatens
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450 src/Worldfounders.Core/Simulation/Warnings.cs:78
 msgid "Hunger droht"
 msgstr "Грозит голод"
 
 # maschinell vorübersetzt
 #. EN: RESEARCH · {0:0} %
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:430
+#: game/scripts/GameUi.cs:458
 msgid "FORSCHUNG · {0:0} %"
 msgstr "ИССЛЕДОВАНИЯ · {0:0} %"
 
 # maschinell vorübersetzt
-#. EN: Scholars are working on “{0}” ({1}).\n{2}{3}\n{4} of {5} insights gained. Details under “Research”.
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:433
-msgid ""
-"Gelehrte arbeiten an „{0}“ ({1}).\n"
-"{2}{3}\n"
-"{4} von {5} Erkenntnissen gewonnen. Details unter „Forschung“."
-msgstr ""
-"Учёные работают над «{0}» ({1}).\n"
-"{2}{3}\n"
-"Получено знаний: {4} из {5}. Подробнее в разделе «Исследования»."
-
-# maschinell vorübersetzt
-#. EN: \nExpected in {0} month (breakthroughs come sometimes earlier, sometimes later).
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:433
-msgid ""
-"\n"
-"Voraussichtlich in {0} Monat (Durchbrüche kommen mal früher, mal später)."
-msgid_plural ""
-"\n"
-"Voraussichtlich in {0} Monaten (Durchbrüche kommen mal früher, mal später)."
-msgstr[0] ""
-"\n"
-"Ожидается через {0:0} мес. (открытия случаются то раньше, то позже)."
-msgstr[1] ""
-"\n"
-"Ожидается через {0:0} мес. (открытия случаются то раньше, то позже)."
-msgstr[2] ""
-"\n"
-"Ожидается через {0:0} мес. (открытия случаются то раньше, то позже)."
-
-# maschinell vorübersetzt
 #. EN: everything researched
-#: game/scripts/GameUi.cs:438
+#: game/scripts/GameUi.cs:464
 msgid "alles erforscht"
 msgstr "всё исследовано"
 
 # maschinell vorübersetzt
 #. EN: INFLATION
-#: game/scripts/GameUi.cs:441
+#: game/scripts/GameUi.cs:467
 msgid "INFLATION"
 msgstr "ИНФЛЯЦИЯ"
 
-# maschinell vorübersetzt
-#. EN: Settlers' mood: average of all population groups weighted by size. Below 30 % tax income drops.\n{0}\nDetails under “State”.
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:451
-msgid ""
-"Stimmung der Siedler: Durchschnitt aller Bevölkerungsgruppen nach ihrer Größe. Unter 30 % sinken die Steuereinnahmen.\n"
-"{0}\n"
-"Details unter „Staat“."
-msgstr ""
-"Настроение поселенцев: среднее по всем группам населения с учётом их численности. Ниже 30 % налоговые доходы падают.\n"
-"{0}\n"
-"Подробнее в разделе «Государство»."
-
-# maschinell vorübersetzt
-#. EN: Internal order: mood of the groups weighted by their influence (depending on the constitution), debt, supply, unrest and reach of the administration. Below 30 settlements grow more slowly.
-#: game/scripts/GameUi.cs:452
-msgid "Innere Ordnung: Stimmung der Gruppen nach ihrem Einfluss (je nach Verfassung), Schulden, Versorgung, Unruhen und Reichweite der Verwaltung. Unter 30 wachsen Siedlungen langsamer."
-msgstr "Внутренний порядок: настроение групп с учётом их влияния (зависит от конституции), долг, запасы, волнения и охват управления. Ниже 30 поселения растут медленнее."
-
 #. EN: Achievement unlocked: {0}! {1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:491
+#: game/scripts/GameUi.cs:532
 msgid "Erfolg erreicht: {0}! {1}"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: A new epoch: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:546
+#: game/scripts/GameUi.cs:588
 msgid "Eine neue Epoche: {0}"
 msgstr "Новая эпоха: {0}"
 
 # maschinell vorübersetzt
 #. EN: New insights are unlocked in the research tree, along with new laws (e.g. freedom of trade, compulsory schooling, hospitals) and, with constitutional law, the federation.
-#: game/scripts/GameUi.cs:548
+#: game/scripts/GameUi.cs:590
 msgid "Neue Erkenntnisse sind im Forschungsbaum freigeschaltet, dazu neue Gesetze (z. B. Gewerbefreiheit, Schulpflicht, Spitäler) und mit dem Staatsrecht die Föderation."
 msgstr "В древе исследований открываются новые знания, а вместе с ними новые законы (например, свобода промыслов, всеобщее обучение, больницы) и, с государственным правом, федерация."
 
 # maschinell vorübersetzt
 #. EN: View research
-#: game/scripts/GameUi.cs:549
+#: game/scripts/GameUi.cs:591
 msgid "Forschung ansehen"
 msgstr "К исследованиям"
 
 #. EN: A situation: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:573
+#: game/scripts/GameUi.cs:615
 msgid "Eine Lage: {0}"
 msgstr ""
 
 #. EN: The situation stays open under “State”, tab “Situations & Ambitions”.
-#: game/scripts/GameUi.cs:576
+#: game/scripts/GameUi.cs:618
 msgid "Die Lage bleibt unter „Staat“, Reiter „Lagen & Vorhaben“ offen."
 msgstr ""
 
 #. EN: A new national ambition
-#: game/scripts/GameUi.cs:582
+#: game/scripts/GameUi.cs:624
 msgid "Ein neues Staatsvorhaben"
 msgstr ""
 
 #. EN: The offer stays open under “State”, tab “Situations & Ambitions”.
-#: game/scripts/GameUi.cs:585
+#: game/scripts/GameUi.cs:627
 msgid "Das Angebot bleibt unter „Staat“, Reiter „Lagen & Vorhaben“ offen."
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: A demand
-#: game/scripts/GameUi.cs:592
+#: game/scripts/GameUi.cs:634
 msgid "Eine Forderung"
 msgstr "Требование"
 
 # maschinell vorübersetzt
 #. EN: The {0} are {1} and have {2:0} % influence. They demand a new law.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:593
+#: game/scripts/GameUi.cs:635
 msgid "Die {0} sind {1} und haben {2:0} % Einfluss. Sie fordern ein neues Gesetz."
 msgstr "{0} — {1}, их влияние {2:0} %. Они требуют нового закона."
 
 # maschinell vorübersetzt
 #. EN: The demand stays open under “State”.
-#: game/scripts/GameUi.cs:596
+#: game/scripts/GameUi.cs:638
 msgid "Die Forderung bleibt unter „Staat“ offen."
 msgstr "Требование остаётся открытым в разделе «Государство»."
 
 # maschinell vorübersetzt
 #. EN: Invitation: league {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:604
+#: game/scripts/GameUi.cs:646
 msgid "Einladung: Staatenbund {0}"
 msgstr "Приглашение: союз {0}"
 
 # maschinell vorübersetzt
 #. EN: Members: {0}. Votes: {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:605
+#: game/scripts/GameUi.cs:647
 msgid "Mitglieder: {0}. Abstimmungen: {1}."
 msgstr "Члены: {0}. Голоса: {1}."
 
 # maschinell vorübersetzt
 #. EN: Leaving is possible later but costs reputation with all members. The invitation expires after {0} days.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:607
+#: game/scripts/GameUi.cs:649
 msgid "Austreten ist später möglich, kostet aber Ansehen bei allen Mitgliedern. Die Einladung verfällt nach {0} Tagen."
 msgstr "Выйти можно и позже, но это стоит репутации у всех членов. Приглашение истекает через {0} дн."
 
 # maschinell vorübersetzt
 #. EN: The invitation stays open under “Diplomacy”.
-#: game/scripts/GameUi.cs:611
+#: game/scripts/GameUi.cs:653
 msgid "Die Einladung bleibt unter „Diplomatie“ offen."
 msgstr "Приглашение остаётся открытым в разделе «Дипломатия»."
 
 # maschinell vorübersetzt
 #. EN: Vote in the league {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:619
+#: game/scripts/GameUi.cs:661
 msgid "Abstimmung im Staatenbund {0}"
 msgstr "Голосование в союзе {0}"
 
 # maschinell vorübersetzt
 #. EN: {0} proposes: {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:620
+#: game/scripts/GameUi.cs:662
 msgid "{0} beantragt: {1}."
 msgstr "{0} предлагает: {1}."
 
 # maschinell vorübersetzt
 #. EN: Counted: {0}. The vote ends after {1} days; whoever does not vote abstains.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:621
+#: game/scripts/GameUi.cs:663
 msgid "Gezählt wird {0}. Die Abstimmung endet nach {1} Tagen; wer nicht abstimmt, enthält sich."
 msgstr "Подсчёт: {0}. Голосование завершится через {1} дн.; кто не голосует, воздерживается."
 
 # maschinell vorübersetzt
 #. EN: Later
-#: game/scripts/GameUi.cs:625 game/scripts/MainMenu.cs:382 game/scripts/TesterServices.cs:305
+#: game/scripts/GameUi.cs:667 game/scripts/MainMenu.cs:382 game/scripts/TesterServices.cs:305
 msgid "Später"
 msgstr "Позже"
 
 # maschinell vorübersetzt
 #. EN: The vote stays open under “Diplomacy”.
-#: game/scripts/GameUi.cs:625
+#: game/scripts/GameUi.cs:667
 msgid "Die Abstimmung bleibt unter „Diplomatie“ offen."
 msgstr "Голосование остаётся открытым в разделе «Дипломатия»."
 
 # maschinell vorübersetzt
 #. EN: {0}\nClick: rename state
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:700
+#: game/scripts/GameUi.cs:762
 msgid ""
 "{0}\n"
 "Klick: Staat umbenennen"
@@ -2891,53 +2975,53 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: Diplomacy ({0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:711 game/scripts/GameUi.cs:716
+#: game/scripts/GameUi.cs:774 game/scripts/GameUi.cs:779
 msgid "Diplomatie ({0})"
 msgstr "Дипломатия ({0})"
 
 # maschinell vorübersetzt
 #. EN: State ({0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:722
+#: game/scripts/GameUi.cs:785
 msgid "Staat ({0})"
 msgstr "Государство ({0})"
 
 # maschinell vorübersetzt
 #. EN: Rename
-#: game/scripts/GameUi.cs:817 game/scripts/GameUi.cs:817 game/scripts/GameUi.cs:1012
+#: game/scripts/GameUi.cs:901 game/scripts/GameUi.cs:901 game/scripts/GameUi.cs:1096
 msgid "Umbenennen"
 msgstr "Переименовать"
 
 # maschinell vorübersetzt
 #. EN: Overview
-#: game/scripts/GameUi.cs:849
+#: game/scripts/GameUi.cs:933
 msgid "Übersicht"
 msgstr "Обзор"
 
 # maschinell vorübersetzt
 #. EN: {0:N0} inhabitants · Storage: food {1:N0}, building materials {2:N0}, tools {3:N0}, cloth {4:N0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:850
+#: game/scripts/GameUi.cs:934
 msgid "{0:N0} Einwohner · Lager: Nahrung {1:N0}, Baustoffe {2:N0}, Werkzeug {3:N0}, Tuch {4:N0}"
 msgstr "{0:N0} жителей · Склад: еда {1:N0}, стройматериалы {2:N0}, инструменты {3:N0}, ткань {4:N0}"
 
 # maschinell vorübersetzt
 #. EN: Governor builds on his own (focus {0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:851
+#: game/scripts/GameUi.cs:935
 msgid "Statthalter baut selbstständig (Schwerpunkt {0})."
 msgstr "Наместник строит сам (приоритет: {0})."
 
 # maschinell vorübersetzt
 #. EN: Governor off: construction orders by hand only.
-#: game/scripts/GameUi.cs:851
+#: game/scripts/GameUi.cs:935
 msgid "Statthalter aus: Bauaufträge nur von Hand."
 msgstr "Наместник выключен: заказы на строительство только вручную."
 
 # maschinell vorübersetzt
 #. EN:  · {0} member state
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:853
+#: game/scripts/GameUi.cs:937
 msgid " · {0} Gliedstaat"
 msgid_plural " · {0} Gliedstaaten"
 msgstr[0] " · субъектов: {0}"
@@ -2946,166 +3030,166 @@ msgstr[2] " · субъектов: {0}"
 
 # maschinell vorübersetzt
 #. EN: State …
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Staat …"
 msgstr "Государство …"
 
 # maschinell vorübersetzt
 #. EN: Economy …
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Wirtschaft …"
 msgstr "Экономика …"
 
 # maschinell vorübersetzt
 #. EN: Research …
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Forschung …"
 msgstr "Исследования …"
 
 # maschinell vorübersetzt
 #. EN: Star system …
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Sternsystem …"
 msgstr "Звёздная система …"
 
 # maschinell vorübersetzt
 #. EN: Show/hide the system's worlds and map modes
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Welten des Systems und Kartenmodi ein-/ausblenden"
 msgstr "Показать/скрыть миры системы и режимы карты"
 
 # maschinell vorübersetzt
 #. EN: {0} · {1} · {2:N0} inh.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:858
+#: game/scripts/GameUi.cs:942
 msgid "{0} · {1} · {2:N0} Einw."
 msgstr "{0} · {1} · {2:N0} жит."
 
 # maschinell vorübersetzt
 #. EN: Settler treks ({0} of {1})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:859
+#: game/scripts/GameUi.cs:943
 msgid "Siedlerzüge ({0} von {1})"
 msgstr "Переселенцы ({0} из {1})"
 
 # maschinell vorübersetzt
 #. EN: Settlers stay at home (Economy › Expansion: independent settling is off).
-#: game/scripts/GameUi.cs:863
+#: game/scripts/GameUi.cs:947
 msgid "Siedler bleiben daheim (Wirtschaft › Ausbau: selbstständige Besiedlung ist aus)."
 msgstr "Поселенцы остаются дома (Экономика › Развитие: самостоятельное заселение выключено)."
 
 # maschinell vorübersetzt
 #. EN: Nobody is on the way. In {0} young people are gathering for a new place ({1:0} of {2:0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:865
+#: game/scripts/GameUi.cs:949
 msgid "Unterwegs ist niemand. In {0} sammeln sich junge Leute für einen neuen Ort ({1:0} von {2:0})."
 msgstr "Никто не в пути. В {0} собирается молодёжь для нового места ({1:0} из {2:0})."
 
 # maschinell vorübersetzt
 #. EN: {0} in {1} · {2:0} settlers · {3:0} %
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:868
+#: game/scripts/GameUi.cs:952
 msgid "{0} in {1} · {2:0} Siedler · {3:0} %"
 msgstr "{0} в {1} · {2:0} поселенцев · {3:0} %"
 
 # maschinell vorübersetzt
 #. EN: Next settler destination: {0}. 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:870
+#: game/scripts/GameUi.cs:954
 msgid "Nächstes Siedlerziel: {0}. "
 msgstr "Следующая цель поселенцев: {0}. "
 
 # maschinell vorübersetzt
 #. EN: The next group of settlers moves there.
-#: game/scripts/GameUi.cs:870
+#: game/scripts/GameUi.cs:954
 msgid "Die nächste Siedlergruppe zieht dorthin."
 msgstr "Следующая группа поселенцев отправится туда."
 
 # maschinell vorübersetzt
 #. EN: Exploration
-#: game/scripts/GameUi.cs:871
+#: game/scripts/GameUi.cs:955
 msgid "Erkundung"
 msgstr "Разведка"
 
 # maschinell vorübersetzt
 #. EN: Hunters, traders and boats explore automatically: {0} of {1} areas known.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:872
+#: game/scripts/GameUi.cs:956
 msgid "Jäger, Händler und Boote erkunden automatisch: {0} von {1} Gebieten bekannt."
 msgstr "Охотники, торговцы и лодки исследуют автоматически: известно {0} из {1} областей."
 
 # maschinell vorübersetzt
 #. EN: No other states discovered yet.
-#: game/scripts/GameUi.cs:873
+#: game/scripts/GameUi.cs:957
 msgid "Noch keine anderen Staaten entdeckt."
 msgstr "Другие государства пока не обнаружены."
 
 # maschinell vorübersetzt
 #. EN: Known states: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:873
+#: game/scripts/GameUi.cs:957
 msgid "Bekannte Staaten: {0}"
 msgstr "Известные государства: {0}"
 
 # maschinell vorübersetzt
 #. EN: Regions with a yellow shimmer are within your settlers' reach. Click: select · Space: pause
-#: game/scripts/GameUi.cs:874
+#: game/scripts/GameUi.cs:958
 msgid "Gelb schimmernde Regionen können deine Siedler erreichen. Klick: auswählen · Leertaste: Pause"
 msgstr "Регионы с жёлтым мерцанием доступны вашим поселенцам. Щелчок: выбрать · Пробел: пауза"
 
 # maschinell vorübersetzt
 #. EN: Unexplored territory
-#: game/scripts/GameUi.cs:884
+#: game/scripts/GameUi.cs:968
 msgid "Unerforschtes Gebiet"
 msgstr "Неисследованная территория"
 
 # maschinell vorübersetzt
 #. EN: Still unknown. Your state explores automatically from its borders; the larger it is, the faster.
-#: game/scripts/GameUi.cs:885
+#: game/scripts/GameUi.cs:969
 msgid "Noch unbekannt. Dein Staat erkundet automatisch von seinen Grenzen aus, je größer er ist, desto schneller."
 msgstr "Пока неизвестно. Ваше государство исследует окрестности от своих границ автоматически; чем оно больше, тем быстрее."
 
 # maschinell vorübersetzt
 #. EN: Rename province (empty = generated name)
-#: game/scripts/GameUi.cs:890
+#: game/scripts/GameUi.cs:974
 msgid "Provinz umbenennen (leer = generierter Name)"
 msgstr "Переименовать провинцию (пусто = созданное имя)"
 
 # maschinell vorübersetzt
 #. EN: Land province
-#: game/scripts/GameUi.cs:891 game/scripts/Hud.cs:180
+#: game/scripts/GameUi.cs:975 game/scripts/Hud.cs:184
 msgid "Landprovinz"
 msgstr "Сухопутная провинция"
 
 # maschinell vorübersetzt
 #. EN: Sea area
-#: game/scripts/GameUi.cs:891 game/scripts/Hud.cs:180
+#: game/scripts/GameUi.cs:975 game/scripts/Hud.cs:184
 msgid "Seegebiet"
 msgstr "Морская область"
 
 # maschinell vorübersetzt
 #. EN: Inland lake
-#: game/scripts/GameUi.cs:891 game/scripts/Hud.cs:180
+#: game/scripts/GameUi.cs:975 game/scripts/Hud.cs:184
 msgid "Binnensee"
 msgstr "Внутреннее озеро"
 
 # maschinell vorübersetzt
 #. EN:  · originally {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:892
+#: game/scripts/GameUi.cs:976
 msgid " · ursprünglich {0}"
 msgstr " · изначально {0}"
 
 # maschinell vorübersetzt
 #. EN:  · coast
-#: game/scripts/GameUi.cs:894 game/scripts/Hud.cs:187
+#: game/scripts/GameUi.cs:978 game/scripts/Hud.cs:191
 msgid " · Küste"
 msgstr " · побережье"
 
 # maschinell vorübersetzt
 #. EN: Fertility: {0}\nWood: {1}\nOre: {2}{3}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:898
+#: game/scripts/GameUi.cs:982
 msgid ""
 "Fruchtbarkeit: {0}\n"
 "Holz: {1}\n"
@@ -3118,7 +3202,7 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: \nFever risk: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:898
+#: game/scripts/GameUi.cs:982
 msgid ""
 "\n"
 "Fiebergefahr: {0}"
@@ -3129,67 +3213,67 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: Known deposits: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:901
+#: game/scripts/GameUi.cs:985
 msgid "Bekannte Vorkommen: {0}"
 msgstr "Известные месторождения: {0}"
 
 # maschinell vorübersetzt
 #. EN: Deposits: unknown (prospectors need insights such as salt boiling or prospecting)
-#: game/scripts/GameUi.cs:902
+#: game/scripts/GameUi.cs:986
 msgid "Lagerstätten: unbekannt (Prospektoren brauchen Erkenntnisse wie Salzsieden oder Prospektion)"
 msgstr "Месторождения: неизвестны (разведчикам нужны знания, например солеварение или поиск руд)"
 
 # maschinell vorübersetzt
 #. EN: No known deposits (searching for {0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:903
+#: game/scripts/GameUi.cs:987
 msgid "Keine bekannten Vorkommen (gesucht wird nach {0})"
 msgstr "Известных месторождений нет (ищут {0})"
 
 #. EN: Natural wonder: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:909
+#: game/scripts/GameUi.cs:993
 msgid "Naturwunder: {0}"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Belongs to {0}{1}{2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:916
+#: game/scripts/GameUi.cs:1000
 msgid "Gehört zu {0}{1}{2}"
 msgstr "Принадлежит {0}{1}{2}"
 
 # maschinell vorübersetzt
 #. EN:  (NPC state, {0}, {1})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:916
+#: game/scripts/GameUi.cs:1000
 msgid " (NPC-Staat, {0}, {1})"
 msgstr " (государство-НПС, {0}, {1})"
 
 # maschinell vorübersetzt
 #. EN: Settlement: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:919
+#: game/scripts/GameUi.cs:1003
 msgid "Siedlung: {0}"
 msgstr "Поселение: {0}"
 
 # maschinell vorübersetzt
 #. EN: Hinterland: fields, pastures and tracks between the settlements. The harvest and wood from here go to the settlement; the tracks connect the land.
-#: game/scripts/GameUi.cs:922
+#: game/scripts/GameUi.cs:1006
 msgid "Umland: Felder, Weiden und Wege zwischen den Siedlungen. Die Ernte und das Holz von hier gehen an die Siedlung, die Wege verbinden das Land."
 msgstr "Округа: поля, пастбища и дороги между поселениями. Урожай и лес отсюда идут в поселение; дороги связывают земли."
 
 # maschinell vorübersetzt
 #. EN: Hinterland of {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:923
+#: game/scripts/GameUi.cs:1007
 msgid "Umland von {0}"
 msgstr "Округа {0}"
 
 # maschinell vorübersetzt
 #. EN: {1:0} settlers from {2} are founding {3} here: {4:0} % (about {0} day left){5}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:937
+#: game/scripts/GameUi.cs:1021
 msgid "{1:0} Siedler aus {2} gründen hier {3}: {4:0} % (noch etwa {0} Tag){5}"
 msgid_plural "{1:0} Siedler aus {2} gründen hier {3}: {4:0} % (noch etwa {0} Tage){5}"
 msgstr[0] "{1:0} поселенцев из {2} основывают здесь {3}: {4:0} % (осталось около {0:0} дн.){5}"
@@ -3198,7 +3282,7 @@ msgstr[2] "{1:0} поселенцев из {2} основывают здесь {
 
 # maschinell vorübersetzt
 #. EN: \nSupplies missing: progress slowed down!
-#: game/scripts/GameUi.cs:937
+#: game/scripts/GameUi.cs:1021
 msgid ""
 "\n"
 "Versorgung fehlt: Fortschritt verlangsamt!"
@@ -3208,293 +3292,293 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Settling finished.
-#: game/scripts/GameUi.cs:938
+#: game/scripts/GameUi.cs:1022
 msgid "Besiedlung beendet."
 msgstr "Заселение завершено."
 
 # maschinell vorübersetzt
 #. EN: Recall settlers
-#: game/scripts/GameUi.cs:942
+#: game/scripts/GameUi.cs:1026
 msgid "Siedler zurückrufen"
 msgstr "Отозвать поселенцев"
 
 # maschinell vorübersetzt
 #. EN: The settlers return home; the supplies they took along are used up.
-#: game/scripts/GameUi.cs:943
+#: game/scripts/GameUi.cs:1027
 msgid "Die Siedler kehren heim, die mitgenommenen Vorräte sind verbraucht."
 msgstr "Поселенцы возвращаются домой; взятые с собой припасы израсходованы."
 
 # maschinell vorübersetzt
 #. EN: Free region: nobody claims it.
-#: game/scripts/GameUi.cs:947
+#: game/scripts/GameUi.cs:1031
 msgid "Freie Region: niemand beansprucht sie."
 msgstr "Свободный регион: на него никто не претендует."
 
 # maschinell vorübersetzt
 #. EN: Attention: settlers from {0} are clearing land here ({1:0} %). Whoever finishes first gets the region.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:949
+#: game/scripts/GameUi.cs:1033
 msgid "Achtung: Siedler von {0} roden hier ({1:0} %). Wer zuerst fertig ist, bekommt die Region."
 msgstr "Внимание: поселенцы из {0} расчищают здесь землю ({1:0} %). Кто закончит первым, получит регион."
 
 # maschinell vorübersetzt
 #. EN: much sought after
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "sehr begehrt"
 msgstr "очень желанный"
 
 # maschinell vorübersetzt
 #. EN: sought after
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "begehrt"
 msgstr "желанный"
 
 # maschinell vorübersetzt
 #. EN: middling
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "mittelmäßig"
 msgstr "средний"
 
 # maschinell vorübersetzt
 #. EN: little sought after
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "wenig begehrt"
 msgstr "мало желанный"
 
 # maschinell vorübersetzt
 #. EN: settlers avoid it
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "meiden Siedler"
 msgstr "поселенцы его избегают"
 
 # maschinell vorübersetzt
 #. EN: Still out of reach (at most one free region away over land or {0:0} km over sea).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:955
+#: game/scripts/GameUi.cs:1039
 msgid "Noch außer Reichweite (höchstens eine freie Region weit über Land oder {0:0} km über See)."
 msgstr "Пока недоступно (по суше не дальше одного свободного региона или {0:0} км по морю)."
 
 # maschinell vorübersetzt
 #. EN: Reachable by sea.
-#: game/scripts/GameUi.cs:956
+#: game/scripts/GameUi.cs:1040
 msgid "Erreichbar über See."
 msgstr "Доступно по морю."
 
 # maschinell vorübersetzt
 #. EN: Reachable over land.
-#: game/scripts/GameUi.cs:956
+#: game/scripts/GameUi.cs:1040
 msgid "Erreichbar über Land."
 msgstr "Доступно по суше."
 
 # maschinell vorübersetzt
 #. EN: Among settlers: {0}. {1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:957
+#: game/scripts/GameUi.cs:1041
 msgid "Bei Siedlern: {0}. {1}"
 msgstr "Среди поселенцев: {0}. {1}"
 
 # maschinell vorübersetzt
 #. EN: Next settler destination: the next group of settlers moves here as soon as the region is within reach.
-#: game/scripts/GameUi.cs:962
+#: game/scripts/GameUi.cs:1046
 msgid "Nächstes Siedlerziel: Die nächste Siedlergruppe zieht hierher, sobald die Region erreichbar ist."
 msgstr "Следующая цель поселенцев: следующая группа поселенцев переселится сюда, как только регион станет досягаем."
 
 # maschinell vorübersetzt
 #. EN: Preferred: settlers would rather move here than to other regions.
-#: game/scripts/GameUi.cs:963
+#: game/scripts/GameUi.cs:1047
 msgid "Bevorzugt: Siedler ziehen lieber hierher als in andere Regionen."
 msgstr "Предпочтительно: поселенцы охотнее идут сюда, чем в другие регионы."
 
 # maschinell vorübersetzt
 #. EN: Blocked: nobody from your nation founds a settlement here.
-#: game/scripts/GameUi.cs:964
+#: game/scripts/GameUi.cs:1048
 msgid "Gesperrt: Hier gründet niemand aus deinem Staat eine Siedlung."
 msgstr "Запрещено: никто из вашего государства не основывает здесь поселение."
 
 # maschinell vorübersetzt
 #. EN: Your settlers choose their destination themselves. You can guide them:
-#: game/scripts/GameUi.cs:965
+#: game/scripts/GameUi.cs:1049
 msgid "Deine Siedler suchen sich ihr Ziel selbst. Du kannst sie lenken:"
 msgstr "Поселенцы сами выбирают цель. Вы можете их направить:"
 
 # maschinell vorübersetzt
 #. EN: Set as next settler destination
-#: game/scripts/GameUi.cs:981
+#: game/scripts/GameUi.cs:1065
 msgid "Als nächstes Siedlerziel festlegen"
 msgstr "Сделать следующей целью поселенцев"
 
 # maschinell vorübersetzt
 #. EN: Prefer for settling
-#: game/scripts/GameUi.cs:982
+#: game/scripts/GameUi.cs:1066
 msgid "Die nächste Siedlergruppe zieht gezielt hierher. Es gibt nur ein Ziel zur Zeit, ein neues ersetzt das alte."
 msgstr "Предпочитать для заселения"
 
 # maschinell vorübersetzt
 #. EN: Block for settlers
-#: game/scripts/GameUi.cs:983
+#: game/scripts/GameUi.cs:1067
 msgid "Bevorzugt besiedeln"
 msgstr "Запретить для поселенцев"
 
 # maschinell vorübersetzt
 #. EN: The next group of settlers heads straight here. There is only one destination at a time; a new one replaces the old.
-#: game/scripts/GameUi.cs:984
+#: game/scripts/GameUi.cs:1068
 msgid "Siedler ziehen lieber hierher als in andere Regionen, wählen aber weiter selbst."
 msgstr "Следующая группа поселенцев направится прямо сюда. Цель может быть только одна; новая заменяет старую."
 
 # maschinell vorübersetzt
 #. EN: Settlers would rather move here than to other regions, but still choose for themselves.
-#: game/scripts/GameUi.cs:985
+#: game/scripts/GameUi.cs:1069
 msgid "Für Siedler sperren"
 msgstr "Поселенцы охотнее идут сюда, чем в другие регионы, но по-прежнему выбирают сами."
 
 # maschinell vorübersetzt
 #. EN: Nobody from your nation founds a settlement here.
-#: game/scripts/GameUi.cs:986
+#: game/scripts/GameUi.cs:1070
 msgid "Niemand aus deinem Staat gründet hier eine Siedlung."
 msgstr "Никто из вашего государства не основывает здесь поселение."
 
 # maschinell vorübersetzt
 #. EN: Remove marking
-#: game/scripts/GameUi.cs:987
+#: game/scripts/GameUi.cs:1071
 msgid "Markierung entfernen"
 msgstr "Снять отметку"
 
 # maschinell vorübersetzt
 #. EN: Settlers decide for themselves here again.
-#: game/scripts/GameUi.cs:988
+#: game/scripts/GameUi.cs:1072
 msgid "Die Siedler entscheiden hier wieder selbst."
 msgstr "Здесь поселенцы снова решают сами."
 
 # maschinell vorübersetzt
 #. EN: {0} here
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:994
+#: game/scripts/GameUi.cs:1078
 msgid "{0} hier"
 msgstr "{0} здесь"
 
 # maschinell vorübersetzt
 #. EN: Rename settlement
-#: game/scripts/GameUi.cs:1012 game/scripts/GameUi.cs:1167
+#: game/scripts/GameUi.cs:1096 game/scripts/GameUi.cs:1251
 msgid "Siedlung umbenennen"
 msgstr "Переименовать поселение"
 
 # maschinell vorübersetzt
 #. EN: {0}{1} · {2:N0} inhabitants
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1013
+#: game/scripts/GameUi.cs:1097
 msgid "{0}{1} · {2:N0} Einwohner"
 msgstr "{0}{1} · {2:N0} жителей"
 
 # maschinell vorübersetzt
 #. EN:  · Capital
-#: game/scripts/GameUi.cs:1013
+#: game/scripts/GameUi.cs:1097
 msgid " · Hauptstadt"
 msgstr " · Столица"
 
 # maschinell vorübersetzt
 #. EN: Next level ({0}) from {1:N0} inhabitants
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1018
+#: game/scripts/GameUi.cs:1102
 msgid "Nächste Stufe ({0}) ab {1:N0} Einwohnern"
 msgstr "Следующий уровень ({0}) с {1:N0} жителей"
 
 # maschinell vorübersetzt
 #. EN: Highest level reached
-#: game/scripts/GameUi.cs:1019
+#: game/scripts/GameUi.cs:1103
 msgid "Höchste Stufe erreicht"
 msgstr "Достигнут высший уровень"
 
 # maschinell vorübersetzt
 #. EN: Province {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1021
+#: game/scripts/GameUi.cs:1105
 msgid "Provinz {0}"
 msgstr "Провинция {0}"
 
 #. EN: Occupied by {0}: the workshops run at only 60%.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1023
+#: game/scripts/GameUi.cs:1107
 msgid "Besetzt von {0}: Die Werkstätten arbeiten nur mit 60 %."
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Member state {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1025
+#: game/scripts/GameUi.cs:1109
 msgid "Gliedstaat {0}"
 msgstr "Субъект {0}"
 
 # maschinell vorübersetzt
 #. EN:  (seat of the regional government)
-#: game/scripts/GameUi.cs:1025
+#: game/scripts/GameUi.cs:1109
 msgid " (Sitz der Landesregierung)"
 msgstr " (местонахождение регионального правительства)"
 
 # maschinell vorübersetzt
 #. EN: Settlement of {0}, a {1} settler state (NPC).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1028
+#: game/scripts/GameUi.cs:1112
 msgid "Siedlung von {0}, einem {1}en Siedlerstaat (NPC)."
 msgstr "Поселение {0}, государства поселенцев ({1}, НПС)."
 
 # maschinell vorübersetzt
 #. EN: You know each other: the storehouses trade with each other automatically (see Economy › Trade report).
-#: game/scripts/GameUi.cs:1030
+#: game/scripts/GameUi.cs:1114
 msgid "Ihr kennt euch: Die Magazine handeln automatisch miteinander (siehe Wirtschaft › Handelsbericht)."
 msgstr "Вы знакомы: склады торгуют друг с другом автоматически (см. Экономика › Торговый отчёт)."
 
 # maschinell vorübersetzt
 #. EN: No contact yet.
-#: game/scripts/GameUi.cs:1031
+#: game/scripts/GameUi.cs:1115
 msgid "Noch kein Kontakt."
 msgstr "Контакта пока нет."
 
 # maschinell vorübersetzt
 #. EN: Food +{0:N0} / −{1:N0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1038
+#: game/scripts/GameUi.cs:1122
 msgid "Nahrung +{0:N0} / −{1:N0}"
 msgstr "Еда +{0:N0} / −{1:N0}"
 
 # maschinell vorübersetzt
 #. EN: Research +{0:0.#}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1041
+#: game/scripts/GameUi.cs:1125
 msgid "Forschung +{0:0.#}"
 msgstr "Исследования +{0:0.#}"
 
 # maschinell vorübersetzt
 #. EN: Per month: {0} · taxes +{1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1042
+#: game/scripts/GameUi.cs:1126
 msgid "Pro Monat: {0} · Steuern +{1}"
 msgstr "В месяц: {0} · налоги +{1}"
 
 # maschinell vorübersetzt
 #. EN: Hinterland: {0} · fields and tracks give +{1:0} % harvest
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1046
+#: game/scripts/GameUi.cs:1130
 msgid "Umland: {0} · Felder und Wege bringen +{1:0} % Ernte"
 msgstr "Округа: {0} · поля и дороги дают +{1:0} % урожая"
 
 # maschinell vorübersetzt
 #. EN: From {0:0} inhabitants small villages spring up around it.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1048
+#: game/scripts/GameUi.cs:1132
 msgid "Ab {0:0} Einwohnern entstehen ringsum kleine Dörfer."
 msgstr "С {0:0} жителей вокруг возникают маленькие деревни."
 
 # maschinell vorübersetzt
 #. EN: Villages: {0} · about {1:N0} inhabitants live in villages
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1049
+#: game/scripts/GameUi.cs:1133
 msgid "Dörfer: {0} · etwa {1:N0} Einwohner leben in Dörfern"
 msgstr "Деревни: {0} · в деревнях живёт около {1:N0} человек"
 
 # maschinell vorübersetzt
 #. EN: {1}! About {0} month to go, dead so far: {2:N0}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1050
+#: game/scripts/GameUi.cs:1134
 msgid "{1}! Noch etwa {0} Monat, Tote bisher: {2:N0}."
 msgid_plural "{1}! Noch etwa {0} Monate, Tote bisher: {2:N0}."
 msgstr[0] "{1}! Осталось около {0} мес., погибших пока {2:N0}."
@@ -3503,7 +3587,7 @@ msgstr[2] "{1}! Осталось около {0} мес., погибших пок
 
 #. EN: {1} ({2}): {0:N0} dead{3}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1053
+#: game/scripts/GameUi.cs:1137
 msgid "{1} ({2}): {0:N0} Toter{3}"
 msgid_plural "{1} ({2}): {0:N0} Tote{3}"
 msgstr[0] ""
@@ -3512,61 +3596,61 @@ msgstr[2] ""
 
 #. EN: , damage {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1054
+#: game/scripts/GameUi.cs:1138
 msgid ", Schaden {0}"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Settlers only set out from here once the place has {0:0} inhabitants.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1056
+#: game/scripts/GameUi.cs:1140
 msgid "Siedler ziehen erst von hier los, wenn der Ort {0:0} Einwohner hat."
 msgstr "Поселенцы отправляются отсюда, только когда в месте наберётся {0:0} жителей."
 
 # maschinell vorübersetzt
 #. EN: A group of settlers from here is on the way.
-#: game/scripts/GameUi.cs:1057
+#: game/scripts/GameUi.cs:1141
 msgid "Eine Siedlergruppe von hier ist unterwegs."
 msgstr "Группа поселенцев отсюда уже в пути."
 
 # maschinell vorübersetzt
 #. EN: Young people without land of their own: {0:0} of {1:0} for a new place.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1058
+#: game/scripts/GameUi.cs:1142
 msgid "Junge Leute ohne eigenes Land: {0:0} von {1:0} für einen neuen Ort."
 msgstr "Молодёжь без своей земли: {0:0} из {1:0} для нового места."
 
 # maschinell vorübersetzt
 #. EN: Buildings · {0} of {1} building slots used{2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1060
+#: game/scripts/GameUi.cs:1144
 msgid "Bauten · {0} von {1} Ausbaustufen belegt{2}"
 msgstr "Постройки · занято {0} из {1} мест под постройки{2}"
 
 # maschinell vorübersetzt
 #. EN:  · only {0:0} % of the jobs filled
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1060
+#: game/scripts/GameUi.cs:1144
 msgid " · nur {0:0} % der Stellen besetzt"
 msgstr " · занято лишь {0:0} % рабочих мест"
 
 # maschinell vorübersetzt
 #. EN: No buildings yet: the settlers farm the open land.
-#: game/scripts/GameUi.cs:1062
+#: game/scripts/GameUi.cs:1146
 msgid "Noch keine Bauten: Die Siedler bestellen das freie Land."
 msgstr "Построек пока нет: поселенцы обрабатывают свободную землю."
 
 # maschinell vorübersetzt
 #. EN: {0} · level {1} · {2} workers
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1064
+#: game/scripts/GameUi.cs:1148
 msgid "{0} · Stufe {1} · {2} Arbeiter"
 msgstr "{0} · уровень {1} · {2} работников"
 
 # maschinell vorübersetzt
 #. EN: Under construction: {1} (level {2}), {3:0} %, {0} day left{4}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1068
+#: game/scripts/GameUi.cs:1152
 msgid "Im Bau: {1} (Stufe {2}), {3:0} %, noch {0} Tag{4}"
 msgid_plural "Im Bau: {1} (Stufe {2}), {3:0} %, noch {0} Tage{4}"
 msgstr[0] "Строится: {1} (уровень {2}), {3:0} %, осталось {0:0} дн.{4}"
@@ -3575,82 +3659,82 @@ msgstr[2] "Строится: {1} (уровень {2}), {3:0} %, осталось
 
 # maschinell vorübersetzt
 #. EN:  · by the governor
-#: game/scripts/GameUi.cs:1068
+#: game/scripts/GameUi.cs:1152
 msgid " · vom Statthalter"
 msgstr " · наместником"
 
 # maschinell vorübersetzt
 #. EN: Construction finished.
-#: game/scripts/GameUi.cs:1069
+#: game/scripts/GameUi.cs:1153
 msgid "Bau abgeschlossen."
 msgstr "Строительство завершено."
 
 # maschinell vorübersetzt
 #. EN: Cancel construction
-#: game/scripts/GameUi.cs:1073
+#: game/scripts/GameUi.cs:1157
 msgid "Bau abbrechen"
 msgstr "Отменить строительство"
 
 # maschinell vorübersetzt
 #. EN: Half of the goods come back.
-#: game/scripts/GameUi.cs:1073
+#: game/scripts/GameUi.cs:1157
 msgid "Die Hälfte der Güter kommt zurück."
 msgstr "Половина товаров возвращается."
 
 # maschinell vorübersetzt
 #. EN: Build …
-#: game/scripts/GameUi.cs:1075
+#: game/scripts/GameUi.cs:1159
 msgid "Ausbauen …"
 msgstr "Построить …"
 
 # maschinell vorübersetzt
 #. EN: Choose a building: agriculture, raw materials, workshops, education, storage and harbour.
-#: game/scripts/GameUi.cs:1075
+#: game/scripts/GameUi.cs:1159
 msgid "Bauwerk wählen: Landwirtschaft, Rohstoffe, Werkstätten, Bildung, Lager und Hafen."
 msgstr "Выберите постройку: сельское хозяйство, сырьё, мастерские, образование, склад и гавань."
 
 # maschinell vorübersetzt
 #. EN: Something is being built here already.
-#: game/scripts/GameUi.cs:1076
+#: game/scripts/GameUi.cs:1160
 msgid "Hier wird gerade gebaut."
 msgstr "Здесь уже что-то строится."
 
 # maschinell vorübersetzt
 #. EN: No building slot free: the settlement has to grow first.
-#: game/scripts/GameUi.cs:1076
+#: game/scripts/GameUi.cs:1160
 msgid "Kein Bauplatz frei: Die Siedlung muss erst wachsen."
 msgstr "Нет свободного места под постройку: поселение должно сначала вырасти."
 
 # maschinell vorübersetzt
 #. EN: The governor also builds here on his own as needed (Economy › Expansion).
-#: game/scripts/GameUi.cs:1077
+#: game/scripts/GameUi.cs:1161
 msgid "Der Statthalter baut hier auch selbstständig nach Bedarf (Wirtschaft › Ausbau)."
 msgstr "Наместник при необходимости строит здесь и сам (Экономика › Развитие)."
 
 # maschinell vorübersetzt
 #. EN: Governor off: only what you commission gets built.
-#: game/scripts/GameUi.cs:1077
+#: game/scripts/GameUi.cs:1161
 msgid "Statthalter aus: Es wird nur gebaut, was du in Auftrag gibst."
 msgstr "Наместник выключен: строится только то, что заказали вы."
 
 # maschinell vorübersetzt
 #. EN: Many children: {0} of the people are younger than 15. Exact figures only come with parish registers.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1085
+#: game/scripts/GameUi.cs:1169
 msgid "Viele Kinder: {0} der Leute sind jünger als 15. Genaue Zahlen gibt es erst mit Kirchenbüchern."
 msgstr "Много детей: {0} людей младше 15 лет. Точные цифры появятся только с церковными книгами."
 
 # maschinell vorübersetzt
 #. EN: Last month: {0:0.#} births, {1:0.#} deaths
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1086
+#: game/scripts/GameUi.cs:1170
 msgid "Im letzten Monat: {0:0.#} Geburten, {1:0.#} Sterbefälle"
 msgstr "В прошлом месяце: рождений {0:0.#}, смертей {1:0.#}"
 
 # maschinell vorübersetzt
 #. EN: \nChildren {0:P0} · working age {1:P0} · elderly {2:P0} · average age {3:0} years
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1088
+#: game/scripts/GameUi.cs:1172
 msgid ""
 "\n"
 "Kinder {0:P0} · Erwerbsfähige {1:P0} · Alte {2:P0} · Durchschnittsalter {3:0} Jahre"
@@ -3661,7 +3745,7 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: {1}, on the way to {2}, arriving in about {0} day
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1103 game/scripts/GameUi.cs:1125
+#: game/scripts/GameUi.cs:1187 game/scripts/GameUi.cs:1209
 msgid "{1}, unterwegs nach {2}, Ankunft in etwa {0} Tag"
 msgid_plural "{1}, unterwegs nach {2}, Ankunft in etwa {0} Tagen"
 msgstr[0] "{1}, в пути в {2}, прибытие примерно через {0:0} дн."
@@ -3670,31 +3754,31 @@ msgstr[2] "{1}, в пути в {2}, прибытие примерно через
 
 # maschinell vorübersetzt
 #. EN: unexplored territory
-#: game/scripts/GameUi.cs:1103
+#: game/scripts/GameUi.cs:1187
 msgid "unerforschtem Gebiet"
 msgstr "неисследованная территория"
 
 # maschinell vorübersetzt
 #. EN: Explore on its own
-#: game/scripts/GameUi.cs:1105
+#: game/scripts/GameUi.cs:1189
 msgid "Selbstständig erkunden"
 msgstr "Исследовать самостоятельно"
 
 # maschinell vorübersetzt
 #. EN: Right-click a province: move there. Scouts reveal the neighbouring areas on the way.
-#: game/scripts/GameUi.cs:1108
+#: game/scripts/GameUi.cs:1192
 msgid "Rechtsklick auf eine Provinz: dorthin ziehen. Kundschafter decken dabei die Nachbargebiete auf."
 msgstr "Правый щелчок по провинции: двигаться туда. Разведчики по пути открывают соседние области."
 
 # maschinell vorübersetzt
 #. EN: To the overview
-#: game/scripts/GameUi.cs:1109 game/scripts/GameUi.cs:1133
+#: game/scripts/GameUi.cs:1193 game/scripts/GameUi.cs:1217
 msgid "Zur Übersicht"
 msgstr "К обзору"
 
 #. EN: {0:N0} soldier · order {1:P0} · strength {2:N0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1117
+#: game/scripts/GameUi.cs:1201
 msgid "{0:N0} Soldat · Ordnung {1:P0} · Stärke {2:N0}"
 msgid_plural "{0:N0} Soldaten · Ordnung {1:P0} · Stärke {2:N0}"
 msgstr[0] ""
@@ -3703,168 +3787,162 @@ msgstr[2] ""
 
 #. EN: In {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1120
+#: game/scripts/GameUi.cs:1204
 msgid "In {0}"
 msgstr ""
 
 #. EN: , in battle
-#: game/scripts/GameUi.cs:1121
+#: game/scripts/GameUi.cs:1205
 msgid ", in der Schlacht"
 msgstr ""
 
 #. EN: , retreating
-#: game/scripts/GameUi.cs:1122
+#: game/scripts/GameUi.cs:1206
 msgid ", auf dem Rückzug"
 msgstr ""
 
 #. EN: , siege: day {0:0} of about {1:0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1123
+#: game/scripts/GameUi.cs:1207
 msgid ", Belagerung: Tag {0:0} von etwa {1:0}"
 msgstr ""
 
 #. EN: Order: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1127
+#: game/scripts/GameUi.cs:1211
 msgid "Befehl: {0}"
 msgstr ""
 
 #. EN: On its own
-#: game/scripts/GameUi.cs:1128 game/scripts/MilitaryWindow.cs:174
+#: game/scripts/GameUi.cs:1212 game/scripts/MilitaryWindow.cs:174
 msgid "Selbstständig"
 msgstr ""
 
 #. EN: The general defends threatened regions and attacks war goals in wartime.
-#: game/scripts/GameUi.cs:1128 game/scripts/MilitaryWindow.cs:174
+#: game/scripts/GameUi.cs:1212 game/scripts/MilitaryWindow.cs:174
 msgid "Der Feldherr verteidigt bedrohte Regionen und greift im Krieg Kriegsziele an."
 msgstr ""
 
 #. EN: The army already acts on its own.
-#: game/scripts/GameUi.cs:1130
+#: game/scripts/GameUi.cs:1214
 msgid "Das Heer handelt schon selbstständig."
 msgstr ""
 
 #. EN: Right-click one of your regions: hold it. Right-click a region of the enemy: occupy it. Route, supply and battles happen on their own.
-#: game/scripts/GameUi.cs:1131
+#: game/scripts/GameUi.cs:1215
 msgid "Rechtsklick auf eine eigene Region: dort halten. Rechtsklick auf eine Region des Kriegsgegners: sie besetzen. Weg, Nachschub und Schlachten laufen von selbst."
 msgstr ""
 
 #. EN: Army and war …
-#: game/scripts/GameUi.cs:1132
+#: game/scripts/GameUi.cs:1216
 msgid "Heer und Krieg …"
 msgstr ""
 
 #. EN: All armies, wars and peace talks
-#: game/scripts/GameUi.cs:1132
+#: game/scripts/GameUi.cs:1216
 msgid "Alle Heere, Kriege und Friedensverhandlungen"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: No game
-#: game/scripts/GameUi.cs:1148
+#: game/scripts/GameUi.cs:1232
 msgid "Kein Spiel"
 msgstr "Нет игры"
 
 # maschinell vorübersetzt
 #. EN: Not possible: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1151 game/scripts/Main.Multiplayer.cs:138
+#: game/scripts/GameUi.cs:1235 game/scripts/Main.Multiplayer.cs:138
 msgid "Nicht möglich: {0}"
 msgstr "Невозможно: {0}"
 
 # maschinell vorübersetzt
 #. EN: Rename province
-#: game/scripts/GameUi.cs:1174
+#: game/scripts/GameUi.cs:1258
 msgid "Provinz umbenennen"
 msgstr "Переименовать провинцию"
 
 # maschinell vorübersetzt
 #. EN: Generated name
-#: game/scripts/GameUi.cs:1175
+#: game/scripts/GameUi.cs:1259
 msgid "Generierten Namen"
 msgstr "Созданное имя"
 
 # maschinell vorübersetzt
 #. EN: Found a new state
-#: game/scripts/GameUi.cs:1195
+#: game/scripts/GameUi.cs:1279
 msgid "Einen neuen Staat gründen"
 msgstr "Основать новое государство"
 
 # maschinell vorübersetzt
 #. EN: Your settlers reach an unknown world. Give your state and the first settlement a name. The suggestions are generated at random and can be changed freely.
-#: game/scripts/GameUi.cs:1196
+#: game/scripts/GameUi.cs:1280
 msgid "Eure Siedler erreichen eine unbekannte Welt. Gebt eurem Staat und der ersten Siedlung einen Namen. Die Vorschläge sind zufällig erzeugt und frei änderbar."
 msgstr "Ваши поселенцы достигают неизвестного мира. Дайте имя своему государству и первому поселению. Предложения создаются случайно и свободно меняются."
 
 # maschinell vorübersetzt
-#. EN: Choose landing site
-#: game/scripts/GameUi.cs:1202 game/scripts/Main.cs:1406
-msgid "Landeplatz wählen"
-msgstr "Выбрать место высадки"
-
-# maschinell vorübersetzt
 #. EN: State name: 
-#: game/scripts/GameUi.cs:1208 src/Worldfounders.Core/Simulation/GameSession.cs:210 src/Worldfounders.Core/Simulation/GameSession.cs:218
+#: game/scripts/GameUi.cs:1292 src/Worldfounders.Core/Simulation/GameSession.cs:210 src/Worldfounders.Core/Simulation/GameSession.cs:218
 msgid "Staatsname: "
 msgstr "Название государства: "
 
 # maschinell vorübersetzt
 #. EN: Settlement name: 
-#: game/scripts/GameUi.cs:1209 src/Worldfounders.Core/Simulation/GameSession.cs:211 src/Worldfounders.Core/Simulation/GameSession.cs:219 src/Worldfounders.Core/Simulation/GameSession.cs:253
+#: game/scripts/GameUi.cs:1293 src/Worldfounders.Core/Simulation/GameSession.cs:211 src/Worldfounders.Core/Simulation/GameSession.cs:219 src/Worldfounders.Core/Simulation/GameSession.cs:253
 msgid "Siedlungsname: "
 msgstr "Название поселения: "
 
 # maschinell vorübersetzt
 #. EN: Name of the state
-#: game/scripts/GameUi.cs:1214
+#: game/scripts/GameUi.cs:1298
 msgid "Name des Staates"
 msgstr "Название государства"
 
 # maschinell vorübersetzt
 #. EN: Name of the first settlement
-#: game/scripts/GameUi.cs:1216
+#: game/scripts/GameUi.cs:1300
 msgid "Name der ersten Siedlung"
 msgstr "Название первого поселения"
 
 # maschinell vorübersetzt
 #. EN: Without a choice of your own the state gets a default coat of arms generated from its name.
-#: game/scripts/GameUi.cs:1218
+#: game/scripts/GameUi.cs:1302
 msgid "Ohne eigene Wahl erhält der Staat ein Standard-Wappen, das aus dem Namen entsteht."
 msgstr "Если вы ничего не выберете, государство получит стандартный герб, созданный по его названию."
 
 # maschinell vorübersetzt
 #. EN: Design a coat of arms or upload an image …
-#: game/scripts/GameUi.cs:1223
+#: game/scripts/GameUi.cs:1307
 msgid "Wappen gestalten oder Bild hochladen …"
 msgstr "Нарисовать герб или загрузить изображение …"
 
 # maschinell vorübersetzt
 #. EN: Default coat of arms from the name.
-#: game/scripts/GameUi.cs:1229
+#: game/scripts/GameUi.cs:1313
 msgid "Standard-Wappen aus dem Namen."
 msgstr "Стандартный герб по названию."
 
 # maschinell vorübersetzt
 #. EN: Own image as logo.
-#: game/scripts/GameUi.cs:1229
+#: game/scripts/GameUi.cs:1313
 msgid "Eigenes Bild als Logo."
 msgstr "Своё изображение в качестве логотипа."
 
 # maschinell vorübersetzt
 #. EN: Own coat of arms from the editor.
-#: game/scripts/GameUi.cs:1229
+#: game/scripts/GameUi.cs:1313
 msgid "Eigenes Wappen aus dem Editor."
 msgstr "Свой герб из редактора."
 
 # maschinell vorübersetzt
 #. EN: Back to the main menu
-#: game/scripts/GameUi.cs:1243
+#: game/scripts/GameUi.cs:1327
 msgid "Zurück zum Hauptmenü"
 msgstr "В главное меню"
 
 # maschinell vorübersetzt
 #. EN: WORLDFOUNDERS
-#: game/scripts/Hud.cs:51 game/scripts/MainMenu.cs:223 game/scripts/MainMenu.cs:969
+#: game/scripts/Hud.cs:51 game/scripts/MainMenu.cs:223 game/scripts/MainMenu.cs:971
 msgid "WORLDFOUNDERS"
 msgstr "WORLDFOUNDERS"
 
@@ -3894,77 +3972,77 @@ msgstr "Новое случайное зерно"
 
 # maschinell vorübersetzt
 #. EN: Map mode
-#: game/scripts/Hud.cs:83 game/scripts/MainMenu.cs:724
+#: game/scripts/Hud.cs:83 game/scripts/MainMenu.cs:726 game/scripts/MapOverlay.cs:89
 msgid "Kartenmodus"
 msgstr "Режим карты"
 
 # maschinell vorübersetzt
 #. EN: Terrain
-#: game/scripts/Hud.cs:85
+#: game/scripts/Hud.cs:85 game/scripts/MapOverlay.cs:53
 msgid "Gelände"
 msgstr "Рельеф"
 
 # maschinell vorübersetzt
 #. EN: Provinces
-#: game/scripts/Hud.cs:86
+#: game/scripts/Hud.cs:86 game/scripts/MapOverlay.cs:54
 msgid "Provinzen"
 msgstr "Провинции"
 
 # maschinell vorübersetzt
 #. EN: Elevation
-#: game/scripts/Hud.cs:87
+#: game/scripts/Hud.cs:87 game/scripts/MapOverlay.cs:55
 msgid "Höhe"
 msgstr "Высота"
 
 # maschinell vorübersetzt
 #. EN: Temperature
-#: game/scripts/Hud.cs:88
+#: game/scripts/Hud.cs:88 game/scripts/MapOverlay.cs:56
 msgid "Temperatur"
 msgstr "Температура"
 
 # maschinell vorübersetzt
 #. EN: Show borders
-#: game/scripts/Hud.cs:91
+#: game/scripts/Hud.cs:92
 msgid "Grenzen anzeigen"
 msgstr "Показать границы"
 
 # maschinell vorübersetzt
 #. EN: Click: select province · Drag: rotate · Mouse wheel/Q/E: zoom · WASD: rotate · L: sunlight · N: events · F12: screenshot
-#: game/scripts/Hud.cs:114
+#: game/scripts/Hud.cs:115
 msgid "Klick: Provinz wählen · Ziehen: drehen · Mausrad/Q/E: Zoom · WASD: drehen · L: Sonnenlicht · N: Ereignisse · F12: Screenshot"
 msgstr "Щелчок: выбрать провинцию · Перетаскивание: вращать · Колесо мыши/Q/E: масштаб · WASD: вращать · L: солнечный свет · N: события · F12: снимок экрана"
 
 # maschinell vorübersetzt
 #. EN: Seed: 
-#: game/scripts/Hud.cs:128
+#: game/scripts/Hud.cs:132
 msgid "Seed: "
 msgstr "Сид: "
 
 # maschinell vorübersetzt
 #. EN: System {0} · star class {1} · {2} celestial bodies
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:134
+#: game/scripts/Hud.cs:138
 msgid "System {0} · Stern Klasse {1} · {2} Himmelskörper"
 msgstr "Система {0} · класс звезды {1} · небесных тел: {2}"
 
 # maschinell vorübersetzt
 #. EN: Moon · orbit {0:0} planetary radii
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:162
+#: game/scripts/Hud.cs:166
 msgid "Mond · Orbit {0:0} Planetenradien"
 msgstr "Луна · орбита {0:0} радиусов планеты"
 
 # maschinell vorübersetzt
 #. EN: Planet · orbit {0:0.00} AU
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:162
+#: game/scripts/Hud.cs:166
 msgid "Planet · Orbit {0:0.00} AE"
 msgstr "Планета · орбита {0:0.00} а. е."
 
 # maschinell vorübersetzt
 #. EN: {0}\n{1} · {2}\nRadius {3:N0} km · Ø {4:0} °C\nDay {5:0.#} h · orbit {6:N0} days · axial tilt {7:0}°
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:163
+#: game/scripts/Hud.cs:167
 msgid ""
 "{0}\n"
 "{1} · {2}\n"
@@ -3979,7 +4057,7 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: \n{0:N0} cells · {1} land provinces · {2} bodies of water{3}\nGenerated in {4} ms
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:169
+#: game/scripts/Hud.cs:173
 msgid ""
 "\n"
 "{0:N0} Zellen · {1} Landprovinzen · {2} Gewässer{3}\n"
@@ -3991,31 +4069,31 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN: continent
-#: game/scripts/Hud.cs:169 game/scripts/Hud.cs:185
+#: game/scripts/Hud.cs:173 game/scripts/Hud.cs:189
 msgid "Kontinent"
 msgstr "континент"
 
 # maschinell vorübersetzt
 #. EN: continents
-#: game/scripts/Hud.cs:169
+#: game/scripts/Hud.cs:173
 msgid "Kontinente"
 msgstr "континентов"
 
 # maschinell vorübersetzt
 #. EN: island
-#: game/scripts/Hud.cs:169 game/scripts/Hud.cs:185
+#: game/scripts/Hud.cs:173 game/scripts/Hud.cs:189
 msgid "Insel"
 msgstr "остров"
 
 # maschinell vorübersetzt
 #. EN: islands
-#: game/scripts/Hud.cs:169
+#: game/scripts/Hud.cs:173
 msgid "Inseln"
 msgstr "островов"
 
 # maschinell vorübersetzt
 #. EN: \nNo solid surface
-#: game/scripts/Hud.cs:171
+#: game/scripts/Hud.cs:175
 msgid ""
 "\n"
 "Keine feste Oberfläche"
@@ -4026,7 +4104,7 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: \nTerrain: {0}\nArea: {1:N0} km²{2}\nTemperature: {3:0.0} °C\nNeighbours: {4}{5}\nCells: {6} · ID {7}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:187
+#: game/scripts/Hud.cs:191
 msgid ""
 "\n"
 "Gelände: {0}\n"
@@ -4045,7 +4123,7 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: \nDepth: {0:N0} m
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:187
+#: game/scripts/Hud.cs:191
 msgid ""
 "\n"
 "Tiefe: {0:N0} m"
@@ -4056,7 +4134,7 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: \nElevation: {0:N0} m
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:187
+#: game/scripts/Hud.cs:191
 msgid ""
 "\n"
 "Höhe: {0:N0} m"
@@ -4112,6 +4190,44 @@ msgstr "Godot Engine {0} · C# / .NET {1}"
 #: game/scripts/Intro.cs:123
 msgid "Taste oder Klick: überspringen"
 msgstr "Клавиша или щелчок: пропустить"
+
+#: game/scripts/LexiconWindow.cs:71
+msgid "Begriff suchen …"
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Back
+#: game/scripts/LexiconWindow.cs:73 game/scripts/MainMenu.cs:473 game/scripts/MainMenu.cs:514 game/scripts/MainMenu.cs:560 game/scripts/MainMenu.cs:745 game/scripts/MainMenu.cs:835 game/scripts/MainMenu.cs:855 game/scripts/MainMenu.cs:955 game/scripts/MainMenu.cs:1073 game/scripts/MainMenu.cs:1084
+msgid "Zurück"
+msgstr "Назад"
+
+#: game/scripts/LexiconWindow.cs:73
+msgid "Zum vorher gezeigten Begriff"
+msgstr ""
+
+#: game/scripts/LexiconWindow.cs:95
+msgid "F1 öffnet und schließt das Lexikon, Esc schließt. Das Spiel ist pausiert, solange dieses Fenster offen ist."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/LexiconWindow.cs:121
+msgid "{0} Treffer"
+msgid_plural "{0} Treffer"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/LexiconWindow.cs:121
+msgid "{0} Begriff"
+msgid_plural "{0} Begriffe"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: game/scripts/LexiconWindow.cs:212
+msgid "Siehe auch"
+msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Same seed, same world: note it down to start again on this world later.
@@ -4231,6 +4347,10 @@ msgstr "Не удалось создать мир: {0}"
 msgid "Die Welt konnte nicht erzeugt werden: {0}"
 msgstr "Не удалось создать мир: {0}"
 
+#: game/scripts/Main.MapModes.cs:36
+msgid "Dieser Kartenmodus zeigt Daten der Partie und geht erst nach der Landung."
+msgstr ""
+
 #. EN: Connected, waiting for the host's game state …
 #: game/scripts/Main.Multiplayer.cs:50
 msgid "Verbunden, warte auf den Spielstand des Gastgebers …"
@@ -4340,7 +4460,7 @@ msgid "Abweichung vom Gastgeber erkannt, der Spielstand wird neu abgeglichen."
 msgstr ""
 
 #. EN: Multiplayer
-#: game/scripts/Main.Multiplayer.cs:145 game/scripts/MainMenu.cs:244 game/scripts/MainMenu.cs:788
+#: game/scripts/Main.Multiplayer.cs:145 game/scripts/MainMenu.cs:244 game/scripts/MainMenu.cs:790
 msgid "Mehrspieler"
 msgstr ""
 
@@ -4400,7 +4520,7 @@ msgstr ""
 
 # maschinell vorübersetzt
 #. EN:  · Enter: accept suggestion
-#: game/scripts/Main.Multiplayer.cs:219 game/scripts/Main.cs:729
+#: game/scripts/Main.Multiplayer.cs:219 game/scripts/Main.cs:732
 msgid " · Enter: Vorschlag übernehmen"
 msgstr " · Enter: принять предложение"
 
@@ -4478,129 +4598,129 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: Saved as “{0}”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:134 game/scripts/MainMenu.cs:544
+#: game/scripts/Main.cs:136 game/scripts/MainMenu.cs:544
 msgid "Gespeichert als „{0}“."
 msgstr "Сохранено как «{0}»."
 
 # maschinell vorübersetzt
 #. EN: Saved game
-#: game/scripts/Main.cs:136 game/scripts/MainMenu.cs:521 game/scripts/SaveStore.cs:114
+#: game/scripts/Main.cs:138 game/scripts/MainMenu.cs:521 game/scripts/SaveStore.cs:114
 msgid "Spielstand"
 msgstr "Сохранённая игра"
 
 # maschinell vorübersetzt
 #. EN: A new world is being mapped
-#: game/scripts/Main.cs:237 game/scripts/Main.cs:243
+#: game/scripts/Main.cs:241 game/scripts/Main.cs:247
 msgid "Eine neue Welt wird kartiert"
 msgstr "Наносится на карту новый мир"
 
 # maschinell vorübersetzt
 #. EN: System {0} with {1} worlds. Home world {2}: {3} land regions, {4} of them on the coast.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:260
+#: game/scripts/Main.cs:264
 msgid "System {0} mit {1} Welten. Heimatwelt {2}: {3} Landregionen, davon {4} an der Küste."
 msgstr "Система {0}, миров: {1}. Родной мир {2}: сухопутных регионов {3}, из них {4} на побережье."
 
 # maschinell vorübersetzt
 #. EN: Generating {0} …
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:334
+#: game/scripts/Main.cs:338
 msgid "Erzeuge {0} …"
 msgstr "Создание {0} …"
 
 # maschinell vorübersetzt
 #. EN: unknown error
-#: game/scripts/Main.cs:359
+#: game/scripts/Main.cs:363
 msgid "unbekannter Fehler"
 msgstr "неизвестная ошибка"
 
 # maschinell vorübersetzt
 #. EN: Click: select · Drag: rotate · Mouse wheel/Q/E: zoom · Space: pause · +/−: speed · F5/F9: save/load · Print/F10: screenshot
-#: game/scripts/Main.cs:375
+#: game/scripts/Main.cs:379
 msgid "Klick: auswählen · Ziehen: drehen · Mausrad/Q/E: Zoom · Leertaste: Pause · +/−: Tempo · F5/F9: Speichern/Laden · Druck/F10: Bildschirmfoto"
 msgstr "Щелчок: выбрать · Перетаскивание: вращать · Колесо мыши/Q/E: масштаб · Пробел: пауза · +/−: скорость · F5/F9: сохранить/загрузить · Print/F10: снимок экрана"
 
 # maschinell vorübersetzt
 #. EN: Screenshot saved: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:426
+#: game/scripts/Main.cs:430
 msgid "Bildschirmfoto gespeichert: {0}"
 msgstr "Снимок экрана сохранён: {0}"
 
 # maschinell vorübersetzt
 #. EN: Day and night off: light follows the camera
-#: game/scripts/Main.cs:459
+#: game/scripts/Main.cs:463
 msgid "Tag und Nacht aus: Licht folgt der Kamera"
 msgstr "Смена дня и ночи выкл.: свет следует за камерой"
 
 # maschinell vorübersetzt
 #. EN: Day and night on
-#: game/scripts/Main.cs:459
+#: game/scripts/Main.cs:463
 msgid "Tag und Nacht an"
 msgstr "Смена дня и ночи вкл."
 
 # maschinell vorübersetzt
 #. EN: Game loaded.
-#: game/scripts/Main.cs:683
+#: game/scripts/Main.cs:686
 msgid "Spielstand geladen."
 msgstr "Игра загружена."
 
 # maschinell vorübersetzt
 #. EN: Loading failed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:690
+#: game/scripts/Main.cs:693
 msgid "Laden fehlgeschlagen: {0}"
 msgstr "Не удалось загрузить: {0}"
 
 # maschinell vorübersetzt
 #. EN: Choose a coastal province marked in yellow for the landing · Enter: accept suggestion
-#: game/scripts/Main.cs:710
+#: game/scripts/Main.cs:713
 msgid "Wähle eine gelb markierte Küstenprovinz für die Landung · Enter: Vorschlag übernehmen"
 msgstr "Выберите для высадки прибрежную провинцию, отмеченную жёлтым · Enter: принять предложение"
 
 # maschinell vorübersetzt
 #. EN: Saved automatically ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:907
+#: game/scripts/Main.cs:910
 msgid "Automatisch gespeichert ({0})."
 msgstr "Сохранено автоматически ({0})."
 
 # maschinell vorübersetzt
 #. EN: Quicksaved ({0}).
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:918
+#: game/scripts/Main.cs:921
 msgid "Schnell gespeichert ({0})."
 msgstr "Быстрое сохранение ({0})."
 
 # maschinell vorübersetzt
 #. EN: No quicksave available (F5 saves).
-#: game/scripts/Main.cs:928
+#: game/scripts/Main.cs:931
 msgid "Kein Schnellspeicherstand vorhanden (F5 speichert)."
 msgstr "Быстрого сохранения нет (F5 сохраняет)."
 
 # maschinell vorübersetzt
 #. EN: Loading saved game
-#: game/scripts/Main.cs:954 game/scripts/Main.cs:961
+#: game/scripts/Main.cs:957 game/scripts/Main.cs:964
 msgid "Spielstand wird geladen"
 msgstr "Загрузка сохранения"
 
 # maschinell vorübersetzt
 #. EN: Seed: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:982
+#: game/scripts/Main.cs:985
 msgid "Seed: {0}"
 msgstr "Зерно: {0}"
 
 # maschinell vorübersetzt
 #. EN: Phase: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:982
+#: game/scripts/Main.cs:985
 msgid "Phase: {0}"
 msgstr "Этап: {0}"
 
 # maschinell vorübersetzt
 #. EN: Worldfounders closed unexpectedly last time.\nWhat did you do just before?\n\n
-#: game/scripts/Main.cs:1014
+#: game/scripts/Main.cs:1017
 msgid ""
 "Worldfounders wurde beim letzten Mal unerwartet beendet.\n"
 "Was hast du kurz davor gemacht?\n"
@@ -4613,37 +4733,37 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: Ambience {0}: {1} loops, {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:1219
+#: game/scripts/Main.cs:1222
 msgid "Umgebung {0}: {1} Schleifen, {2}"
 msgstr "Окружение {0}: петель {1}, {2}"
 
 # maschinell vorübersetzt
 #. EN: Cape of Arrival
-#: game/scripts/Main.cs:1464
+#: game/scripts/Main.cs:1467
 msgid "Kap der Ankunft"
 msgstr "Мыс Прибытия"
 
 # maschinell vorübersetzt
 #. EN: Autotest: short feedback on an action of your own
-#: game/scripts/Main.cs:1594
+#: game/scripts/Main.cs:1597
 msgid "Autotest: kurze Rückmeldung zu einer eigenen Aktion"
 msgstr "Автотест: короткий отклик на собственное действие"
 
 # maschinell vorübersetzt
 #. EN: Autotest: ore runs short early.
-#: game/scripts/Main.cs:1970
+#: game/scripts/Main.cs:1978
 msgid "Autotest: Erz wird früh knapp."
 msgstr "Автотест: руда рано заканчивается."
 
 # maschinell vorübersetzt
 #. EN: Autotest
-#: game/scripts/Main.cs:1974
+#: game/scripts/Main.cs:1982
 msgid "Autotest"
 msgstr "Автотест"
 
 # maschinell vorübersetzt
 #. EN: Ore runs short early, cloth is missing. 
-#: game/scripts/Main.cs:1985
+#: game/scripts/Main.cs:1993
 msgid "Erz wird früh knapp, Tuch fehlt. "
 msgstr "Руда рано заканчивается, не хватает ткани. "
 
@@ -4717,19 +4837,19 @@ msgstr "Об игре"
 
 # maschinell vorübersetzt
 #. EN: Contributors
-#: game/scripts/MainMenu.cs:252 game/scripts/MainMenu.cs:920
+#: game/scripts/MainMenu.cs:252 game/scripts/MainMenu.cs:922
 msgid "Mitwirkende"
 msgstr "Участники"
 
 # maschinell vorübersetzt
 #. EN: What's new
-#: game/scripts/MainMenu.cs:253 game/scripts/MainMenu.cs:899
+#: game/scripts/MainMenu.cs:253 game/scripts/MainMenu.cs:901
 msgid "Was ist neu"
 msgstr "Что нового"
 
 # maschinell vorübersetzt
 #. EN: Quit
-#: game/scripts/MainMenu.cs:262 game/scripts/MainMenu.cs:868
+#: game/scripts/MainMenu.cs:262 game/scripts/MainMenu.cs:870
 msgid "Beenden"
 msgstr "Выход"
 
@@ -4764,7 +4884,7 @@ msgid "Laden"
 msgstr "Загрузить"
 
 #. EN: Invite players
-#: game/scripts/MainMenu.cs:287 game/scripts/MainMenu.cs:839
+#: game/scripts/MainMenu.cs:287 game/scripts/MainMenu.cs:841
 msgid "Mitspieler einladen"
 msgstr ""
 
@@ -4996,12 +5116,6 @@ msgstr "Начать игру"
 #: game/scripts/MainMenu.cs:459
 msgid "Bitte einen Seed eingeben."
 msgstr "Введите зерно."
-
-# maschinell vorübersetzt
-#. EN: Back
-#: game/scripts/MainMenu.cs:473 game/scripts/MainMenu.cs:514 game/scripts/MainMenu.cs:560 game/scripts/MainMenu.cs:743 game/scripts/MainMenu.cs:833 game/scripts/MainMenu.cs:853 game/scripts/MainMenu.cs:953 game/scripts/MainMenu.cs:1071 game/scripts/MainMenu.cs:1082
-msgid "Zurück"
-msgstr "Назад"
 
 # maschinell vorübersetzt
 #. EN: No saved games yet. In the game you save via the menu (Esc) or with F5.
@@ -5304,646 +5418,745 @@ msgstr "Заставка при запуске"
 msgid "Rückblick alle zehn Jahre"
 msgstr ""
 
+#: game/scripts/MainMenu.cs:700
+msgid "Ratgeber für den Einstieg"
+msgstr ""
+
 # maschinell vorübersetzt
 #. EN: Automatic ({0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:702
+#: game/scripts/MainMenu.cs:703
 msgid "Automatisch ({0})"
 msgstr "Автоматически ({0})"
 
 # maschinell vorübersetzt
 #. EN: Community translations are made by players and may be incomplete. Join in: github.com/robka87owl/worldfounders-translations
-#: game/scripts/MainMenu.cs:708
+#: game/scripts/MainMenu.cs:709
 msgid "Community-Übersetzungen werden von Spielerinnen und Spielern erstellt und können unvollständig sein. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr "Переводы сообщества делают игроки, они могут быть неполными. Присоединяйтесь: github.com/robka87owl/worldfounders-translations"
 
 # maschinell vorübersetzt
 #. EN: Language
-#: game/scripts/MainMenu.cs:709 game/scripts/MainMenu.cs:997
+#: game/scripts/MainMenu.cs:710 game/scripts/MainMenu.cs:999
 msgid "Sprache"
 msgstr "Язык"
 
 # maschinell vorübersetzt
 #. EN: Controls
-#: game/scripts/MainMenu.cs:712
+#: game/scripts/MainMenu.cs:713
 msgid "Steuerung"
 msgstr "Управление"
 
 # maschinell vorübersetzt
 #. EN: Left click
-#: game/scripts/MainMenu.cs:715
+#: game/scripts/MainMenu.cs:716
 msgid "Linksklick"
 msgstr "Левый щелчок"
 
 # maschinell vorübersetzt
 #. EN: Select region, settlement or unit
-#: game/scripts/MainMenu.cs:715
+#: game/scripts/MainMenu.cs:716
 msgid "Region, Siedlung oder Einheit auswählen"
 msgstr "Выбрать регион, поселение или отряд"
 
 # maschinell vorübersetzt
 #. EN: Right click
-#: game/scripts/MainMenu.cs:716
+#: game/scripts/MainMenu.cs:717
 msgid "Rechtsklick"
 msgstr "Правый щелчок"
 
 # maschinell vorübersetzt
 #. EN: Move selected unit
-#: game/scripts/MainMenu.cs:716
+#: game/scripts/MainMenu.cs:717
 msgid "Ausgewählte Einheit bewegen"
 msgstr "Переместить выбранный отряд"
 
 # maschinell vorübersetzt
 #. EN: Drag / WASD / arrow keys
-#: game/scripts/MainMenu.cs:717
+#: game/scripts/MainMenu.cs:718
 msgid "Ziehen / WASD / Pfeiltasten"
 msgstr "Перетаскивание / WASD / стрелки"
 
 # maschinell vorübersetzt
 #. EN: Rotate globe
-#: game/scripts/MainMenu.cs:717
+#: game/scripts/MainMenu.cs:718
 msgid "Globus drehen"
 msgstr "Вращать глобус"
 
 # maschinell vorübersetzt
 #. EN: Zoom
-#: game/scripts/MainMenu.cs:718
+#: game/scripts/MainMenu.cs:719
 msgid "Zoomen"
 msgstr "Масштаб"
 
 # maschinell vorübersetzt
 #. EN: Double click
-#: game/scripts/MainMenu.cs:719
+#: game/scripts/MainMenu.cs:720
 msgid "Doppelklick"
 msgstr "Двойной щелчок"
 
 # maschinell vorübersetzt
 #. EN: Centre on region
-#: game/scripts/MainMenu.cs:719
+#: game/scripts/MainMenu.cs:720
 msgid "Auf Region zentrieren"
 msgstr "Центрировать на регионе"
 
 # maschinell vorübersetzt
 #. EN: Space
-#: game/scripts/MainMenu.cs:720
+#: game/scripts/MainMenu.cs:721
 msgid "Leertaste"
 msgstr "Пробел"
 
 # maschinell vorübersetzt
 #. EN: Pause / resume
-#: game/scripts/MainMenu.cs:720
+#: game/scripts/MainMenu.cs:721
 msgid "Pause / weiter"
 msgstr "Пауза / продолжить"
 
 # maschinell vorübersetzt
 #. EN: + / − (also numpad)
-#: game/scripts/MainMenu.cs:721
+#: game/scripts/MainMenu.cs:722
 msgid "+ / − (auch Ziffernblock)"
 msgstr "+ / − (также на цифровом блоке)"
 
 # maschinell vorübersetzt
 #. EN: Game speed faster / slower
-#: game/scripts/MainMenu.cs:721
+#: game/scripts/MainMenu.cs:722
 msgid "Spielgeschwindigkeit schneller / langsamer"
 msgstr "Скорость игры быстрее / медленнее"
 
 # maschinell vorübersetzt
 #. EN: Esc
-#: game/scripts/MainMenu.cs:722
+#: game/scripts/MainMenu.cs:723
 msgid "Esc"
 msgstr "Esc"
 
 # maschinell vorübersetzt
 #. EN: Clear selection, then game menu
-#: game/scripts/MainMenu.cs:722
+#: game/scripts/MainMenu.cs:723
 msgid "Auswahl aufheben, dann Spielmenü"
 msgstr "Снять выбор, затем меню игры"
 
+#: game/scripts/MainMenu.cs:724
+msgid "Lexikon aller Spielbegriffe"
+msgstr ""
+
 # maschinell vorübersetzt
 #. EN: Quicksave / quickload
-#: game/scripts/MainMenu.cs:723
+#: game/scripts/MainMenu.cs:725
 msgid "Schnellspeichern / Schnellladen"
 msgstr "Быстрое сохранение / загрузка"
 
 # maschinell vorübersetzt
 #. EN: Day and night on/off (off: light follows the camera)
-#: game/scripts/MainMenu.cs:725
+#: game/scripts/MainMenu.cs:727
 msgid "Tag und Nacht an/aus (aus: Licht folgt der Kamera)"
 msgstr "Смена дня и ночи вкл./выкл. (выкл.: свет следует за камерой)"
 
 # maschinell vorübersetzt
 #. EN: Screenshot (folder “screenshots” in the game data)
-#: game/scripts/MainMenu.cs:726
+#: game/scripts/MainMenu.cs:728
 msgid "Bildschirmfoto (Ordner „screenshots“ in den Spieldaten)"
 msgstr "Снимок экрана (папка «screenshots» в данных игры)"
 
 # maschinell vorübersetzt
 #. EN: Discard changes
-#: game/scripts/MainMenu.cs:743
+#: game/scripts/MainMenu.cs:745
 msgid "Änderungen verwerfen"
 msgstr "Отменить изменения"
 
 # maschinell vorübersetzt
 #. EN: Reset all settings
-#: game/scripts/MainMenu.cs:744
+#: game/scripts/MainMenu.cs:746
 msgid "Alle Einstellungen zurücksetzen"
 msgstr "Сбросить все настройки"
 
 #. EN: Play a game together, without a server: one player hosts, the others connect to that computer. Everyone leads their own state, the NPC states stay in the game. The host sets the speed.
-#: game/scripts/MainMenu.cs:789
+#: game/scripts/MainMenu.cs:791
 msgid "Spielt eine Partie gemeinsam, ohne Server: Einer ist Gastgeber, die anderen verbinden sich mit seinem Rechner. Jeder führt seinen eigenen Staat, die NPC-Staaten bleiben dabei. Das Tempo bestimmt der Gastgeber."
 msgstr ""
 
 #. EN: Your player name
-#: game/scripts/MainMenu.cs:792 game/scripts/MainMenu.cs:843
+#: game/scripts/MainMenu.cs:794 game/scripts/MainMenu.cs:845
 msgid "Dein Spielername"
 msgstr ""
 
 #. EN: Join a game
-#: game/scripts/MainMenu.cs:797
+#: game/scripts/MainMenu.cs:799
 msgid "Einer Partie beitreten"
 msgstr ""
 
 #. EN: Host address: computer name or IP, optionally with port (default 24650).
-#: game/scripts/MainMenu.cs:798
+#: game/scripts/MainMenu.cs:800
 msgid "Adresse des Gastgebers: Rechnername oder IP, optional mit Port (Vorgabe 24650)."
 msgstr ""
 
 #. EN: Please enter the host's address.
-#: game/scripts/MainMenu.cs:804
+#: game/scripts/MainMenu.cs:806
 msgid "Bitte die Adresse des Gastgebers eingeben."
 msgstr ""
 
 #. EN: Password
-#: game/scripts/MainMenu.cs:814
+#: game/scripts/MainMenu.cs:816
 msgid "Kennwort"
 msgstr ""
 
 #. EN: Connect
-#: game/scripts/MainMenu.cs:814
+#: game/scripts/MainMenu.cs:816
 msgid "Verbinden"
 msgstr ""
 
 #. EN: Be the host
-#: game/scripts/MainMenu.cs:817
+#: game/scripts/MainMenu.cs:819
 msgid "Gastgeber sein"
 msgstr ""
 
 #. EN: Start a new game or load a saved one. It is opened for other players once it starts. You can open a running game at any time in the game menu (Esc) via “Invite players”.
-#: game/scripts/MainMenu.cs:818
+#: game/scripts/MainMenu.cs:820
 msgid "Starte eine neue Partie oder lade eine gespeicherte. Sie wird nach dem Start für Mitspieler geöffnet. Eine laufende Partie öffnest du jederzeit im Spielmenü (Esc) über „Mitspieler einladen“."
 msgstr ""
 
 #. EN: Password for players
-#: game/scripts/MainMenu.cs:821 game/scripts/MainMenu.cs:848
+#: game/scripts/MainMenu.cs:823 game/scripts/MainMenu.cs:850
 msgid "Kennwort für Mitspieler"
 msgstr ""
 
 #. EN: Host a new game
-#: game/scripts/MainMenu.cs:830
+#: game/scripts/MainMenu.cs:832
 msgid "Neue Partie hosten"
 msgstr ""
 
 #. EN: Host a saved game
-#: game/scripts/MainMenu.cs:830
+#: game/scripts/MainMenu.cs:832
 msgid "Gespeicherte Partie hosten"
 msgstr ""
 
 #. EN: Opens this game for up to seven other players. Whoever joins lands with their own state on a free coast or takes over a state without a player. While someone is choosing a landing site, the game waits.
-#: game/scripts/MainMenu.cs:840
+#: game/scripts/MainMenu.cs:842
 msgid "Öffnet diese Partie für bis zu sieben Mitspieler. Wer beitritt, landet mit einem eigenen Staat an einer freien Küste oder übernimmt einen Staat ohne Spieler. Solange jemand seinen Landeplatz wählt, wartet die Partie."
 msgstr ""
 
 #. EN: Port (UDP)
-#: game/scripts/MainMenu.cs:846
+#: game/scripts/MainMenu.cs:848
 msgid "Port (UDP)"
 msgstr ""
 
 #. EN: Pass the address and password on to your fellow players. Without a password, anyone who knows the address can join.
-#: game/scripts/MainMenu.cs:849
+#: game/scripts/MainMenu.cs:851
 msgid "Gib Adresse und Kennwort an deine Mitspieler weiter. Ohne Kennwort kann jeder beitreten, der die Adresse kennt."
 msgstr ""
 
 #. EN: Open game
-#: game/scripts/MainMenu.cs:853
+#: game/scripts/MainMenu.cs:855
 msgid "Partie öffnen"
 msgstr ""
 
 #. EN: End multiplayer?
-#: game/scripts/MainMenu.cs:866
+#: game/scripts/MainMenu.cs:868
 msgid "Mehrspieler beenden?"
 msgstr ""
 
 #. EN: The connection will be closed. You continue the game on your own; the other players' states remain without a player.
-#: game/scripts/MainMenu.cs:867
+#: game/scripts/MainMenu.cs:869
 msgid "Die Verbindung wird getrennt. Du spielst die Partie allein weiter; die Staaten der anderen bleiben ohne Spieler bestehen."
 msgstr ""
 
 #. EN: Player name: 
-#: game/scripts/MainMenu.cs:879
+#: game/scripts/MainMenu.cs:881
 msgid "Spielername: "
 msgstr ""
 
 #. EN: No network address found.
-#: game/scripts/MainMenu.cs:892
+#: game/scripts/MainMenu.cs:894
 msgid "Keine Netzwerkadresse gefunden."
 msgstr ""
 
 #. EN: Your addresses on the local network: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:892
+#: game/scripts/MainMenu.cs:894
 msgid "Deine Adressen im lokalen Netz: {0}"
 msgstr ""
 
 #. EN: On the same network (LAN) this address is enough. Over the internet the host needs port forwarding (UDP) in the router, or you all use a virtual LAN program. Windows Firewall asks the first time the game is opened.
-#: game/scripts/MainMenu.cs:893
+#: game/scripts/MainMenu.cs:895
 msgid "Im selben Netz (LAN) reicht diese Adresse. Über das Internet braucht der Gastgeber eine Portweiterleitung (UDP) im Router oder ihr nutzt gemeinsam ein virtuelles LAN-Programm. Die Windows-Firewall fragt beim ersten Öffnen nach."
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: {0} · last implemented
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:900
+#: game/scripts/MainMenu.cs:902
 msgid "{0} · zuletzt umgesetzt"
 msgstr "{0} · последние изменения"
 
 # maschinell vorübersetzt
 #. EN: No entries yet. Testing with us? Send your GitHub name to ptest@robkas-playable.com and you will appear here.
-#: game/scripts/MainMenu.cs:930
+#: game/scripts/MainMenu.cs:932
 msgid "Noch keine Einträge. Du testest mit? Schick deinen GitHub-Namen an ptest@robkas-playable.com, dann erscheinst du hier."
 msgstr "Пока записей нет. Тестируете с нами? Пришлите своё имя на GitHub на ptest@robkas-playable.com, и вы появитесь здесь."
 
 # maschinell vorübersetzt
 #. EN: Join as a tester: ptest@robkas-playable.com · Content creators: pcontent@robkas-playable.com
-#: game/scripts/MainMenu.cs:952
+#: game/scripts/MainMenu.cs:954
 msgid "Mitmachen als Tester: ptest@robkas-playable.com · Content Creator: pcontent@robkas-playable.com"
 msgstr "Стать тестером: ptest@robkas-playable.com · Авторам контента: pcontent@robkas-playable.com"
 
 # maschinell vorübersetzt
 #. EN: About Worldfounders
-#: game/scripts/MainMenu.cs:961
+#: game/scripts/MainMenu.cs:963
 msgid "Über Worldfounders"
 msgstr "Об игре Worldfounders"
 
 # maschinell vorübersetzt
 #. EN: {0} · Prototype 5 “Population and health”
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:970
+#: game/scripts/MainMenu.cs:972
 msgid "{0} · Prototyp 5 „Bevölkerung und Gesundheit“"
 msgstr "{0} · Прототип 5 «Население и здоровье»"
 
 # maschinell vorübersetzt
 #. EN: Working title · © 2026 Robkas Playable Studio
-#: game/scripts/MainMenu.cs:971
+#: game/scripts/MainMenu.cs:973
 msgid "Arbeitstitel · © 2026 Robkas Playable Studio"
 msgstr "Рабочее название · © 2026 Robkas Playable Studio"
 
 # maschinell vorübersetzt
 #. EN: The game
-#: game/scripts/MainMenu.cs:977
+#: game/scripts/MainMenu.cs:979
 msgid "Das Spiel"
 msgstr "Игра"
 
 # maschinell vorübersetzt
 #. EN: Worldfounders is a building and nation simulation on a 3D globe. From the year 1650 your pioneers land on an unknown, uninhabited world with nothing but what their ships carry. You explore the land, settle region after region, grow settlements into cities and shape the colony into a state of your own, through the epochs up to the early space age.
-#: game/scripts/MainMenu.cs:979
+#: game/scripts/MainMenu.cs:981
 msgid "Worldfounders ist eine Aufbau- und Staatensimulation auf einem 3D-Globus. Ab dem Jahr 1650 landen eure Pioniere auf einer unbekannten, unbewohnten Welt, nur mit dem, was ihre Schiffe tragen. Ihr erkundet das Land, besiedelt Region um Region, baut Siedlungen zu Städten aus und formt aus der Kolonie einen eigenen Staat, über die Epochen hinweg bis ins frühe Raumzeitalter."
 msgstr "Worldfounders — градостроительный симулятор и симулятор государства на 3D-глобусе. С 1650 года ваши первопроходцы высаживаются в неизвестном необитаемом мире лишь с тем, что везут их корабли. Вы исследуете землю, заселяете регион за регионом, превращаете поселения в города и создаёте из колонии собственное государство, проходя эпохи вплоть до раннего космического века."
 
 #. EN: This prototype contains: world and star system generator, founding a state with its own name and coat of arms, landing, automatic exploration, settlers who settle on their own, population with an age pyramid, births and deaths, health care and epidemics, agriculture, raw materials with hidden deposits and workshops as a production chain, settlement development with a governor, research with {0} discoveries in three epochs, weather and disasters, national economy with budget and key figures, population groups with demands and unrest, laws, constitutions and elections, member states, confederations, NPC settler states with diplomacy, treaties and trade with freight and tariffs, armies, wars and peace treaties, score and victory conditions, settlement levels as well as saved games and settings.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:983
+#: game/scripts/MainMenu.cs:985
 msgid "Dieser Prototyp enthält: Welt- und Sternsystem-Generator, Staatsgründung mit eigenem Namen und Wappen, Landung, automatische Erkundung, selbstständige Besiedlung durch die Siedler, Bevölkerung mit Alterspyramide, Geburten und Sterbefällen, Gesundheitswesen und Seuchen, Landwirtschaft, Rohstoffe mit verborgenen Lagerstätten und Werkstätten als Güterkette, Ausbau der Siedlungen mit Statthalter, Forschung mit {0} Erkenntnissen in drei Epochen, Wetter und Katastrophen, Volkswirtschaft mit Haushalt und Kennzahlen, Bevölkerungsgruppen mit Forderungen und Unruhen, Gesetze, Verfassungen und Wahlen, Gliedstaaten, Staatenbünde, NPC-Siedlerstaaten mit Diplomatie, Verträgen und Handel mit Fracht und Zöllen, Heere, Kriege und Friedensschlüsse, Punktestand und Siegbedingungen, Siedlungsstufen sowie Spielstände und Einstellungen."
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: Development
-#: game/scripts/MainMenu.cs:986
+#: game/scripts/MainMenu.cs:988
 msgid "Entwicklung"
 msgstr "Разработка"
 
 # maschinell vorübersetzt
 #. EN: Studio
-#: game/scripts/MainMenu.cs:987
+#: game/scripts/MainMenu.cs:989
 msgid "Studio"
 msgstr "Студия"
 
 # maschinell vorübersetzt
 #. EN: Robkas Playable Studio
-#: game/scripts/MainMenu.cs:987
+#: game/scripts/MainMenu.cs:989
 msgid "Robkas Playable Studio"
 msgstr "Robkas Playable Studio"
 
 # maschinell vorübersetzt
 #. EN: Engine
-#: game/scripts/MainMenu.cs:988 game/scripts/MainMenu.cs:996
+#: game/scripts/MainMenu.cs:990 game/scripts/MainMenu.cs:998
 msgid "Engine"
 msgstr "Движок"
 
 # maschinell vorübersetzt
 #. EN: Godot Engine {0} (.NET version)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:988
+#: game/scripts/MainMenu.cs:990
 msgid "Godot Engine {0} (.NET-Version)"
 msgstr "Godot Engine {0} (версия .NET)"
 
 # maschinell vorübersetzt
 #. EN: Programming language
-#: game/scripts/MainMenu.cs:989
+#: game/scripts/MainMenu.cs:991
 msgid "Programmiersprache"
 msgstr "Язык программирования"
 
 # maschinell vorübersetzt
 #. EN: C# on .NET {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:989
+#: game/scripts/MainMenu.cs:991
 msgid "C# auf .NET {0}"
 msgstr "C# на .NET {0}"
 
 # maschinell vorübersetzt
 #. EN: Renderer
-#: game/scripts/MainMenu.cs:990
+#: game/scripts/MainMenu.cs:992
 msgid "Renderer"
 msgstr "Рендерер"
 
 # maschinell vorübersetzt
 #. EN: System
-#: game/scripts/MainMenu.cs:991
+#: game/scripts/MainMenu.cs:993
 msgid "System"
 msgstr "Система"
 
 # maschinell vorübersetzt
 #. EN: Technologies used
-#: game/scripts/MainMenu.cs:993
+#: game/scripts/MainMenu.cs:995
 msgid "Eingesetzte Technologien"
 msgstr "Используемые технологии"
 
 # maschinell vorübersetzt
 #. EN: Godot 4.8 (MIT licence)
-#: game/scripts/MainMenu.cs:996
+#: game/scripts/MainMenu.cs:998
 msgid "Godot 4.8 (MIT-Lizenz)"
 msgstr "Godot 4.8 (лицензия MIT)"
 
 # maschinell vorübersetzt
 #. EN: C# on .NET 10
-#: game/scripts/MainMenu.cs:997
+#: game/scripts/MainMenu.cs:999
 msgid "C# auf .NET 10"
 msgstr "C# на .NET 10"
 
 # maschinell vorübersetzt
 #. EN: Platforms
-#: game/scripts/MainMenu.cs:998
+#: game/scripts/MainMenu.cs:1000
 msgid "Plattformen"
 msgstr "Платформы"
 
 # maschinell vorübersetzt
 #. EN: Windows and Linux, 64-bit (Steam planned)
-#: game/scripts/MainMenu.cs:998
+#: game/scripts/MainMenu.cs:1000
 msgid "Windows und Linux, 64 Bit (Steam geplant)"
 msgstr "Windows и Linux, 64 бит (планируется Steam)"
 
 # maschinell vorübersetzt
 #. EN: Simulation
-#: game/scripts/MainMenu.cs:999
+#: game/scripts/MainMenu.cs:1001
 msgid "Simulation"
 msgstr "Симуляция"
 
 # maschinell vorübersetzt
 #. EN: own simulation library with automated tests
-#: game/scripts/MainMenu.cs:999
+#: game/scripts/MainMenu.cs:1001
 msgid "eigene Simulationsbibliothek mit automatischen Tests"
 msgstr "собственная библиотека симуляции с автотестами"
 
 # maschinell vorübersetzt
 #. EN: Forward+ (Vulkan / Direct3D 12) with custom shaders
-#: game/scripts/MainMenu.cs:1000
+#: game/scripts/MainMenu.cs:1002
 msgid "Forward+ (Vulkan / Direct3D 12) mit eigenen Shadern"
 msgstr "Forward+ (Vulkan / Direct3D 12) с собственными шейдерами"
 
 # maschinell vorübersetzt
 #. EN: Music and sound
-#: game/scripts/MainMenu.cs:1001 game/scripts/MainMenu.cs:1036
+#: game/scripts/MainMenu.cs:1003 game/scripts/MainMenu.cs:1038
 msgid "Musik und Klänge"
 msgstr "Музыка и звуки"
 
 # maschinell vorübersetzt
 #. EN: Kowalski Special · www.kowalski-special.com, synthesised
-#: game/scripts/MainMenu.cs:1001
+#: game/scripts/MainMenu.cs:1003
 msgid "Kowalski Special · www.kowalski-special.com, synthetisch erzeugt"
 msgstr "Kowalski Special · www.kowalski-special.com, синтезировано"
 
 # maschinell vorübersetzt
 #. EN: Privacy
-#: game/scripts/MainMenu.cs:1002 game/scripts/MainMenu.cs:1049
+#: game/scripts/MainMenu.cs:1004 game/scripts/MainMenu.cs:1051
 msgid "Datenschutz"
 msgstr "Конфиденциальность"
 
 # maschinell vorübersetzt
 #. EN: no tracking; the anonymous player count is voluntary
-#: game/scripts/MainMenu.cs:1002
+#: game/scripts/MainMenu.cs:1004
 msgid "kein Tracking; die anonyme Spielerzählung ist freiwillig"
 msgstr "без отслеживания; анонимный подсчёт игроков добровольный"
 
 # maschinell vorübersetzt
 #. EN: System requirements
-#: game/scripts/MainMenu.cs:1006
+#: game/scripts/MainMenu.cs:1008
 msgid "Systemanforderungen"
 msgstr "Системные требования"
 
 # maschinell vorübersetzt
 #. EN: Minimum
-#: game/scripts/MainMenu.cs:1007
+#: game/scripts/MainMenu.cs:1009
 msgid "Minimum"
 msgstr "Минимальные"
 
 # maschinell vorübersetzt
 #. EN: Windows 10 64-bit or Linux (e.g. Ubuntu 22.04) · dual-core processor from about 2 GHz · 4 GB RAM · graphics with Vulkan 1.0 or DirectX 12 (e.g. Intel UHD 620) · 500 MB storage · 1280×720
-#: game/scripts/MainMenu.cs:1007
+#: game/scripts/MainMenu.cs:1009
 msgid "Windows 10 64 Bit oder Linux (z. B. Ubuntu 22.04) · Zweikern-Prozessor ab etwa 2 GHz · 4 GB RAM · Grafik mit Vulkan 1.0 oder DirectX 12 (z. B. Intel UHD 620) · 500 MB Speicher · 1280×720"
 msgstr "Windows 10 64 бит или Linux (напр. Ubuntu 22.04) · двухъядерный процессор от ок. 2 ГГц · 4 ГБ ОЗУ · графика с Vulkan 1.0 или DirectX 12 (напр. Intel UHD 620) · 500 МБ на диске · 1280×720"
 
 # maschinell vorübersetzt
 #. EN: Recommended
-#: game/scripts/MainMenu.cs:1009
+#: game/scripts/MainMenu.cs:1011
 msgid "Empfohlen"
 msgstr "Рекомендуемые"
 
 # maschinell vorübersetzt
 #. EN: Windows 11 64-bit or current Linux · quad-core processor from about 3 GHz · 8 GB RAM · graphics card with 2 GB (e.g. GTX 1050 or RX 560) · 1 GB storage · 1920×1080
-#: game/scripts/MainMenu.cs:1009
+#: game/scripts/MainMenu.cs:1011
 msgid "Windows 11 64 Bit oder aktuelles Linux · Vierkern-Prozessor ab etwa 3 GHz · 8 GB RAM · Grafikkarte mit 2 GB (z. B. GTX 1050 oder RX 560) · 1 GB Speicher · 1920×1080"
 msgstr "Windows 11 64 бит или актуальный Linux · четырёхъядерный процессор от ок. 3 ГГц · 8 ГБ ОЗУ · видеокарта с 2 ГБ (напр. GTX 1050 или RX 560) · 1 ГБ на диске · 1920×1080"
 
 # maschinell vorübersetzt
 #. EN: Internet
-#: game/scripts/MainMenu.cs:1011
+#: game/scripts/MainMenu.cs:1013
 msgid "Internet"
 msgstr "Интернет"
 
 # maschinell vorübersetzt
 #. EN: not required (only for the update check and feedback)
-#: game/scripts/MainMenu.cs:1011
+#: game/scripts/MainMenu.cs:1013
 msgid "nicht nötig (nur für Update-Prüfung und Feedback)"
 msgstr "не нужен (только для проверки обновлений и отзывов)"
 
 # maschinell vorübersetzt
 #. EN: Updates and feedback
-#: game/scripts/MainMenu.cs:1013
+#: game/scripts/MainMenu.cs:1015
 msgid "Updates und Feedback"
 msgstr "Обновления и отзывы"
 
 # maschinell vorübersetzt
 #. EN: Not checked yet.
-#: game/scripts/MainMenu.cs:1014
+#: game/scripts/MainMenu.cs:1016
 msgid "Noch nicht geprüft."
 msgstr "Ещё не проверено."
 
 # maschinell vorübersetzt
 #. EN: No update source configured.
-#: game/scripts/MainMenu.cs:1014 game/scripts/TesterServices.cs:202
+#: game/scripts/MainMenu.cs:1016 game/scripts/TesterServices.cs:202
 msgid "Keine Update-Quelle eingestellt."
 msgstr "Источник обновлений не настроен."
 
 # maschinell vorübersetzt
 #. EN: Check for updates
-#: game/scripts/MainMenu.cs:1017
+#: game/scripts/MainMenu.cs:1019
 msgid "Nach Updates suchen"
 msgstr "Проверить обновления"
 
 # maschinell vorübersetzt
 #. EN: Give feedback
-#: game/scripts/MainMenu.cs:1018
+#: game/scripts/MainMenu.cs:1020
 msgid "Feedback geben"
 msgstr "Оставить отзыв"
 
 # maschinell vorübersetzt
 #. EN: Open feedback folder
-#: game/scripts/MainMenu.cs:1019
+#: game/scripts/MainMenu.cs:1021
 msgid "Feedback-Ordner öffnen"
 msgstr "Открыть папку отзывов"
 
 # maschinell vorübersetzt
 #. EN: Open logs
-#: game/scripts/MainMenu.cs:1020
+#: game/scripts/MainMenu.cs:1022
 msgid "Protokolle öffnen"
 msgstr "Открыть журналы"
 
 # maschinell vorübersetzt
 #. EN: Check for updates automatically at startup (asks GitHub, which transmits your IP address)
-#: game/scripts/MainMenu.cs:1024
+#: game/scripts/MainMenu.cs:1026
 msgid "Beim Start automatisch nach Updates suchen (fragt GitHub, dabei wird deine IP-Adresse übertragen)"
 msgstr "Автоматически проверять обновления при запуске (запрос к GitHub, при этом передаётся ваш IP-адрес)"
 
 # maschinell vorübersetzt
 #. EN: Count me anonymously as an active player (at most one report a day, no identifier)
-#: game/scripts/MainMenu.cs:1031
+#: game/scripts/MainMenu.cs:1033
 msgid "Anonym als aktiver Spieler mitzählen (höchstens eine Meldung am Tag, ohne Kennung)"
 msgstr "Анонимно учитывать меня как активного игрока (не чаще раза в день, без идентификатора)"
 
 # maschinell vorübersetzt
 #. EN: {0}, “Kartenzimmer” (loading screen) and all sounds and ambience: Kowalski Special · www.kowalski-special.com. Everything was composed specially for Worldfounders and is fully synthesised, without samples or third-party recordings. © 2026 Kowalski Special.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:1038
+#: game/scripts/MainMenu.cs:1040
 msgid "{0}, „Kartenzimmer“ (Ladebildschirm) sowie alle Klänge und Umgebungsgeräusche: Kowalski Special · www.kowalski-special.com. Alles ist eigens für Worldfounders komponiert und vollständig synthetisch erzeugt, ohne Samples oder fremde Aufnahmen. © 2026 Kowalski Special."
 msgstr "{0}, «Kartenzimmer» (экран загрузки), а также все звуки и фоновые шумы: Kowalski Special · www.kowalski-special.com. Всё написано специально для Worldfounders и полностью синтезировано, без сэмплов и чужих записей. © 2026 Kowalski Special."
 
 # maschinell vorübersetzt
 #. EN: Note on development
-#: game/scripts/MainMenu.cs:1040
+#: game/scripts/MainMenu.cs:1042
 msgid "Hinweis zur Entwicklung"
 msgstr "Примечание о разработке"
 
 # maschinell vorübersetzt
 #. EN: AI-assisted tools are used in the development of Worldfounders.
-#: game/scripts/MainMenu.cs:1041
+#: game/scripts/MainMenu.cs:1043
 msgid "Bei der Entwicklung von Worldfounders kommen KI-gestützte Werkzeuge zum Einsatz."
 msgstr "При разработке Worldfounders используются инструменты на основе ИИ."
 
 # maschinell vorübersetzt
 #. EN: AI-assisted tools are used in the development of Worldfounders.
-#: game/scripts/MainMenu.cs:1042
+#: game/scripts/MainMenu.cs:1044
 msgid "AI-assisted tools are used in the development of Worldfounders."
 msgstr "AI-assisted tools are used in the development of Worldfounders."
 
 # maschinell vorübersetzt
 #. EN: Legal
-#: game/scripts/MainMenu.cs:1044
+#: game/scripts/MainMenu.cs:1046
 msgid "Rechtliches"
 msgstr "Правовая информация"
 
 # maschinell vorübersetzt
 #. EN: Terms of use version {0}{1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:1045
+#: game/scripts/MainMenu.cs:1047
 msgid "Nutzungsbedingungen Fassung {0}{1}"
 msgstr "Условия использования, редакция {0}{1}"
 
 # maschinell vorübersetzt
 #. EN: , accepted (version {0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:1045
+#: game/scripts/MainMenu.cs:1047
 msgid ", zugestimmt (Fassung {0})"
 msgstr ", приняты (редакция {0})"
 
 # maschinell vorübersetzt
 #. EN: Terms of use
-#: game/scripts/MainMenu.cs:1047 game/scripts/MainMenu.cs:1079 game/scripts/Terms.cs:97
+#: game/scripts/MainMenu.cs:1049 game/scripts/MainMenu.cs:1081 game/scripts/Terms.cs:97
 msgid "Nutzungsbedingungen"
 msgstr "Условия использования"
 
 # maschinell vorübersetzt
 #. EN: Creator guidelines
-#: game/scripts/MainMenu.cs:1048
+#: game/scripts/MainMenu.cs:1050
 msgid "Creator-Richtlinie"
 msgstr "Правила для авторов"
 
 # maschinell vorübersetzt
 #. EN: Security
-#: game/scripts/MainMenu.cs:1050
+#: game/scripts/MainMenu.cs:1052
 msgid "Sicherheit"
 msgstr "Безопасность"
 
 # maschinell vorübersetzt
 #. EN: Licences
-#: game/scripts/MainMenu.cs:1052
+#: game/scripts/MainMenu.cs:1054
 msgid "Lizenzen"
 msgstr "Лицензии"
 
 # maschinell vorübersetzt
 #. EN: This game uses the Godot Engine, available under the MIT licence. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot logo by Andrea Calabró, licensed under CC BY 4.0.
-#: game/scripts/MainMenu.cs:1053
+#: game/scripts/MainMenu.cs:1055
 msgid "Dieses Spiel verwendet die Godot Engine, verfügbar unter der MIT-Lizenz. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot-Logo von Andrea Calabró, lizenziert unter CC BY 4.0."
 msgstr "Эта игра использует Godot Engine, доступный по лицензии MIT. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Логотип Godot — Andrea Calabró, лицензия CC BY 4.0."
 
 # maschinell vorübersetzt
 #. EN: Fonts for Chinese, Japanese and Korean: Noto Sans CJK by Adobe and Google, licensed under the SIL Open Font License 1.1.
-#: game/scripts/MainMenu.cs:1056
+#: game/scripts/MainMenu.cs:1058
 msgid "Schriften für Chinesisch, Japanisch und Koreanisch: Noto Sans CJK von Adobe und Google, lizenziert unter der SIL Open Font License 1.1."
 msgstr "Шрифты для китайского, японского и корейского: Noto Sans CJK от Adobe и Google, лицензия SIL Open Font License 1.1."
 
 # maschinell vorübersetzt
 #. EN: Translations: Robkas Playable Studio and the community. Join in: github.com/robka87owl/worldfounders-translations
-#: game/scripts/MainMenu.cs:1057
+#: game/scripts/MainMenu.cs:1059
 msgid "Übersetzungen: Robkas Playable Studio und die Community. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr "Переводы: Robkas Playable Studio и сообщество. Присоединяйтесь: github.com/robka87owl/worldfounders-translations"
 
 # maschinell vorübersetzt
 #. EN: Show Godot Engine licence text
-#: game/scripts/MainMenu.cs:1061 game/scripts/MainMenu.cs:1065
+#: game/scripts/MainMenu.cs:1063 game/scripts/MainMenu.cs:1067
 msgid "Lizenztext der Godot Engine anzeigen"
 msgstr "Показать текст лицензии Godot Engine"
 
 # maschinell vorübersetzt
 #. EN: Hide licence text
-#: game/scripts/MainMenu.cs:1065
+#: game/scripts/MainMenu.cs:1067
 msgid "Lizenztext ausblenden"
 msgstr "Скрыть текст лицензии"
 
 # maschinell vorübersetzt
 #. EN: Open in browser
-#: game/scripts/MainMenu.cs:1082 game/scripts/Terms.cs:113
+#: game/scripts/MainMenu.cs:1084 game/scripts/Terms.cs:113
 msgid "Im Browser öffnen"
 msgstr "Открыть в браузере"
+
+# maschinell vorübersetzt
+#. EN: Population
+#: game/scripts/MapOverlay.cs:57 game/scripts/StateWindow.cs:35
+msgid "Bevölkerung"
+msgstr "Население"
+
+#: game/scripts/MapOverlay.cs:58
+msgid "Wohlstand"
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Mood
+#: game/scripts/MapOverlay.cs:59 game/scripts/StateWindow.cs:263
+msgid "Stimmung"
+msgstr "Настроение"
+
+#. EN: Trade
+#: game/scripts/MapOverlay.cs:60 src/Worldfounders.Core/Simulation/Situations.cs:247
+msgid "Handel"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:61
+msgid "Wetter"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:93
+msgid "Tasten 1 bis 9 wechseln den Kartenmodus."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:302
+msgid "Tasten 1–9"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:321
+msgid "Einwohner je Siedlung, logarithmisch. Umland heller."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:322
+msgid "Wertschöpfung je Einwohner und Tag in Talern, wie sie ins BIP eingeht."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:323
+msgid "Innere Ordnung des Staates, 0 bis 100. Schraffiert: außer Reichweite der Verwaltung."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:324
+msgid "Handel des letzten Jahres in Talern auf seinen Wegen über Land und See."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:325
+msgid "Wetter heute in jeder erkundeten Region. Schraffiert: Sturm."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:338
+msgid "noch kein Handel"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:349
+msgid "{0:N0} Einw."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:350
+msgid "{0:0.000} T/Kopf"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:351
+msgid "{0:0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:352
+msgid "{0:N0} T/Jahr"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:364
+msgid "{0}: {1}, {2:0} °C, {3:0.0} mm Regen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:369
+msgid "{0} (Umland von {1}): {2}"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:370
+msgid "außer Reichweite der Verwaltung"
+msgstr ""
 
 #. EN: Army and war
 #: game/scripts/MilitaryWindow.cs:20
@@ -6767,12 +6980,6 @@ msgid "Staat · {0}"
 msgstr "Государство · {0}"
 
 # maschinell vorübersetzt
-#. EN: Population
-#: game/scripts/StateWindow.cs:35
-msgid "Bevölkerung"
-msgstr "Население"
-
-# maschinell vorübersetzt
 #. EN: Estates
 #: game/scripts/StateWindow.cs:36
 msgid "Stände"
@@ -6780,7 +6987,7 @@ msgstr "Сословия"
 
 # maschinell vorübersetzt
 #. EN: Laws
-#: game/scripts/StateWindow.cs:37
+#: game/scripts/StateWindow.cs:37 src/Worldfounders.Core/Simulation/Lexicon.cs:63
 msgid "Gesetze"
 msgstr "Законы"
 
@@ -7099,12 +7306,6 @@ msgid "Anteil (geschätzt)"
 msgstr "Доля (оценка)"
 
 # maschinell vorübersetzt
-#. EN: Mood
-#: game/scripts/StateWindow.cs:263
-msgid "Stimmung"
-msgstr "Настроение"
-
-# maschinell vorübersetzt
 #. EN: Influence
 #: game/scripts/StateWindow.cs:263
 msgid "Einfluss"
@@ -7223,7 +7424,7 @@ msgstr "Выполнить"
 
 # maschinell vorübersetzt
 #. EN: Births
-#: game/scripts/StateWindow.cs:336 src/Worldfounders.Core/Simulation/Situations.cs:250
+#: game/scripts/StateWindow.cs:336 src/Worldfounders.Core/Simulation/Breakdown.cs:150 src/Worldfounders.Core/Simulation/Situations.cs:250
 msgid "Geburten"
 msgstr "Рождения"
 
@@ -7873,6 +8074,168 @@ msgstr "Мост"
 msgid "Land"
 msgstr "Суша"
 
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WarningBar.cs:97
+msgid "+{0}"
+msgstr ""
+
+#: game/scripts/WarningBar.cs:100
+msgid "Klick: hinsehen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:75
+msgid "{0:N0} Einwohner in {1} {2}."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:76
+msgid "Details unter „Staat › Bevölkerung“."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:78
+msgid "Geburten und Todesfälle zählt erst, wer Kirchenbücher führt (Forschung)."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:83
+msgid "Natürliche Entwicklung seit Beginn der Zählung ({0} Monate): {1}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:84
+msgid "Natürliche Entwicklung der letzten zwölf Monate: {0}"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:85
+msgid "Ohne Ab- und Zuwanderung und ohne Siedlerzüge."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:92
+msgid "Noch ist kein Monat abgeschlossen."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:94
+msgid "Aufs Jahr gerechnet: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:95
+msgid "Letzter Monat: {0}"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:96
+msgid "Details unter „Wirtschaft“."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:107
+msgid "Lager: {0:N0} Nahrung."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:108
+msgid "Lager: {0:N0} Nahrung, reicht {1:0.#} Monate."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:109
+msgid "Nahrung im letzten Monat: {0}"
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Scholars are working on “{0}” ({1}).\n{2}{3}\n{4} of {5} insights gained. Details under “Research”.
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:120
+msgid ""
+"Gelehrte arbeiten an „{0}“ ({1}).\n"
+"{2}{3}\n"
+"{4} von {5} Erkenntnissen gewonnen. Details unter „Forschung“."
+msgstr ""
+"Учёные работают над «{0}» ({1}).\n"
+"{2}{3}\n"
+"Получено знаний: {4} из {5}. Подробнее в разделе «Исследования»."
+
+# maschinell vorübersetzt
+#. EN: \nExpected in {0} month (breakthroughs come sometimes earlier, sometimes later).
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:120
+msgid ""
+"\n"
+"Voraussichtlich in {0} Monat (Durchbrüche kommen mal früher, mal später)."
+msgid_plural ""
+"\n"
+"Voraussichtlich in {0} Monaten (Durchbrüche kommen mal früher, mal später)."
+msgstr[0] ""
+"\n"
+"Ожидается через {0:0} мес. (открытия случаются то раньше, то позже)."
+msgstr[1] ""
+"\n"
+"Ожидается через {0:0} мес. (открытия случаются то раньше, то позже)."
+msgstr[2] ""
+"\n"
+"Ожидается через {0:0} мес. (открытия случаются то раньше, то позже)."
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:124
+msgid "Forschungstempo: etwa {0:0.#} Punkte im Monat"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:125
+msgid " (letzter Monat {0:0.#})"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:126
+msgid "Unruhen der Gelehrten: Schulen und Etat bringen nur 60 %."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:135
+msgid "Stimmung der Siedler: Durchschnitt aller Bevölkerungsgruppen nach ihrer Größe. Unter 30 % sinken die Steuereinnahmen."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:136
+msgid "Nach Gruppen (Anteil an der Bevölkerung × Stimmung): {0:0} %"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:142
+msgid "{0}  {1}: {2} ({3:0})"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:143
+msgid " · UNRUHEN"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:146
+msgid "Was die Stimmung bewegt (Ziel {0:0} %, sie folgt jeden Monat ein Stück):"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:148
+msgid "Details unter „Staat“."
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Internal order: mood of the groups weighted by their influence (depending on the constitution), debt, supply, unrest and reach of the administration. Below 30 settlements grow more slowly.
+#: game/scripts/WhyTooltips.cs:155
+msgid "Innere Ordnung: Stimmung der Gruppen nach ihrem Einfluss (je nach Verfassung), Schulden, Versorgung, Unruhen und Reichweite der Verwaltung. Unter 30 wachsen Siedlungen langsamer."
+msgstr "Внутренний порядок: настроение групп с учётом их влияния (зависит от конституции), долг, запасы, волнения и охват управления. Ниже 30 поселения растут медленнее."
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:156
+msgid "Zielwert {0:0} (die Ordnung bewegt sich jeden Monat um 15 % des Abstands darauf zu):"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:170
+msgid "übrige"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:171
+msgid "(keine nennenswerten Einflüsse)"
+msgstr ""
+
 # maschinell vorübersetzt
 #. EN: Or
 #: src/Worldfounders.Core/Heraldry/Emblem.cs:100
@@ -8494,6 +8857,98 @@ msgstr ""
 msgid "50.000 Einwohner"
 msgstr ""
 
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:108
+msgid "Stimmung der Gruppen nach ihrem Einfluss"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:109
+msgid "Grundwert"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:110
+msgid "Schulden über 60 % des BIP"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:111
+msgid "Hunger im letzten Monat"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:112
+msgid "Gesetze, Lagen und Großbauten"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:113
+msgid "Gruppen in Unruhe"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:114
+msgid "Siedlungen außer Reichweite der Verwaltung"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:115
+msgid "fehlende Gliedstaaten für die Verfassung"
+msgstr ""
+
+#. EN: War weariness
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:116 src/Worldfounders.Core/Simulation/GameSession.Society.cs:447
+msgid "Kriegsmüdigkeit"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:117
+msgid "Überdehnung des Staates"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:118
+msgid "Wachen und Ordnungskräfte"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:152
+msgid "Todesfälle: {0}"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:180
+msgid "Grundforschung der Bevölkerung"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:181
+msgid "Gelehrte in Schulen und Akademien"
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Research budget
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:182 src/Worldfounders.Core/Simulation/GameSession.Society.cs:419
+msgid "Forschungsetat"
+msgstr "Бюджет исследований"
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:184
+msgid "Papier und Glas für die Gelehrten"
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Research agreement
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:185 src/Worldfounders.Core/Simulation/Diplomacy.cs:36
+msgid "Forschungsabkommen"
+msgstr "Научное соглашение"
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:210
+msgid "Erzeugung"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:211
+msgid "Verbrauch"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:212
+msgid "Zukäufe der Magazine"
+msgstr ""
+
+# maschinell vorübersetzt
+#. EN: Storehouse sales
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:213 src/Worldfounders.Core/Simulation/Economy.cs:171
+msgid "Verkäufe der Magazine"
+msgstr "Продажи склада"
+
 # maschinell vorübersetzt
 #. EN: Estate
 #: src/Worldfounders.Core/Simulation/Buildings.cs:67
@@ -8990,12 +9445,6 @@ msgid "Geologenaustausch"
 msgstr "Обмен геологами"
 
 # maschinell vorübersetzt
-#. EN: Research agreement
-#: src/Worldfounders.Core/Simulation/Diplomacy.cs:36
-msgid "Forschungsabkommen"
-msgstr "Научное соглашение"
-
-# maschinell vorübersetzt
 #. EN: Non-aggression pact
 #: src/Worldfounders.Core/Simulation/Diplomacy.cs:37
 msgid "Nichtangriffspakt"
@@ -9453,12 +9902,6 @@ msgid "Steuern"
 msgstr "Налоги"
 
 # maschinell vorübersetzt
-#. EN: Storehouse sales
-#: src/Worldfounders.Core/Simulation/Economy.cs:171
-msgid "Verkäufe der Magazine"
-msgstr "Продажи склада"
-
-# maschinell vorübersetzt
 #. EN: Units
 #: src/Worldfounders.Core/Simulation/Economy.cs:173
 msgid "Einheiten"
@@ -9874,7 +10317,7 @@ msgstr ""
 # maschinell vorübersetzt
 #. EN: Needs the insight “{0}”.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:323 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:409 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:57 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:31 src/Worldfounders.Core/Simulation/GameSession.Society.cs:67 src/Worldfounders.Core/Simulation/GameSession.Society.cs:97 src/Worldfounders.Core/Simulation/GameSession.Society.cs:168 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:539
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:323 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:409 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:57 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:31 src/Worldfounders.Core/Simulation/GameSession.Society.cs:67 src/Worldfounders.Core/Simulation/GameSession.Society.cs:97 src/Worldfounders.Core/Simulation/GameSession.Society.cs:168 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:539 src/Worldfounders.Core/Simulation/Lexicon.cs:224 src/Worldfounders.Core/Simulation/Lexicon.cs:308
 msgid "Braucht die Erkenntnis „{0}“."
 msgstr "Требуется знание «{0}»."
 
@@ -10242,13 +10685,13 @@ msgstr "{0}: казна пуста; колониальный совет берё
 # maschinell vorübersetzt
 #. EN: First contact with {0} ({1} settler state). Diplomatic requests will follow; with a trade agreement the storehouses trade with each other automatically.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:170
+#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:189
 msgid "Erstkontakt mit {0} ({1}er Siedlerstaat). Diplomatische Anfragen folgen; mit einem Handelsabkommen handeln die Magazine automatisch miteinander."
 msgstr "Первый контакт с {0} (государство поселенцев: {1}). Последуют дипломатические запросы; при торговом соглашении склады торгуют друг с другом автоматически."
 
 #. EN: The treasurer reports: the treasury covers {0} years of spending. Lower taxes raise approval; laws on poor relief, education and health improve public services.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:337
+#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:356
 msgid "Der Kämmerer meldet: Die Staatskasse reicht für {0} Jahre Ausgaben. Niedrigere Steuern heben die Zustimmung, Gesetze zu Armenpflege, Bildung und Gesundheit verbessern die Versorgung."
 msgstr ""
 
@@ -10606,14 +11049,14 @@ msgstr "{0}: {1} готово (теперь у вас {2} {3})."
 # maschinell vorübersetzt
 #. EN:  Newly buildable: {0}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:451
+#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:482
 msgid " Neu baubar: {0}."
 msgstr " Теперь можно строить: {0}."
 
 # maschinell vorübersetzt
 #. EN: Insight gained: {0}. {1}{2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:452
+#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:483
 msgid "Erkenntnis gewonnen: {0}. {1}{2}"
 msgstr "Получено знание: {0}. {1}{2}"
 
@@ -11304,182 +11747,171 @@ msgstr "Без достаточного числа субъектов у фор�
 
 # maschinell vorübersetzt
 #. EN: Living conditions (food, cloth, work, prices, levies)
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:399
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:395
 msgid "Lebenslage (Nahrung, Tuch, Arbeit, Preise, Abgaben)"
 msgstr "Условия жизни (пища, ткань, работа, цены, подати)"
 
 # maschinell vorübersetzt
 #. EN: Size of the state
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:400
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:396
 msgid "Größe des Staates"
 msgstr "Размер государства"
 
 # maschinell vorübersetzt
 #. EN: Levies on the harvest
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:404
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:400
 msgid "Abgaben auf die Ernte"
 msgstr "Подати с урожая"
 
 # maschinell vorübersetzt
 #. EN: full granaries
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:405
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:401
 msgid "volle Kornspeicher"
 msgstr "полные амбары"
 
 # maschinell vorübersetzt
 #. EN: tools available
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:408
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:404
 msgid "Werkzeug vorhanden"
 msgstr "инструменты есть"
 
 # maschinell vorübersetzt
 #. EN: no tools
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:408
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:404
 msgid "kein Werkzeug"
 msgstr "нет инструментов"
 
 # maschinell vorübersetzt
 #. EN: The league's external tariff
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:410 src/Worldfounders.Core/Simulation/GameSession.Society.cs:417
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:406 src/Worldfounders.Core/Simulation/GameSession.Society.cs:413
 msgid "Außenzoll des Staatenbunds"
 msgstr "Внешний тариф союза"
 
 # maschinell vorübersetzt
 #. EN: no trade partners
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:415
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:411
 msgid "keine Handelspartner"
 msgstr "нет торговых партнёров"
 
 # maschinell vorübersetzt
 #. EN: {0} trade partners
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:415
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:411
 msgid "{0} Handelspartner"
 msgstr "торговых партнёров: {0}"
 
 # maschinell vorübersetzt
 #. EN: common market in the league
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:416
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:412
 msgid "gemeinsamer Markt im Staatenbund"
 msgstr "общий рынок союза"
 
 # maschinell vorübersetzt
-#. EN: Research budget
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:423
-msgid "Forschungsetat"
-msgstr "Бюджет исследований"
-
-# maschinell vorübersetzt
 #. EN: Schools and academies
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:424
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:420
 msgid "Schulen und Akademien"
 msgstr "Школы и академии"
 
 # maschinell vorübersetzt
 #. EN: no schools
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:424
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:420
 msgid "keine Schulen"
 msgstr "нет школ"
 
 # maschinell vorübersetzt
 #. EN: Levies (they pay the most)
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:428
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:424
 msgid "Abgaben (sie zahlen am meisten)"
 msgstr "Подати (они платят больше всех)"
 
 # maschinell vorübersetzt
 #. EN: Peace and order
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:429
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:425
 msgid "Ruhe und Ordnung"
 msgstr "Мир и порядок"
 
 # maschinell vorübersetzt
 #. EN: insecure order
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:429
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:425
 msgid "unsichere Ordnung"
 msgstr "ненадёжный порядок"
 
 # maschinell vorübersetzt
 #. EN: Provision {0} ({1:0} %)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:437
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:433
 msgid "Versorgung {0} ({1:0} %)"
 msgstr "Обеспечение «{0}» ({1:0} %)"
 
 # maschinell vorübersetzt
 #. EN: Constitution ({0})
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:441
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:437
 msgid "Verfassung ({0})"
 msgstr "Конституция ({0})"
 
 # maschinell vorübersetzt
 #. EN: Law: {0}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:445
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:441
 msgid "Gesetz: {0}"
 msgstr "Закон: {0}"
 
 #. EN: government decisions (in favour)
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:447
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:443
 msgid "Entscheidungen der Regierung (dafür)"
 msgstr ""
 
 #. EN: government decisions (against)
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:447
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:443
 msgid "Entscheidungen der Regierung (dagegen)"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: fulfilled demands
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:448
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:444
 msgid "erfüllte Forderungen"
 msgstr "выполненные требования"
 
 # maschinell vorübersetzt
 #. EN: ignored demands
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:448
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:444
 msgid "übergangene Forderungen"
 msgstr "проигнорированные требования"
 
-#. EN: War weariness
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:451
-msgid "Kriegsmüdigkeit"
-msgstr ""
-
 #. EN: Men under arms
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:452
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:448
 msgid "Männer unter Waffen"
 msgstr ""
 
 #. EN: War disrupts trade
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:453
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:449
 msgid "Krieg stört den Handel"
 msgstr ""
 
 #. EN: Officer posts in wartime
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:454
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:450
 msgid "Offiziersstellen im Krieg"
 msgstr ""
 
 # maschinell vorübersetzt
 #. EN: {0}: the {1} calm down again.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:469
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:465
 msgid "{0}: Die {1} beruhigen sich wieder."
 msgstr "{0}: {1} снова успокаиваются."
 
 # maschinell vorübersetzt
 #. EN: Unrest in {0}: the {1} are up in arms. {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:479
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:475
 msgid "Unruhen in {0}: Die {1} sind aufgebracht. {2}"
 msgstr "Волнения в {0}: {1} возмущены. {2}"
 
 # maschinell vorübersetzt
 #. EN: {0:N0} settler from {1} is moving to us: life is better here.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:530
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:526
 msgid "{0:N0} Siedler aus {1} zieht zu uns: Bei uns lebt es sich besser."
 msgid_plural "{0:N0} Siedler aus {1} ziehen zu uns: Bei uns lebt es sich besser."
 msgstr[0] "{0:N0} поселенец из {1} переселяется к нам: здесь жизнь лучше."
@@ -11489,7 +11921,7 @@ msgstr[2] "{0:N0} поселенцев из {1} переселяются к на
 # maschinell vorübersetzt
 #. EN: {0:N0} settler emigrates to {1}, where people are happier.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:531
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:527
 msgid "{0:N0} Siedler wandert nach {1} aus, wo die Menschen zufriedener sind."
 msgid_plural "{0:N0} Siedler wandern nach {1} aus, wo die Menschen zufriedener sind."
 msgstr[0] "{0:N0} поселенец уезжает в {1}, где люди довольнее."
@@ -11499,7 +11931,7 @@ msgstr[2] "{0:N0} поселенцев уезжают в {1}, где люди д
 # maschinell vorübersetzt
 #. EN: {0:N0} discontented settler leaves the country.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:533
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:529
 msgid "{0:N0} unzufriedener Siedler verlässt das Land."
 msgid_plural "{0:N0} unzufriedene Siedler verlassen das Land."
 msgstr[0] "{0:N0} недовольный поселенец покидает страну."
@@ -11509,90 +11941,90 @@ msgstr[2] "{0:N0} недовольных поселенцев покидают �
 # maschinell vorübersetzt
 #. EN: {0}: government confirmed with {1:0} % approval.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:544
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:540
 msgid "{0}: Regierung mit {1:0} % Zustimmung bestätigt."
 msgstr "{0}: правительство подтверждено, одобрение {1:0} %."
 
 # maschinell vorübersetzt
 #. EN: Elections in {0}: the government is confirmed.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:546
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:542
 msgid "Wahlen in {0}: Die Regierung wird bestätigt."
 msgstr "Выборы в {0}: правительство подтверждено."
 
 # maschinell vorübersetzt
 #. EN:  The new government decides: {0}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:557
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:553
 msgid " Die neue Regierung beschließt: {0}."
 msgstr " Новое правительство решает: {0}."
 
 # maschinell vorübersetzt
 #. EN: {0}: government voted out ({1:0} % approval).{2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:559
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:555
 msgid "{0}: Regierung abgewählt ({1:0} % Zustimmung).{2}"
 msgstr "{0}: правительство отправлено в отставку (одобрение {1:0} %).{2}"
 
 # maschinell vorübersetzt
 #. EN: Elections in {0}: the government is voted out.{1}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:560
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:556
 msgid "Wahlen in {0}: Die Regierung wird abgewählt.{1}"
 msgstr "Выборы в {0}: правительство отправлено в отставку.{1}"
 
 # maschinell vorübersetzt
 #. EN: Lowering of levies by {0:0} percentage points
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:597
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:593
 msgid "Senkung der Abgaben um {0:0} Prozentpunkte"
 msgstr "Снижение податей на {0:0} п. п."
 
 # maschinell vorübersetzt
 #. EN: The {0} demand: {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:624
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:620
 msgid "Die {0} fordern: {1}."
 msgstr "{0} требуют: {1}."
 
 # maschinell vorübersetzt
 #. EN: Demand of the {0} fulfilled: {1}.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:637
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:633
 msgid "Forderung der {0} erfüllt: {1}."
 msgstr "Требование ({0}) выполнено: {1}."
 
 # maschinell vorübersetzt
 #. EN: The demand of the {0} ({1}) went unanswered. They feel ignored.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:643
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:639
 msgid "Die Forderung der {0} ({1}) blieb unbeantwortet. Sie fühlen sich übergangen."
 msgstr "Требование ({0}: {1}) осталось без ответа. Они чувствуют себя проигнорированными."
 
 # maschinell vorübersetzt
 #. EN: Demand of the {0} refused ({1}). Their mood drops.
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:644
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:640
 msgid "Forderung der {0} abgelehnt ({1}). Ihre Stimmung sinkt."
 msgstr "Требование ({0}) отклонено ({1}). Их настроение падает."
 
 # maschinell vorübersetzt
 #. EN: {0}: “{1}” {2} and {3} insights of the {4} ({5} gained)
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:686
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:682
 msgid "{0}: „{1}“ {2} und {3} Erkenntnisse der {4} ({5} gewonnen)"
 msgstr "{0}: «{1}» {2} и {3} знаний эпохи «{4}» (получено {5})"
 
 # maschinell vorübersetzt
 #. EN: missing
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:686
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:682
 msgid "fehlt"
 msgstr "отсутствует"
 
 # maschinell vorübersetzt
 #. EN: {0} enters the {1}. {2}
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:697
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:693
 msgid "{0} tritt in die {1} ein. {2}"
 msgstr "{0} вступает в эпоху «{1}». {2}"
 
@@ -12263,6 +12695,342 @@ msgstr "Общий рынок: склады членов торгуют друг
 #: src/Worldfounders.Core/Simulation/Leagues.cs:109
 msgid "Gemeinsamer Außenzoll: Mitglieder kaufen bei Staaten außerhalb des Bundes nur noch, wenn wirklich Mangel herrscht. Das schützt das Handwerk der Mitglieder."
 msgstr "Общий внешний тариф: члены покупают у государств вне союза только при настоящей нехватке. Это защищает ремёсла членов."
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:60
+msgid "Güter"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:64
+msgid "Regierungsformen"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:65
+msgid "Bevölkerungsgruppen"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:66
+msgid "Krankheiten"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:67
+msgid "Epochen"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:103
+msgid "Getreide, Fisch und Fleisch: der Grundbedarf aller Einwohner. Wer satt ist, gründet Familien; bei Hunger sterben Menschen und die Bevölkerung schrumpft."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:104
+msgid "Bau- und Brennholz vom freien Land und aus Holzfällereien. Rohstoff für Baustoffe, Werkzeug, Hausrat, Glas und Papier."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:105
+msgid "Eisenerz aus Bergland und Bergwerken. Schmieden machen daraus Werkzeug, Eisenhütten Stahl."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:106
+msgid "Wolle und Flachs aus Schäfereien. Webereien verarbeiten sie zu Tuch."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:107
+msgid "Balken, Bretter und Ziegel aus der Sägemühle. Jeder Bau, jede neue Siedlung und der Unterhalt der Orte brauchen sie."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:108
+msgid "Äxte, Pflüge und Hämmer aus der Schmiede. Mit Werkzeug arbeiten alle Siedler ergiebiger; es nutzt sich ab und muss nachkommen."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:109
+msgid "Stoff für Kleidung aus der Weberei. Tuch macht die Siedler zufriedener, Lumpen gehen in die Papiermühle."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:110
+msgid "Zum Pökeln und für die Glashütten. Kommt nur aus einem entdeckten Salzvorkommen."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:111
+msgid "Rotes Metall für Kessel und Pfannen. Kommt nur aus einem entdeckten Kupfervorkommen; die Kupferschmiede macht daraus Hausrat."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:112
+msgid "Edelmetall für Münzen und den Handel. Kommt nur aus einem entdeckten Silbervorkommen; die Münzstätte prägt daraus Taler."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:113
+msgid "Steinkohle aus entdeckten Flözen. Heißeres Feuer für Schmieden und Glashütten, unverzichtbar für Eisenhütten und Maschinenfabriken."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:114
+msgid "Kessel, Pfannen und Lampen aus der Kupferschmiede. Ein Konsumgut, das die Siedler zufriedener macht."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:115
+msgid "Aus Getreide gebraut. Bier macht die Siedler zufriedener und verkauft sich gut."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:116
+msgid "Fensterglas für die Städte, Linsen und Gefäße für die Gelehrten. Kommt aus der Glashütte."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:117
+msgid "Aus Lumpen und Holz gestampft. Mit Papier forschen die Gelehrten schneller und die Verwaltung arbeitet billiger."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:118
+msgid "Aus Erz und Kohle in der Eisenhütte. Grundstoff für Maschinen und Eisenbahnen der Dampfzeit."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:119
+msgid "Dampfmaschinen aus der Maschinenfabrik. Mit ihnen arbeiten alle Werkstätten bis zu 30 % mehr; sie verschleißen und müssen ersetzt werden."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:120
+msgid "Das Geld der Staatskasse. Es kommt aus Steuern, Handel und Münzstätten und bezahlt Bauten, Verwaltung, Gesetze und das Heer."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:189
+msgid "Geld, ohne Lagergrenze."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:190
+msgid "Rohgut (kommt vom Land oder aus einem Vorkommen)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:190
+msgid "Verarbeitetes Gut (kommt aus einer Werkstatt)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:191
+msgid "Auch Siedler auf dem freien Land erzeugen etwas davon."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:196
+msgid "Vorkommen: {0}. Erkennbar mit „{1}“."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:199
+msgid "Hergestellt in: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:200
+msgid "Verbraucht in: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:214
+msgid "Bereich: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:215
+msgid "Kosten Stufe 1: {0} · Bauzeit {1} Tage"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:216
+msgid "Arbeiter je Stufe: {0} · höchste Stufe: {1}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:218
+msgid "Erst ab Ortsgröße: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:219
+msgid "Verbraucht: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:220
+msgid "Stellt her: {0}"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:227
+msgid "Von Anfang an baubar."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:240
+msgid "Feld: {0} · Epoche: {1}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:241
+msgid "Grundkosten: {0:N0} Forschungspunkte"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:243 src/Worldfounders.Core/Simulation/Lexicon.cs:303
+msgid "Wirkung: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:244
+msgid "Eröffnet: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:248
+msgid "Voraussetzung: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:254
+msgid "Schlüsselerkenntnis für die {0}."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:263
+msgid "Führt zu: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:280
+msgid "({0})"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:284
+msgid "Braucht: {0}."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:287
+msgid "Eine Änderung kostet Taler (mindestens {0:N0}) und ist frühestens nach {1} Monaten wieder möglich."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:300
+msgid "Gesetzesbereiche: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:304
+msgid "Wahlen alle {0} Jahre."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:311
+msgid "Braucht mindestens {0} Gliedstaat."
+msgid_plural "Braucht mindestens {0} Gliedstaaten."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:313
+msgid "Eine Verfassung ist ab {0:N0} Einwohnern und {1} Siedlungen möglich, danach höchstens alle {2} Jahre ein Wechsel."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:326
+msgid "Unter {0:0} Zufriedenheit stellt die Gruppe Forderungen, drei Monate unter {1:0} erhebt sie sich."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:327
+msgid "Unruhe: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:341
+msgid "Übertragung: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:342
+msgid "Wo: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:343
+msgid "Gefahr: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:344
+msgid "Was hilft: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:346
+msgid "Ein Ausbruch dauert etwa {0} Monat."
+msgid_plural "Ein Ausbruch dauert etwa {0} Monate."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:347
+msgid "Überlebende sind {0} Jahr lang geschützt."
+msgid_plural "Überlebende sind {0} Jahre lang geschützt."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:348
+msgid "Tritt in dieser Fassung des Spiels noch nicht auf."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:352
+msgid "Eine Krankheit dieser Welt, übertragen durch {0}."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:366
+msgid "Beginnt mit der Schlüsselerkenntnis „{0}“ und {1} weiteren Erkenntnissen der vorigen Epoche."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:369
+msgid "Jede Partie beginnt in dieser Epoche."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:370
+msgid "{0} Erkenntnis gehört zu dieser Epoche."
+msgid_plural "{0} Erkenntnisse gehören zu dieser Epoche."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:372
+msgid "Großbauten: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:385
+msgid "Ab der {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:386
+msgid "Kosten: {0:N0} Taler und {1:N0} Baustoffe, Bauzeit mindestens {2} Monate"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:388
+msgid "Nur einmal auf der Welt: Wer zuerst fertig ist, gewinnt; die anderen bekommen die Hälfte der Taler zurück. Bausiedlung mit mindestens {0:N0} Einwohnern."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:390
+msgid "Nur in einer Küstensiedlung."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:401
+msgid "Wirkung für den Staat, dem die Region gehört: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:402
+msgid "Wird beim Erkunden entdeckt; der erste Entdecker gewinnt {0:N0} Ansehen."
+msgstr ""
 
 #. EN: Hold region
 #: src/Worldfounders.Core/Simulation/Military.cs:183
@@ -13941,7 +14709,7 @@ msgid "Spielstand ist beschädigt oder wurde verändert."
 msgstr "Сохранение повреждено или было изменено."
 
 #. EN: Epidemic
-#: src/Worldfounders.Core/Simulation/Situations.cs:125
+#: src/Worldfounders.Core/Simulation/Situations.cs:125 src/Worldfounders.Core/Simulation/Warnings.cs:103
 msgid "Seuche"
 msgstr ""
 
@@ -14254,11 +15022,6 @@ msgstr ""
 #. EN: Harvests
 #: src/Worldfounders.Core/Simulation/Situations.cs:245
 msgid "Ernten"
-msgstr ""
-
-#. EN: Trade
-#: src/Worldfounders.Core/Simulation/Situations.cs:247
-msgid "Handel"
 msgstr ""
 
 #. EN: Spread of epidemics
@@ -15081,6 +15844,93 @@ msgstr ""
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
 #: src/Worldfounders.Core/Simulation/StartOptions.cs:105
 msgid ", Ende {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:79
+msgid "Die Nahrung in den Magazinen reicht nur noch {0:0.0} Monate. Mehr Höfe und Fischerei bauen (Wirtschaft › Ausbau), Handelsabkommen für Zukäufe schließen oder die Abgaben senken."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:85
+msgid "Geldnot"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:87
+msgid "Schulden von {0} und kaum Reserve. Der Kolonierat leiht weiter zu 0,4 % Zinsen im Monat. Steuern anheben, Unterhalt senken oder Bauaufträge zurückstellen (Wirtschaft › Haushalt)."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:88
+msgid "Die Jahresbilanz ist {0}; die Schatzkammer ({1}) reicht so kein Jahr mehr. Steuern, Unterhalt und Heer prüfen (Wirtschaft › Haushalt)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:93
+msgid "Unruhen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:94
+msgid "In Unruhe: {0}. Unruhen kosten Ordnung und Steuern. Forderungen der Gruppe erfüllen oder Gesetze ändern (Staat › Stände)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:97
+msgid "Ordnung niedrig"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:98
+msgid "Ordnung {0:0}/100: Siedlungen wachsen langsamer. Ursachen sind unzufriedene Gruppen, Schulden, schlechte Versorgung und zu viele Siedlungen für die Verwaltung."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:104
+msgid "{0} in {1}. Heilstube, Brunnen, Spital und Quarantäne helfen (Staat › Versorgung & Gesundheit)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:111
+msgid "Forschung ruht"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:112
+msgid "Die Gelehrten haben kein Ziel. Im Fenster „Forschung“ eine Erkenntnis wählen."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:116
+msgid "Verwaltung überlastet"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:117
+msgid "{0} Siedlungen mehr, als die Verwaltung trägt (Grenze {1}): weniger Steuern und Ordnung. Gliedstaaten bilden (Staat › Gliedstaaten) oder Verwaltungs-Erkenntnisse erforschen."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:123
+msgid "Krieg mit {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:124
+msgid "Kriegsstand {0:+0;-0;0} aus deiner Sicht, {1} Schlachten. Heeren Ziele geben oder Frieden anbieten (Heer)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:128
+msgid "Großbau stockt"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:129
+msgid "„{0}“ kommt seit {1} Monaten nicht voran: Es fehlen Taler oder Baustoffe (Ruhm › Großbauten)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:134
+msgid "Lager voll"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:135
+msgid "{0}: Die Lager sind voll (Grenze {1:N0}), was darüber hinausgeht, verdirbt. Lagerhäuser bauen oder Überschuss verkaufen (Wirtschaft › Lager & Handel)."
 msgstr ""
 
 # maschinell vorübersetzt
