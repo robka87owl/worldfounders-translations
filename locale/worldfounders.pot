@@ -6,6 +6,147 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Source-Language: de\n"
 
+#: game/scripts/AdvisorPanel.cs:65
+msgid "Ratgeber einklappen oder aufklappen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:67
+msgid "Ratgeber abschalten (unter Menü › Einstellungen › Spiel wieder einschaltbar)"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:81 game/scripts/EventsWindow.cs:179 game/scripts/FameWindow.cs:129 game/scripts/FameWindow.cs:185 game/scripts/FameWindow.cs:215
+msgid "Zeigen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:81
+msgid "Öffnet das passende Fenster"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:83 game/scripts/AdvisorPanel.cs:155
+msgid "Überspringen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:83
+msgid "Diese Aufgabe auslassen und zur nächsten gehen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/AdvisorPanel.cs:151
+msgid "RATGEBER · Aufgabe {0} von {1}"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:160
+msgid "RATGEBER"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:161
+msgid "Einstieg geschafft"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:162
+msgid "Ihr kennt jetzt die wichtigsten Fenster. Weitere Erklärungen stehen in den Tooltips der Kopfleiste. Den Ratgeber könnt ihr unter Menü › Einstellungen › Spiel wieder einschalten."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:164
+msgid "Fertig"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:187
+msgid "Ratgeber aus. Unter Menü › Einstellungen › Spiel lässt er sich wieder einschalten."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:204 game/scripts/GameUi.cs:1286 game/scripts/Main.cs:1409
+msgid "Landeplatz wählen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:205
+msgid "Wählt auf der Karte eine freie Küstenprovinz für eure Landungsflotte. Dort entsteht eure Hauptstadt."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:206
+msgid "Eure Hauptstadt"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:207
+msgid "Klickt auf eure Hauptstadt. Das Feld rechts zeigt Einwohner, Vorräte, Bauten und was die Siedlung gerade braucht."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:209
+msgid "Meldungen lesen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:210
+msgid "Was in eurem Staat geschieht, steht im Ereignisfenster (Schriftrolle in der Kopfleiste oder Taste N). Ein Klick auf eine Meldung zeigt den Ort auf der Karte."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:212
+msgid "Etwas bauen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:213
+msgid "Der Statthalter baut von selbst, aber ihr gebt die Richtung vor. Öffnet den Ausbau eurer Hauptstadt und gebt selbst einen Bau in Auftrag."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:215
+msgid "Forschung wählen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:216
+msgid "Eure Gelehrten brauchen ein Ziel. Wählt im Forschungsbaum eine Erkenntnis; sie schaltet neue Bauten, Gesetze und Kennzahlen frei."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:218
+msgid "Haushalt und Steuern"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:219
+msgid "Unter „Wirtschaft“ seht ihr Einnahmen, Ausgaben und den Steuersatz. Höhere Steuern füllen die Kasse, kosten aber Zufriedenheit."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:221
+msgid "Das Land besiedeln"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:222
+msgid "Siedler ziehen von selbst in gute Nachbarprovinzen. Klickt eine Provinz neben eurer Hauptstadt an, um sie zu bevorzugen oder dort gezielt eine Siedlung zu gründen."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:224
+msgid "Ein Gesetz ändern"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:225
+msgid "Gesetze bestimmen, wie euer Staat geführt wird. Im Fenster „Staat“, Reiter „Gesetze“, seht ihr, welche Bevölkerungsgruppe eine Änderung freut und welche sie verärgert."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:227
+msgid "Einen Vertrag schließen"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:228
+msgid "Unter „Diplomatie“ stehen alle bekannten Staaten. Ein Handelsabkommen öffnet den automatischen Handel, ein Liefervertrag sichert ein Gut über Jahre."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:230
+msgid "Noch kennt ihr keinen anderen Staat. Sobald eure Siedler auf Nachbarn stoßen, geht es hier weiter."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:231
+msgid "Heer und Sicherheit"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:232
+msgid "Im Fenster „Heer und Krieg“ legt ihr fest, wie viele Siedler im Frieden dienen. Ein kleines Heer kostet wenig, schreckt aber auch kaum ab."
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:234
+msgid "Ruhm und Chronik"
+msgstr ""
+
+#: game/scripts/AdvisorPanel.cs:235
+msgid "Großbauten, entdeckte Naturwunder, die Chronik eures Staates und eure Erfolge findet ihr unter „Ruhm“."
+msgstr ""
+
 #: game/scripts/AgendaUi.cs:34
 msgid "keine weiteren Folgen"
 msgstr ""
@@ -50,7 +191,7 @@ msgid "Staatsvorhaben"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/AgendaUi.cs:82 game/scripts/FameWindow.cs:305 game/scripts/MultiplayerPanel.cs:97 game/scripts/MultiplayerPanel.cs:108 game/scripts/MultiplayerPanel.cs:117
+#: game/scripts/AgendaUi.cs:82 game/scripts/FameWindow.cs:305 game/scripts/MapOverlay.cs:369 game/scripts/MultiplayerPanel.cs:97 game/scripts/MultiplayerPanel.cs:108 game/scripts/MultiplayerPanel.cs:117 src/Worldfounders.Core/Simulation/Lexicon.cs:278
 msgid "{0}: {1}"
 msgstr ""
 
@@ -123,7 +264,7 @@ msgstr ""
 msgid "Überdehnt: {0} Siedlungen bei einer Grenze von {1}. Ordnung −{2:0}, Steuern −{3:0} %. Gliedstaaten (Reiter „Gliedstaaten“) erhöhen die Grenze um je {4}."
 msgstr ""
 
-#: game/scripts/BuildInfo.cs:40 game/scripts/Main.cs:1362 game/scripts/TesterServices.cs:82
+#: game/scripts/BuildInfo.cs:40 game/scripts/Main.cs:1365 game/scripts/TesterServices.cs:82
 msgid "Testversion"
 msgstr ""
 
@@ -167,7 +308,7 @@ msgstr ""
 msgid "Der Statthalter ist aus."
 msgstr ""
 
-#: game/scripts/BuildWindow.cs:57 game/scripts/DiplomacyWindow.cs:172 game/scripts/EconomyWindow.cs:47 game/scripts/FameWindow.cs:40 game/scripts/Feedback.cs:258 game/scripts/MainMenu.cs:910 game/scripts/MilitaryWindow.cs:38 game/scripts/ResearchWindow.cs:105 game/scripts/StateWindow.cs:52
+#: game/scripts/BuildWindow.cs:57 game/scripts/DiplomacyWindow.cs:172 game/scripts/EconomyWindow.cs:47 game/scripts/FameWindow.cs:40 game/scripts/Feedback.cs:258 game/scripts/LexiconWindow.cs:96 game/scripts/MainMenu.cs:912 game/scripts/MilitaryWindow.cs:38 game/scripts/ResearchWindow.cs:105 game/scripts/StateWindow.cs:52
 msgid "Schließen"
 msgstr ""
 
@@ -205,11 +346,11 @@ msgstr ""
 msgid "Annehmen"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:24 game/scripts/DiplomacyWindow.cs:89 game/scripts/DiplomacyWindow.cs:98 game/scripts/DiplomacyWindow.cs:201 game/scripts/EconomyWindow.cs:307 game/scripts/GameUi.cs:610 game/scripts/MilitaryWindow.cs:57 game/scripts/MilitaryWindow.cs:283 game/scripts/StateWindow.cs:321 src/Worldfounders.Core/Simulation/Situations.cs:156 src/Worldfounders.Core/Simulation/Situations.cs:189
+#: game/scripts/DiplomacyWindow.cs:24 game/scripts/DiplomacyWindow.cs:89 game/scripts/DiplomacyWindow.cs:98 game/scripts/DiplomacyWindow.cs:201 game/scripts/EconomyWindow.cs:307 game/scripts/GameUi.cs:652 game/scripts/MilitaryWindow.cs:57 game/scripts/MilitaryWindow.cs:283 game/scripts/StateWindow.cs:321 src/Worldfounders.Core/Simulation/Situations.cs:156 src/Worldfounders.Core/Simulation/Situations.cs:189
 msgid "Ablehnen"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:25 game/scripts/GameUi.cs:576 game/scripts/GameUi.cs:585 game/scripts/GameUi.cs:596 game/scripts/GameUi.cs:611 game/scripts/MilitaryWindow.cs:284
+#: game/scripts/DiplomacyWindow.cs:25 game/scripts/GameUi.cs:618 game/scripts/GameUi.cs:627 game/scripts/GameUi.cs:638 game/scripts/GameUi.cs:653 game/scripts/MilitaryWindow.cs:284
 msgid "Später entscheiden"
 msgstr ""
 
@@ -235,7 +376,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/DiplomacyWindow.cs:54 game/scripts/GameUi.cs:410 game/scripts/GameUi.cs:852 game/scripts/GameUi.cs:916
+#: game/scripts/DiplomacyWindow.cs:54 game/scripts/GameUi.cs:438 game/scripts/GameUi.cs:936 game/scripts/GameUi.cs:1000
 msgid " · Staatenbund {0}"
 msgstr ""
 
@@ -244,7 +385,7 @@ msgstr ""
 msgid "Haltung zu uns: {0} ({1:+0;−0;0}) · Ansehen: {2} ({3:0}){4}"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:66 game/scripts/GameUi.cs:240 game/scripts/GameUi.cs:711
+#: game/scripts/DiplomacyWindow.cs:66 game/scripts/GameUi.cs:267 game/scripts/GameUi.cs:774
 msgid "Diplomatie"
 msgstr ""
 
@@ -387,7 +528,7 @@ msgstr ""
 msgid "Einladung in den Staatenbund {0} ({1})"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:202 game/scripts/GameUi.cs:608
+#: game/scripts/DiplomacyWindow.cs:202 game/scripts/GameUi.cs:650
 msgid "Beitreten"
 msgstr ""
 
@@ -415,11 +556,11 @@ msgstr ""
 msgid "Du: dagegen"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:215 game/scripts/GameUi.cs:624
+#: game/scripts/DiplomacyWindow.cs:215 game/scripts/GameUi.cs:666
 msgid "Dagegen"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:216 game/scripts/GameUi.cs:622
+#: game/scripts/DiplomacyWindow.cs:216 game/scripts/GameUi.cs:664
 msgid "Dafür"
 msgstr ""
 
@@ -495,7 +636,7 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:264 game/scripts/GameUi.cs:1215 game/scripts/GameUi.cs:1217 game/scripts/NameDialog.cs:36
+#: game/scripts/DiplomacyWindow.cs:264 game/scripts/GameUi.cs:1299 game/scripts/GameUi.cs:1301 game/scripts/NameDialog.cs:36
 msgid "Vorschlag"
 msgstr ""
 
@@ -532,7 +673,7 @@ msgstr ""
 msgid "Gründen"
 msgstr ""
 
-#: game/scripts/DiplomacyWindow.cs:292 game/scripts/EmblemEditor.cs:102 game/scripts/Feedback.cs:221 game/scripts/MainMenu.cs:365 game/scripts/MainMenu.cs:868 game/scripts/MilitaryWindow.cs:266 game/scripts/NameDialog.cs:40
+#: game/scripts/DiplomacyWindow.cs:292 game/scripts/EmblemEditor.cs:102 game/scripts/Feedback.cs:221 game/scripts/MainMenu.cs:365 game/scripts/MainMenu.cs:870 game/scripts/MilitaryWindow.cs:266 game/scripts/NameDialog.cs:40
 msgid "Abbrechen"
 msgstr ""
 
@@ -590,7 +731,7 @@ msgstr ""
 msgid "Schulden"
 msgstr ""
 
-#: game/scripts/EconomyWindow.cs:96 game/scripts/GameUi.cs:417 game/scripts/MilitaryWindow.cs:84 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
+#: game/scripts/EconomyWindow.cs:96 game/scripts/GameUi.cs:445 game/scripts/MilitaryWindow.cs:84 src/Worldfounders.Core/Simulation/ProvinceYields.cs:22
 msgid "keine"
 msgstr ""
 
@@ -625,7 +766,7 @@ msgid_plural "{0} Monate"
 msgstr[0] ""
 msgstr[1] ""
 
-#: game/scripts/EconomyWindow.cs:100 src/Worldfounders.Core/Simulation/GameSession.Society.cs:409
+#: game/scripts/EconomyWindow.cs:100 src/Worldfounders.Core/Simulation/GameSession.Society.cs:405
 msgid "Tuch für Kleidung"
 msgstr ""
 
@@ -810,7 +951,7 @@ msgstr ""
 msgid "Bauten in den Siedlungen"
 msgstr ""
 
-#: game/scripts/EconomyWindow.cs:221 game/scripts/GameUi.cs:409 game/scripts/StateWindow.cs:477 src/Worldfounders.Core/Simulation/Entities.cs:209
+#: game/scripts/EconomyWindow.cs:221 game/scripts/StateWindow.cs:477 game/scripts/WhyTooltips.cs:75 src/Worldfounders.Core/Simulation/Entities.cs:209
 msgid "Siedlung"
 msgstr ""
 
@@ -818,7 +959,7 @@ msgstr ""
 msgid "Plätze"
 msgstr ""
 
-#: game/scripts/EconomyWindow.cs:221
+#: game/scripts/EconomyWindow.cs:221 src/Worldfounders.Core/Simulation/Lexicon.cs:61
 msgid "Bauten"
 msgstr ""
 
@@ -839,7 +980,7 @@ msgstr ""
 msgid "Handelspartner (letzte zwölf Monate)"
 msgstr ""
 
-#: game/scripts/EconomyWindow.cs:250 game/scripts/GameUi.cs:236 game/scripts/GameUi.cs:722
+#: game/scripts/EconomyWindow.cs:250 game/scripts/GameUi.cs:263 game/scripts/GameUi.cs:785
 msgid "Staat"
 msgstr ""
 
@@ -979,11 +1120,11 @@ msgstr ""
 msgid "Angebot geschickt, die Antwort steht in den Meldungen."
 msgstr ""
 
-#: game/scripts/EmblemEditor.cs:44 game/scripts/GameUi.cs:1221
+#: game/scripts/EmblemEditor.cs:44 game/scripts/GameUi.cs:1305
 msgid "Wappen / Logo"
 msgstr ""
 
-#: game/scripts/EmblemEditor.cs:61 game/scripts/MainMenu.cs:744
+#: game/scripts/EmblemEditor.cs:61 game/scripts/MainMenu.cs:746
 msgid "Standard"
 msgstr ""
 
@@ -1043,7 +1184,7 @@ msgstr ""
 msgid "Bild auswählen …"
 msgstr ""
 
-#: game/scripts/EmblemEditor.cs:101 game/scripts/MainMenu.cs:734 game/scripts/NameDialog.cs:18
+#: game/scripts/EmblemEditor.cs:101 game/scripts/MainMenu.cs:736 game/scripts/NameDialog.cs:18
 msgid "Übernehmen"
 msgstr ""
 
@@ -1157,10 +1298,6 @@ msgstr ""
 msgid "Ältere Ereignisse ({0}) sind ausgeblendet."
 msgstr ""
 
-#: game/scripts/EventsWindow.cs:179 game/scripts/FameWindow.cs:129 game/scripts/FameWindow.cs:185 game/scripts/FameWindow.cs:215
-msgid "Zeigen"
-msgstr ""
-
 #: game/scripts/EventsWindow.cs:179
 msgid "Auf der Karte zeigen"
 msgstr ""
@@ -1181,11 +1318,11 @@ msgstr ""
 msgid "Ruhm · {0}"
 msgstr ""
 
-#: game/scripts/FameWindow.cs:32 src/Worldfounders.Core/Simulation/Economy.cs:191
+#: game/scripts/FameWindow.cs:32 src/Worldfounders.Core/Simulation/Economy.cs:191 src/Worldfounders.Core/Simulation/Lexicon.cs:68
 msgid "Großbauten"
 msgstr ""
 
-#: game/scripts/FameWindow.cs:33
+#: game/scripts/FameWindow.cs:33 src/Worldfounders.Core/Simulation/Lexicon.cs:69
 msgid "Naturwunder"
 msgstr ""
 
@@ -1245,7 +1382,7 @@ msgid "nur an der Küste"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/FameWindow.cs:120
+#: game/scripts/FameWindow.cs:120 src/Worldfounders.Core/Simulation/Lexicon.cs:387
 msgid "Wirkung: {0} · Ansehen +{1:N0}"
 msgstr ""
 
@@ -1286,7 +1423,7 @@ msgid "Naturwunder finden unsere Kundschafter beim Erkunden. Wer eines als Erste
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/FameWindow.cs:181 game/scripts/GameUi.cs:910
+#: game/scripts/FameWindow.cs:181 game/scripts/GameUi.cs:994
 msgid "Wirkung für den Besitzer: {0}"
 msgstr ""
 
@@ -1376,11 +1513,11 @@ msgstr ""
 msgid "{0}{1:0} %"
 msgstr ""
 
-#: game/scripts/FameWindow.cs:288 game/scripts/GameUi.cs:409 game/scripts/GameUi.cs:856 game/scripts/StateWindow.cs:129 game/scripts/StateWindow.cs:475
+#: game/scripts/FameWindow.cs:288 game/scripts/GameUi.cs:940 game/scripts/StateWindow.cs:129 game/scripts/StateWindow.cs:475 game/scripts/WhyTooltips.cs:75
 msgid "Siedlungen"
 msgstr ""
 
-#: game/scripts/FameWindow.cs:290
+#: game/scripts/FameWindow.cs:290 src/Worldfounders.Core/Simulation/Lexicon.cs:62
 msgid "Erkenntnisse"
 msgstr ""
 
@@ -1405,7 +1542,7 @@ msgstr ""
 msgid "Chronik ansehen"
 msgstr ""
 
-#: game/scripts/FameWindow.cs:310 game/scripts/GameUi.cs:549
+#: game/scripts/FameWindow.cs:310 game/scripts/GameUi.cs:591
 msgid "Weiter"
 msgstr ""
 
@@ -1454,7 +1591,7 @@ msgstr ""
 msgid "Bedienung"
 msgstr ""
 
-#: game/scripts/Feedback.cs:157 game/scripts/MainMenu.cs:1000
+#: game/scripts/Feedback.cs:157 game/scripts/MainMenu.cs:1002
 msgid "Grafik"
 msgstr ""
 
@@ -1509,7 +1646,7 @@ msgid "{0} · Es wird nichts automatisch versendet."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Feedback.cs:236 game/scripts/Main.cs:920 game/scripts/MainMenu.cs:546
+#: game/scripts/Feedback.cs:236 game/scripts/Main.cs:923 game/scripts/MainMenu.cs:546
 msgid "Speichern fehlgeschlagen: {0}"
 msgstr ""
 
@@ -1563,265 +1700,266 @@ msgstr ""
 msgid "Pause"
 msgstr ""
 
-#: game/scripts/GameUi.cs:169
+#: game/scripts/GameUi.cs:196
 msgid "Wappen / Logo ändern"
 msgstr ""
 
-#: game/scripts/GameUi.cs:178 game/scripts/GameUi.cs:1160
+#: game/scripts/GameUi.cs:205 game/scripts/GameUi.cs:1244
 msgid "Staat umbenennen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:184
+#: game/scripts/GameUi.cs:211
 msgid "KOLONIERAT"
 msgstr ""
 
-#: game/scripts/GameUi.cs:185
+#: game/scripts/GameUi.cs:212
 msgid "Staatsform und Epoche. Am Anfang entscheidet ein Kolonierat über wenige Hebel; ab einer gewissen Größe gibt sich der Staat eine Verfassung (Staat › Verfassung)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:195
+#: game/scripts/GameUi.cs:222
 msgid "EINWOHNER"
 msgstr ""
 
-#: game/scripts/GameUi.cs:195
+#: game/scripts/GameUi.cs:222
 msgid "Einwohner aller eigenen Siedlungen. Details unter „Staat › Bevölkerung“."
 msgstr ""
 
-#: game/scripts/GameUi.cs:197
+#: game/scripts/GameUi.cs:224
 msgid "SCHATZKAMMER"
 msgstr ""
 
-#: game/scripts/GameUi.cs:197
+#: game/scripts/GameUi.cs:224
 msgid "Bargeld des Staates. Einnahmen: Abgaben und Verkäufe der Magazine an Partnerstaaten."
 msgstr ""
 
-#: game/scripts/GameUi.cs:198
+#: game/scripts/GameUi.cs:225
 msgid "JAHRESBILANZ"
 msgstr ""
 
-#: game/scripts/GameUi.cs:198
+#: game/scripts/GameUi.cs:225 game/scripts/WhyTooltips.cs:91
 msgid "Einnahmen minus Ausgaben der letzten zwölf Monate (laut Rechnungsbuch des Kolonierats)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:199
+#: game/scripts/GameUi.cs:226
 msgid "SCHULDEN"
 msgstr ""
 
-#: game/scripts/GameUi.cs:199
+#: game/scripts/GameUi.cs:226
 msgid "Offene Kredite. Ist die Schatzkammer leer, leiht der Kolonierat automatisch Geld (0,4 % Zinsen im Monat) und zahlt zurück, sobald genug Reserven da sind."
 msgstr ""
 
-#: game/scripts/GameUi.cs:201
+#: game/scripts/GameUi.cs:228
 msgid "VERSORGUNG"
 msgstr ""
 
-#: game/scripts/GameUi.cs:201
+#: game/scripts/GameUi.cs:228 game/scripts/WhyTooltips.cs:102
 msgid "Wie lange die Vorräte der Magazine bei heutigem Verbrauch reichen. Bei Mangel kauft der Kolonierat automatisch zu (Wirtschaft → Lager & Handel)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:202 game/scripts/GameUi.cs:437
+#: game/scripts/GameUi.cs:229 game/scripts/GameUi.cs:463
 msgid "FORSCHUNG"
 msgstr ""
 
-#: game/scripts/GameUi.cs:202
+#: game/scripts/GameUi.cs:229 game/scripts/WhyTooltips.cs:122
 msgid "Woran die Gelehrten gerade arbeiten und wie weit sie sind. Klick auf „Forschung“ für den ganzen Baum."
 msgstr ""
 
-#: game/scripts/GameUi.cs:203 game/scripts/GameUi.cs:441
+#: game/scripts/GameUi.cs:230 game/scripts/GameUi.cs:467
 msgid "TEUERUNG"
 msgstr ""
 
-#: game/scripts/GameUi.cs:203
+#: game/scripts/GameUi.cs:230
 msgid "Wie stark die Preise für Nahrung, Tuch, Holz und Werkzeug gegenüber dem Vorjahr gestiegen sind. Knappe Güter werden teurer."
 msgstr ""
 
-#: game/scripts/GameUi.cs:206
+#: game/scripts/GameUi.cs:233
 msgid "Bruttoinlandsprodukt: Wert aller erzeugten Güter und Dienste, aufs Jahr gerechnet."
 msgstr ""
 
-#: game/scripts/GameUi.cs:207
+#: game/scripts/GameUi.cs:234
 msgid "WACHSTUM"
 msgstr ""
 
-#: game/scripts/GameUi.cs:207
+#: game/scripts/GameUi.cs:234
 msgid "Veränderung des BIP gegenüber dem Vorjahr (ab dem zweiten Jahr)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:208
+#: game/scripts/GameUi.cs:235
 msgid "ARBEITSLOSE"
 msgstr ""
 
-#: game/scripts/GameUi.cs:208
+#: game/scripts/GameUi.cs:235
 msgid "Anteil der Erwerbsfähigen ohne Arbeit. Steigt, wenn Siedlungen über die Tragfähigkeit ihres Landes wachsen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:210
+#: game/scripts/GameUi.cs:237
 msgid "ZUFRIEDENHEIT"
 msgstr ""
 
-#: game/scripts/GameUi.cs:210
+#: game/scripts/GameUi.cs:237
 msgid "Stimmung der Siedler: Nahrung, Arbeit, Preise und Abgaben. Unter 30 % sinken die Steuereinnahmen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:211
+#: game/scripts/GameUi.cs:238
 msgid "ORDNUNG"
 msgstr ""
 
-#: game/scripts/GameUi.cs:211
+#: game/scripts/GameUi.cs:238
 msgid "Innere Ordnung aus Zufriedenheit, Schulden und Versorgung. Unter 30 wachsen Siedlungen langsamer."
 msgstr ""
 
-#: game/scripts/GameUi.cs:222
+#: game/scripts/GameUi.cs:249
 msgid "Pause (Leertaste)"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:222
+#: game/scripts/GameUi.cs:249
 msgid "Tempo {0}: {1:0} Tage pro Sekunde (+/−)"
 msgstr ""
 
-#: game/scripts/GameUi.cs:236
+#: game/scripts/GameUi.cs:263
 msgid "Bevölkerung und Statistik, Stände, Forderungen, Gesetze, Verfassung, Epoche, Gliedstaaten, Versorgung und Gesundheit"
 msgstr ""
 
-#: game/scripts/GameUi.cs:238
+#: game/scripts/GameUi.cs:265
 msgid "Wirtschaft"
 msgstr ""
 
-#: game/scripts/GameUi.cs:238
+#: game/scripts/GameUi.cs:265
 msgid "Haushalt, Steuern, Lager und automatischer Handel, Ausbau und Statthalter, Handelsbericht"
 msgstr ""
 
-#: game/scripts/GameUi.cs:239 game/scripts/ResearchWindow.cs:129 game/scripts/StateWindow.cs:335 src/Worldfounders.Core/Simulation/Economy.cs:176 src/Worldfounders.Core/Simulation/Situations.cs:248
+#: game/scripts/GameUi.cs:266 game/scripts/ResearchWindow.cs:129 game/scripts/StateWindow.cs:335 src/Worldfounders.Core/Simulation/Economy.cs:176 src/Worldfounders.Core/Simulation/Situations.cs:248
 msgid "Forschung"
 msgstr ""
 
-#: game/scripts/GameUi.cs:239
+#: game/scripts/GameUi.cs:266
 msgid "Forschungsbaum: Erkenntnisse in Landwirtschaft, Handwerk, Naturwissenschaft, Verwaltung und Kriegswesen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:240
+#: game/scripts/GameUi.cs:267
 msgid "Bekannte Staaten, Beziehungen, Abkommen und Anfragen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:242 src/Worldfounders.Core/Simulation/Entities.cs:265
+#: game/scripts/GameUi.cs:269 src/Worldfounders.Core/Simulation/Entities.cs:265
 msgid "Heer"
 msgstr ""
 
-#: game/scripts/GameUi.cs:242
+#: game/scripts/GameUi.cs:269
 msgid "Heer und Krieg: Wehrverfassung, Heere, Kriege, Friedensverhandlungen und Rangliste"
 msgstr ""
 
-#: game/scripts/GameUi.cs:243
+#: game/scripts/GameUi.cs:270
 msgid "Ruhm"
 msgstr ""
 
-#: game/scripts/GameUi.cs:243
+#: game/scripts/GameUi.cs:270
 msgid "Großbauten, Naturwunder, Chronik, Verlauf und Erfolge"
 msgstr ""
 
-#: game/scripts/GameUi.cs:245
+#: game/scripts/GameUi.cs:273 game/scripts/LexiconWindow.cs:66
+msgid "Lexikon"
+msgstr ""
+
+#: game/scripts/GameUi.cs:273
+msgid "Alle Spielbegriffe mit Suche und Querverweisen (F1)"
+msgstr ""
+
+#: game/scripts/GameUi.cs:274
 msgid "Menü"
 msgstr ""
 
-#: game/scripts/GameUi.cs:245
+#: game/scripts/GameUi.cs:274
 msgid "Spielmenü: Speichern, Laden, Einstellungen (Esc) · Schnellspeichern F5, Schnellladen F9"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:354
+#: game/scripts/GameUi.cs:383
 msgid "Kopfleiste {0:0}/{1:0} px, {2} Kennzahlen ausgeblendet"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:356
+#: game/scripts/GameUi.cs:385
 msgid ", Zeile {0:0} px"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:367
+#: game/scripts/GameUi.cs:396
 msgid "„{0}“ ({1:0}/{2:0} px)"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:372
+#: game/scripts/GameUi.cs:401
 msgid "Knopf „{0}“ ({1:0}/{2:0} px)"
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Jan."
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Feb."
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "März"
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Apr."
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "Mai"
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "Juni"
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgctxt "Monat kurz"
 msgid "Juli"
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Aug."
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Sep."
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Okt."
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Nov."
 msgstr ""
 
-#: game/scripts/GameUi.cs:394
+#: game/scripts/GameUi.cs:423
 msgid "Dez."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:399 src/Worldfounders.Core/Simulation/GameSession.cs:192
+#: game/scripts/GameUi.cs:428 src/Worldfounders.Core/Simulation/GameSession.cs:192
 msgid "{0}. {1} {2}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:408
+#: game/scripts/GameUi.cs:437
 msgid "Ort"
 msgstr ""
 
-#: game/scripts/GameUi.cs:408
+#: game/scripts/GameUi.cs:437
 msgid "Orte"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:409
-msgid ""
-"{0:N0} Einwohner in {1} {2}.\n"
-"Details unter „Staat › Bevölkerung“."
-msgstr ""
-
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:410
+#: game/scripts/GameUi.cs:438
 msgid ""
 "{1} · {2} · {3:N0} Einwohner · {0} Siedlung{4}\n"
 "Staatsform und Epoche: siehe „Staat“."
@@ -1832,337 +1970,306 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:415
+#: game/scripts/GameUi.cs:443
 msgid ""
 "Bargeld des Staates.\n"
 "Letzter Monat: Einnahmen {0}, Ausgaben {1}.\n"
 "Details unter „Wirtschaft“."
 msgstr ""
 
-#: game/scripts/GameUi.cs:416
+#: game/scripts/GameUi.cs:444
 msgid " / Jahr"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:419
+#: game/scripts/GameUi.cs:447
 msgid "Offene Kredite. Ist die Schatzkammer leer, leiht der Kolonierat automatisch Geld (0,4 % Zinsen im Monat) und zahlt zurück, sobald genug Reserven da sind.{0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:419
+#: game/scripts/GameUi.cs:447
 msgid ""
 "\n"
 "Schuldenquote {0} des BIP · Bonität {1}."
 msgstr ""
 
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450
 msgid "gesichert"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450
 msgid "gesichert · {0:0} Mon."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450
 msgid "knapp · {0:0} Mon."
 msgstr ""
 
-#: game/scripts/GameUi.cs:422
+#: game/scripts/GameUi.cs:450 src/Worldfounders.Core/Simulation/Warnings.cs:78
 msgid "Hunger droht"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:430
+#: game/scripts/GameUi.cs:458
 msgid "FORSCHUNG · {0:0} %"
 msgstr ""
 
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:433
-msgid ""
-"Gelehrte arbeiten an „{0}“ ({1}).\n"
-"{2}{3}\n"
-"{4} von {5} Erkenntnissen gewonnen. Details unter „Forschung“."
-msgstr ""
-
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:433
-msgid ""
-"\n"
-"Voraussichtlich in {0} Monat (Durchbrüche kommen mal früher, mal später)."
-msgid_plural ""
-"\n"
-"Voraussichtlich in {0} Monaten (Durchbrüche kommen mal früher, mal später)."
-msgstr[0] ""
-msgstr[1] ""
-
-#: game/scripts/GameUi.cs:438
+#: game/scripts/GameUi.cs:464
 msgid "alles erforscht"
 msgstr ""
 
-#: game/scripts/GameUi.cs:441
+#: game/scripts/GameUi.cs:467
 msgid "INFLATION"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:451
-msgid ""
-"Stimmung der Siedler: Durchschnitt aller Bevölkerungsgruppen nach ihrer Größe. Unter 30 % sinken die Steuereinnahmen.\n"
-"{0}\n"
-"Details unter „Staat“."
-msgstr ""
-
-#: game/scripts/GameUi.cs:452
-msgid "Innere Ordnung: Stimmung der Gruppen nach ihrem Einfluss (je nach Verfassung), Schulden, Versorgung, Unruhen und Reichweite der Verwaltung. Unter 30 wachsen Siedlungen langsamer."
-msgstr ""
-
-#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:491
+#: game/scripts/GameUi.cs:532
 msgid "Erfolg erreicht: {0}! {1}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:546
+#: game/scripts/GameUi.cs:588
 msgid "Eine neue Epoche: {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:548
+#: game/scripts/GameUi.cs:590
 msgid "Neue Erkenntnisse sind im Forschungsbaum freigeschaltet, dazu neue Gesetze (z. B. Gewerbefreiheit, Schulpflicht, Spitäler) und mit dem Staatsrecht die Föderation."
 msgstr ""
 
-#: game/scripts/GameUi.cs:549
+#: game/scripts/GameUi.cs:591
 msgid "Forschung ansehen"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:573
+#: game/scripts/GameUi.cs:615
 msgid "Eine Lage: {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:576
+#: game/scripts/GameUi.cs:618
 msgid "Die Lage bleibt unter „Staat“, Reiter „Lagen & Vorhaben“ offen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:582
+#: game/scripts/GameUi.cs:624
 msgid "Ein neues Staatsvorhaben"
 msgstr ""
 
-#: game/scripts/GameUi.cs:585
+#: game/scripts/GameUi.cs:627
 msgid "Das Angebot bleibt unter „Staat“, Reiter „Lagen & Vorhaben“ offen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:592
+#: game/scripts/GameUi.cs:634
 msgid "Eine Forderung"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:593
+#: game/scripts/GameUi.cs:635
 msgid "Die {0} sind {1} und haben {2:0} % Einfluss. Sie fordern ein neues Gesetz."
 msgstr ""
 
-#: game/scripts/GameUi.cs:596
+#: game/scripts/GameUi.cs:638
 msgid "Die Forderung bleibt unter „Staat“ offen."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:604
+#: game/scripts/GameUi.cs:646
 msgid "Einladung: Staatenbund {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:605
+#: game/scripts/GameUi.cs:647
 msgid "Mitglieder: {0}. Abstimmungen: {1}."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:607
+#: game/scripts/GameUi.cs:649
 msgid "Austreten ist später möglich, kostet aber Ansehen bei allen Mitgliedern. Die Einladung verfällt nach {0} Tagen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:611
+#: game/scripts/GameUi.cs:653
 msgid "Die Einladung bleibt unter „Diplomatie“ offen."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:619
+#: game/scripts/GameUi.cs:661
 msgid "Abstimmung im Staatenbund {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:620
+#: game/scripts/GameUi.cs:662
 msgid "{0} beantragt: {1}."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:621
+#: game/scripts/GameUi.cs:663
 msgid "Gezählt wird {0}. Die Abstimmung endet nach {1} Tagen; wer nicht abstimmt, enthält sich."
 msgstr ""
 
-#: game/scripts/GameUi.cs:625 game/scripts/MainMenu.cs:382 game/scripts/TesterServices.cs:305
+#: game/scripts/GameUi.cs:667 game/scripts/MainMenu.cs:382 game/scripts/TesterServices.cs:305
 msgid "Später"
 msgstr ""
 
-#: game/scripts/GameUi.cs:625
+#: game/scripts/GameUi.cs:667
 msgid "Die Abstimmung bleibt unter „Diplomatie“ offen."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:700
+#: game/scripts/GameUi.cs:762
 msgid ""
 "{0}\n"
 "Klick: Staat umbenennen"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:711 game/scripts/GameUi.cs:716
+#: game/scripts/GameUi.cs:774 game/scripts/GameUi.cs:779
 msgid "Diplomatie ({0})"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:722
+#: game/scripts/GameUi.cs:785
 msgid "Staat ({0})"
 msgstr ""
 
-#: game/scripts/GameUi.cs:817 game/scripts/GameUi.cs:817 game/scripts/GameUi.cs:1012
+#: game/scripts/GameUi.cs:901 game/scripts/GameUi.cs:901 game/scripts/GameUi.cs:1096
 msgid "Umbenennen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:849
+#: game/scripts/GameUi.cs:933
 msgid "Übersicht"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:850
+#: game/scripts/GameUi.cs:934
 msgid "{0:N0} Einwohner · Lager: Nahrung {1:N0}, Baustoffe {2:N0}, Werkzeug {3:N0}, Tuch {4:N0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:851
+#: game/scripts/GameUi.cs:935
 msgid "Statthalter baut selbstständig (Schwerpunkt {0})."
 msgstr ""
 
-#: game/scripts/GameUi.cs:851
+#: game/scripts/GameUi.cs:935
 msgid "Statthalter aus: Bauaufträge nur von Hand."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:853
+#: game/scripts/GameUi.cs:937
 msgid " · {0} Gliedstaat"
 msgid_plural " · {0} Gliedstaaten"
 msgstr[0] ""
 msgstr[1] ""
 
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Staat …"
 msgstr ""
 
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Wirtschaft …"
 msgstr ""
 
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Forschung …"
 msgstr ""
 
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Sternsystem …"
 msgstr ""
 
-#: game/scripts/GameUi.cs:854
+#: game/scripts/GameUi.cs:938
 msgid "Welten des Systems und Kartenmodi ein-/ausblenden"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:858
+#: game/scripts/GameUi.cs:942
 msgid "{0} · {1} · {2:N0} Einw."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:859
+#: game/scripts/GameUi.cs:943
 msgid "Siedlerzüge ({0} von {1})"
 msgstr ""
 
-#: game/scripts/GameUi.cs:863
+#: game/scripts/GameUi.cs:947
 msgid "Siedler bleiben daheim (Wirtschaft › Ausbau: selbstständige Besiedlung ist aus)."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:865
+#: game/scripts/GameUi.cs:949
 msgid "Unterwegs ist niemand. In {0} sammeln sich junge Leute für einen neuen Ort ({1:0} von {2:0})."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:868
+#: game/scripts/GameUi.cs:952
 msgid "{0} in {1} · {2:0} Siedler · {3:0} %"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:870
+#: game/scripts/GameUi.cs:954
 msgid "Nächstes Siedlerziel: {0}. "
 msgstr ""
 
-#: game/scripts/GameUi.cs:870
+#: game/scripts/GameUi.cs:954
 msgid "Die nächste Siedlergruppe zieht dorthin."
 msgstr ""
 
-#: game/scripts/GameUi.cs:871
+#: game/scripts/GameUi.cs:955
 msgid "Erkundung"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:872
+#: game/scripts/GameUi.cs:956
 msgid "Jäger, Händler und Boote erkunden automatisch: {0} von {1} Gebieten bekannt."
 msgstr ""
 
-#: game/scripts/GameUi.cs:873
+#: game/scripts/GameUi.cs:957
 msgid "Noch keine anderen Staaten entdeckt."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:873
+#: game/scripts/GameUi.cs:957
 msgid "Bekannte Staaten: {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:874
+#: game/scripts/GameUi.cs:958
 msgid "Gelb schimmernde Regionen können deine Siedler erreichen. Klick: auswählen · Leertaste: Pause"
 msgstr ""
 
-#: game/scripts/GameUi.cs:884
+#: game/scripts/GameUi.cs:968
 msgid "Unerforschtes Gebiet"
 msgstr ""
 
-#: game/scripts/GameUi.cs:885
+#: game/scripts/GameUi.cs:969
 msgid "Noch unbekannt. Dein Staat erkundet automatisch von seinen Grenzen aus, je größer er ist, desto schneller."
 msgstr ""
 
-#: game/scripts/GameUi.cs:890
+#: game/scripts/GameUi.cs:974
 msgid "Provinz umbenennen (leer = generierter Name)"
 msgstr ""
 
-#: game/scripts/GameUi.cs:891 game/scripts/Hud.cs:180
+#: game/scripts/GameUi.cs:975 game/scripts/Hud.cs:184
 msgid "Landprovinz"
 msgstr ""
 
-#: game/scripts/GameUi.cs:891 game/scripts/Hud.cs:180
+#: game/scripts/GameUi.cs:975 game/scripts/Hud.cs:184
 msgid "Seegebiet"
 msgstr ""
 
-#: game/scripts/GameUi.cs:891 game/scripts/Hud.cs:180
+#: game/scripts/GameUi.cs:975 game/scripts/Hud.cs:184
 msgid "Binnensee"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:892
+#: game/scripts/GameUi.cs:976
 msgid " · ursprünglich {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:894 game/scripts/Hud.cs:187
+#: game/scripts/GameUi.cs:978 game/scripts/Hud.cs:191
 msgid " · Küste"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:898
+#: game/scripts/GameUi.cs:982
 msgid ""
 "Fruchtbarkeit: {0}\n"
 "Holz: {1}\n"
@@ -2170,527 +2277,523 @@ msgid ""
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:898
+#: game/scripts/GameUi.cs:982
 msgid ""
 "\n"
 "Fiebergefahr: {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:901
+#: game/scripts/GameUi.cs:985
 msgid "Bekannte Vorkommen: {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:902
+#: game/scripts/GameUi.cs:986
 msgid "Lagerstätten: unbekannt (Prospektoren brauchen Erkenntnisse wie Salzsieden oder Prospektion)"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:903
+#: game/scripts/GameUi.cs:987
 msgid "Keine bekannten Vorkommen (gesucht wird nach {0})"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:909
+#: game/scripts/GameUi.cs:993
 msgid "Naturwunder: {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:916
+#: game/scripts/GameUi.cs:1000
 msgid "Gehört zu {0}{1}{2}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:916
+#: game/scripts/GameUi.cs:1000
 msgid " (NPC-Staat, {0}, {1})"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:919
+#: game/scripts/GameUi.cs:1003
 msgid "Siedlung: {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:922
+#: game/scripts/GameUi.cs:1006
 msgid "Umland: Felder, Weiden und Wege zwischen den Siedlungen. Die Ernte und das Holz von hier gehen an die Siedlung, die Wege verbinden das Land."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:923
+#: game/scripts/GameUi.cs:1007
 msgid "Umland von {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:937
+#: game/scripts/GameUi.cs:1021
 msgid "{1:0} Siedler aus {2} gründen hier {3}: {4:0} % (noch etwa {0} Tag){5}"
 msgid_plural "{1:0} Siedler aus {2} gründen hier {3}: {4:0} % (noch etwa {0} Tage){5}"
 msgstr[0] ""
 msgstr[1] ""
 
-#: game/scripts/GameUi.cs:937
+#: game/scripts/GameUi.cs:1021
 msgid ""
 "\n"
 "Versorgung fehlt: Fortschritt verlangsamt!"
 msgstr ""
 
-#: game/scripts/GameUi.cs:938
+#: game/scripts/GameUi.cs:1022
 msgid "Besiedlung beendet."
 msgstr ""
 
-#: game/scripts/GameUi.cs:942
+#: game/scripts/GameUi.cs:1026
 msgid "Siedler zurückrufen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:943
+#: game/scripts/GameUi.cs:1027
 msgid "Die Siedler kehren heim, die mitgenommenen Vorräte sind verbraucht."
 msgstr ""
 
-#: game/scripts/GameUi.cs:947
+#: game/scripts/GameUi.cs:1031
 msgid "Freie Region: niemand beansprucht sie."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:949
+#: game/scripts/GameUi.cs:1033
 msgid "Achtung: Siedler von {0} roden hier ({1:0} %). Wer zuerst fertig ist, bekommt die Region."
 msgstr ""
 
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "sehr begehrt"
 msgstr ""
 
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "begehrt"
 msgstr ""
 
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "mittelmäßig"
 msgstr ""
 
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "wenig begehrt"
 msgstr ""
 
-#: game/scripts/GameUi.cs:953
+#: game/scripts/GameUi.cs:1037
 msgid "meiden Siedler"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:955
+#: game/scripts/GameUi.cs:1039
 msgid "Noch außer Reichweite (höchstens eine freie Region weit über Land oder {0:0} km über See)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:956
+#: game/scripts/GameUi.cs:1040
 msgid "Erreichbar über See."
 msgstr ""
 
-#: game/scripts/GameUi.cs:956
+#: game/scripts/GameUi.cs:1040
 msgid "Erreichbar über Land."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:957
+#: game/scripts/GameUi.cs:1041
 msgid "Bei Siedlern: {0}. {1}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:962
+#: game/scripts/GameUi.cs:1046
 msgid "Nächstes Siedlerziel: Die nächste Siedlergruppe zieht hierher, sobald die Region erreichbar ist."
 msgstr ""
 
-#: game/scripts/GameUi.cs:963
+#: game/scripts/GameUi.cs:1047
 msgid "Bevorzugt: Siedler ziehen lieber hierher als in andere Regionen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:964
+#: game/scripts/GameUi.cs:1048
 msgid "Gesperrt: Hier gründet niemand aus deinem Staat eine Siedlung."
 msgstr ""
 
-#: game/scripts/GameUi.cs:965
+#: game/scripts/GameUi.cs:1049
 msgid "Deine Siedler suchen sich ihr Ziel selbst. Du kannst sie lenken:"
 msgstr ""
 
-#: game/scripts/GameUi.cs:981
+#: game/scripts/GameUi.cs:1065
 msgid "Als nächstes Siedlerziel festlegen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:982
+#: game/scripts/GameUi.cs:1066
 msgid "Die nächste Siedlergruppe zieht gezielt hierher. Es gibt nur ein Ziel zur Zeit, ein neues ersetzt das alte."
 msgstr ""
 
-#: game/scripts/GameUi.cs:983
+#: game/scripts/GameUi.cs:1067
 msgid "Bevorzugt besiedeln"
 msgstr ""
 
-#: game/scripts/GameUi.cs:984
+#: game/scripts/GameUi.cs:1068
 msgid "Siedler ziehen lieber hierher als in andere Regionen, wählen aber weiter selbst."
 msgstr ""
 
-#: game/scripts/GameUi.cs:985
+#: game/scripts/GameUi.cs:1069
 msgid "Für Siedler sperren"
 msgstr ""
 
-#: game/scripts/GameUi.cs:986
+#: game/scripts/GameUi.cs:1070
 msgid "Niemand aus deinem Staat gründet hier eine Siedlung."
 msgstr ""
 
-#: game/scripts/GameUi.cs:987
+#: game/scripts/GameUi.cs:1071
 msgid "Markierung entfernen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:988
+#: game/scripts/GameUi.cs:1072
 msgid "Die Siedler entscheiden hier wieder selbst."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:994
+#: game/scripts/GameUi.cs:1078
 msgid "{0} hier"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1012 game/scripts/GameUi.cs:1167
+#: game/scripts/GameUi.cs:1096 game/scripts/GameUi.cs:1251
 msgid "Siedlung umbenennen"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1013
+#: game/scripts/GameUi.cs:1097
 msgid "{0}{1} · {2:N0} Einwohner"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1013
+#: game/scripts/GameUi.cs:1097
 msgid " · Hauptstadt"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1018
+#: game/scripts/GameUi.cs:1102
 msgid "Nächste Stufe ({0}) ab {1:N0} Einwohnern"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1019
+#: game/scripts/GameUi.cs:1103
 msgid "Höchste Stufe erreicht"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1021
+#: game/scripts/GameUi.cs:1105
 msgid "Provinz {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1023
+#: game/scripts/GameUi.cs:1107
 msgid "Besetzt von {0}: Die Werkstätten arbeiten nur mit 60 %."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1025
+#: game/scripts/GameUi.cs:1109
 msgid "Gliedstaat {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1025
+#: game/scripts/GameUi.cs:1109
 msgid " (Sitz der Landesregierung)"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1028
+#: game/scripts/GameUi.cs:1112
 msgid "Siedlung von {0}, einem {1}en Siedlerstaat (NPC)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1030
+#: game/scripts/GameUi.cs:1114
 msgid "Ihr kennt euch: Die Magazine handeln automatisch miteinander (siehe Wirtschaft › Handelsbericht)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1031
+#: game/scripts/GameUi.cs:1115
 msgid "Noch kein Kontakt."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1038
+#: game/scripts/GameUi.cs:1122
 msgid "Nahrung +{0:N0} / −{1:N0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1041
+#: game/scripts/GameUi.cs:1125
 msgid "Forschung +{0:0.#}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1042
+#: game/scripts/GameUi.cs:1126
 msgid "Pro Monat: {0} · Steuern +{1}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1046
+#: game/scripts/GameUi.cs:1130
 msgid "Umland: {0} · Felder und Wege bringen +{1:0} % Ernte"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1048
+#: game/scripts/GameUi.cs:1132
 msgid "Ab {0:0} Einwohnern entstehen ringsum kleine Dörfer."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1049
+#: game/scripts/GameUi.cs:1133
 msgid "Dörfer: {0} · etwa {1:N0} Einwohner leben in Dörfern"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1050
+#: game/scripts/GameUi.cs:1134
 msgid "{1}! Noch etwa {0} Monat, Tote bisher: {2:N0}."
 msgid_plural "{1}! Noch etwa {0} Monate, Tote bisher: {2:N0}."
 msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1053
+#: game/scripts/GameUi.cs:1137
 msgid "{1} ({2}): {0:N0} Toter{3}"
 msgid_plural "{1} ({2}): {0:N0} Tote{3}"
 msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1054
+#: game/scripts/GameUi.cs:1138
 msgid ", Schaden {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1056
+#: game/scripts/GameUi.cs:1140
 msgid "Siedler ziehen erst von hier los, wenn der Ort {0:0} Einwohner hat."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1057
+#: game/scripts/GameUi.cs:1141
 msgid "Eine Siedlergruppe von hier ist unterwegs."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1058
+#: game/scripts/GameUi.cs:1142
 msgid "Junge Leute ohne eigenes Land: {0:0} von {1:0} für einen neuen Ort."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1060
+#: game/scripts/GameUi.cs:1144
 msgid "Bauten · {0} von {1} Ausbaustufen belegt{2}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1060
+#: game/scripts/GameUi.cs:1144
 msgid " · nur {0:0} % der Stellen besetzt"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1062
+#: game/scripts/GameUi.cs:1146
 msgid "Noch keine Bauten: Die Siedler bestellen das freie Land."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1064
+#: game/scripts/GameUi.cs:1148
 msgid "{0} · Stufe {1} · {2} Arbeiter"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1068
+#: game/scripts/GameUi.cs:1152
 msgid "Im Bau: {1} (Stufe {2}), {3:0} %, noch {0} Tag{4}"
 msgid_plural "Im Bau: {1} (Stufe {2}), {3:0} %, noch {0} Tage{4}"
 msgstr[0] ""
 msgstr[1] ""
 
-#: game/scripts/GameUi.cs:1068
+#: game/scripts/GameUi.cs:1152
 msgid " · vom Statthalter"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1069
+#: game/scripts/GameUi.cs:1153
 msgid "Bau abgeschlossen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1073
+#: game/scripts/GameUi.cs:1157
 msgid "Bau abbrechen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1073
+#: game/scripts/GameUi.cs:1157
 msgid "Die Hälfte der Güter kommt zurück."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1075
+#: game/scripts/GameUi.cs:1159
 msgid "Ausbauen …"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1075
+#: game/scripts/GameUi.cs:1159
 msgid "Bauwerk wählen: Landwirtschaft, Rohstoffe, Werkstätten, Bildung, Lager und Hafen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1076
+#: game/scripts/GameUi.cs:1160
 msgid "Hier wird gerade gebaut."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1076
+#: game/scripts/GameUi.cs:1160
 msgid "Kein Bauplatz frei: Die Siedlung muss erst wachsen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1077
+#: game/scripts/GameUi.cs:1161
 msgid "Der Statthalter baut hier auch selbstständig nach Bedarf (Wirtschaft › Ausbau)."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1077
+#: game/scripts/GameUi.cs:1161
 msgid "Statthalter aus: Es wird nur gebaut, was du in Auftrag gibst."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1085
+#: game/scripts/GameUi.cs:1169
 msgid "Viele Kinder: {0} der Leute sind jünger als 15. Genaue Zahlen gibt es erst mit Kirchenbüchern."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1086
+#: game/scripts/GameUi.cs:1170
 msgid "Im letzten Monat: {0:0.#} Geburten, {1:0.#} Sterbefälle"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1088
+#: game/scripts/GameUi.cs:1172
 msgid ""
 "\n"
 "Kinder {0:P0} · Erwerbsfähige {1:P0} · Alte {2:P0} · Durchschnittsalter {3:0} Jahre"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1103 game/scripts/GameUi.cs:1125
+#: game/scripts/GameUi.cs:1187 game/scripts/GameUi.cs:1209
 msgid "{1}, unterwegs nach {2}, Ankunft in etwa {0} Tag"
 msgid_plural "{1}, unterwegs nach {2}, Ankunft in etwa {0} Tagen"
 msgstr[0] ""
 msgstr[1] ""
 
-#: game/scripts/GameUi.cs:1103
+#: game/scripts/GameUi.cs:1187
 msgid "unerforschtem Gebiet"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1105
+#: game/scripts/GameUi.cs:1189
 msgid "Selbstständig erkunden"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1108
+#: game/scripts/GameUi.cs:1192
 msgid "Rechtsklick auf eine Provinz: dorthin ziehen. Kundschafter decken dabei die Nachbargebiete auf."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1109 game/scripts/GameUi.cs:1133
+#: game/scripts/GameUi.cs:1193 game/scripts/GameUi.cs:1217
 msgid "Zur Übersicht"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1117
+#: game/scripts/GameUi.cs:1201
 msgid "{0:N0} Soldat · Ordnung {1:P0} · Stärke {2:N0}"
 msgid_plural "{0:N0} Soldaten · Ordnung {1:P0} · Stärke {2:N0}"
 msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1120
+#: game/scripts/GameUi.cs:1204
 msgid "In {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1121
+#: game/scripts/GameUi.cs:1205
 msgid ", in der Schlacht"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1122
+#: game/scripts/GameUi.cs:1206
 msgid ", auf dem Rückzug"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1123
+#: game/scripts/GameUi.cs:1207
 msgid ", Belagerung: Tag {0:0} von etwa {1:0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1127
+#: game/scripts/GameUi.cs:1211
 msgid "Befehl: {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1128 game/scripts/MilitaryWindow.cs:174
+#: game/scripts/GameUi.cs:1212 game/scripts/MilitaryWindow.cs:174
 msgid "Selbstständig"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1128 game/scripts/MilitaryWindow.cs:174
+#: game/scripts/GameUi.cs:1212 game/scripts/MilitaryWindow.cs:174
 msgid "Der Feldherr verteidigt bedrohte Regionen und greift im Krieg Kriegsziele an."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1130
+#: game/scripts/GameUi.cs:1214
 msgid "Das Heer handelt schon selbstständig."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1131
+#: game/scripts/GameUi.cs:1215
 msgid "Rechtsklick auf eine eigene Region: dort halten. Rechtsklick auf eine Region des Kriegsgegners: sie besetzen. Weg, Nachschub und Schlachten laufen von selbst."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1132
+#: game/scripts/GameUi.cs:1216
 msgid "Heer und Krieg …"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1132
+#: game/scripts/GameUi.cs:1216
 msgid "Alle Heere, Kriege und Friedensverhandlungen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1148
+#: game/scripts/GameUi.cs:1232
 msgid "Kein Spiel"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/GameUi.cs:1151 game/scripts/Main.Multiplayer.cs:138
+#: game/scripts/GameUi.cs:1235 game/scripts/Main.Multiplayer.cs:138
 msgid "Nicht möglich: {0}"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1174
+#: game/scripts/GameUi.cs:1258
 msgid "Provinz umbenennen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1175
+#: game/scripts/GameUi.cs:1259
 msgid "Generierten Namen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1195
+#: game/scripts/GameUi.cs:1279
 msgid "Einen neuen Staat gründen"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1196
+#: game/scripts/GameUi.cs:1280
 msgid "Eure Siedler erreichen eine unbekannte Welt. Gebt eurem Staat und der ersten Siedlung einen Namen. Die Vorschläge sind zufällig erzeugt und frei änderbar."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1202 game/scripts/Main.cs:1406
-msgid "Landeplatz wählen"
-msgstr ""
-
-#: game/scripts/GameUi.cs:1208 src/Worldfounders.Core/Simulation/GameSession.cs:210 src/Worldfounders.Core/Simulation/GameSession.cs:218
+#: game/scripts/GameUi.cs:1292 src/Worldfounders.Core/Simulation/GameSession.cs:210 src/Worldfounders.Core/Simulation/GameSession.cs:218
 msgid "Staatsname: "
 msgstr ""
 
-#: game/scripts/GameUi.cs:1209 src/Worldfounders.Core/Simulation/GameSession.cs:211 src/Worldfounders.Core/Simulation/GameSession.cs:219 src/Worldfounders.Core/Simulation/GameSession.cs:253
+#: game/scripts/GameUi.cs:1293 src/Worldfounders.Core/Simulation/GameSession.cs:211 src/Worldfounders.Core/Simulation/GameSession.cs:219 src/Worldfounders.Core/Simulation/GameSession.cs:253
 msgid "Siedlungsname: "
 msgstr ""
 
-#: game/scripts/GameUi.cs:1214
+#: game/scripts/GameUi.cs:1298
 msgid "Name des Staates"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1216
+#: game/scripts/GameUi.cs:1300
 msgid "Name der ersten Siedlung"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1218
+#: game/scripts/GameUi.cs:1302
 msgid "Ohne eigene Wahl erhält der Staat ein Standard-Wappen, das aus dem Namen entsteht."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1223
+#: game/scripts/GameUi.cs:1307
 msgid "Wappen gestalten oder Bild hochladen …"
 msgstr ""
 
-#: game/scripts/GameUi.cs:1229
+#: game/scripts/GameUi.cs:1313
 msgid "Standard-Wappen aus dem Namen."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1229
+#: game/scripts/GameUi.cs:1313
 msgid "Eigenes Bild als Logo."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1229
+#: game/scripts/GameUi.cs:1313
 msgid "Eigenes Wappen aus dem Editor."
 msgstr ""
 
-#: game/scripts/GameUi.cs:1243
+#: game/scripts/GameUi.cs:1327
 msgid "Zurück zum Hauptmenü"
 msgstr ""
 
-#: game/scripts/Hud.cs:51 game/scripts/MainMenu.cs:223 game/scripts/MainMenu.cs:969
+#: game/scripts/Hud.cs:51 game/scripts/MainMenu.cs:223 game/scripts/MainMenu.cs:971
 msgid "WORLDFOUNDERS"
 msgstr ""
 
@@ -2710,55 +2813,55 @@ msgstr ""
 msgid "Neuer zufälliger Seed"
 msgstr ""
 
-#: game/scripts/Hud.cs:83 game/scripts/MainMenu.cs:724
+#: game/scripts/Hud.cs:83 game/scripts/MainMenu.cs:726 game/scripts/MapOverlay.cs:89
 msgid "Kartenmodus"
 msgstr ""
 
-#: game/scripts/Hud.cs:85
+#: game/scripts/Hud.cs:85 game/scripts/MapOverlay.cs:53
 msgid "Gelände"
 msgstr ""
 
-#: game/scripts/Hud.cs:86
+#: game/scripts/Hud.cs:86 game/scripts/MapOverlay.cs:54
 msgid "Provinzen"
 msgstr ""
 
-#: game/scripts/Hud.cs:87
+#: game/scripts/Hud.cs:87 game/scripts/MapOverlay.cs:55
 msgid "Höhe"
 msgstr ""
 
-#: game/scripts/Hud.cs:88
+#: game/scripts/Hud.cs:88 game/scripts/MapOverlay.cs:56
 msgid "Temperatur"
 msgstr ""
 
-#: game/scripts/Hud.cs:91
+#: game/scripts/Hud.cs:92
 msgid "Grenzen anzeigen"
 msgstr ""
 
-#: game/scripts/Hud.cs:114
+#: game/scripts/Hud.cs:115
 msgid "Klick: Provinz wählen · Ziehen: drehen · Mausrad/Q/E: Zoom · WASD: drehen · L: Sonnenlicht · N: Ereignisse · F12: Screenshot"
 msgstr ""
 
-#: game/scripts/Hud.cs:128
+#: game/scripts/Hud.cs:132
 msgid "Seed: "
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:134
+#: game/scripts/Hud.cs:138
 msgid "System {0} · Stern Klasse {1} · {2} Himmelskörper"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:162
+#: game/scripts/Hud.cs:166
 msgid "Mond · Orbit {0:0} Planetenradien"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:162
+#: game/scripts/Hud.cs:166
 msgid "Planet · Orbit {0:0.00} AE"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:163
+#: game/scripts/Hud.cs:167
 msgid ""
 "{0}\n"
 "{1} · {2}\n"
@@ -2767,37 +2870,37 @@ msgid ""
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:169
+#: game/scripts/Hud.cs:173
 msgid ""
 "\n"
 "{0:N0} Zellen · {1} Landprovinzen · {2} Gewässer{3}\n"
 "Erzeugt in {4} ms"
 msgstr ""
 
-#: game/scripts/Hud.cs:169 game/scripts/Hud.cs:185
+#: game/scripts/Hud.cs:173 game/scripts/Hud.cs:189
 msgid "Kontinent"
 msgstr ""
 
-#: game/scripts/Hud.cs:169
+#: game/scripts/Hud.cs:173
 msgid "Kontinente"
 msgstr ""
 
-#: game/scripts/Hud.cs:169 game/scripts/Hud.cs:185
+#: game/scripts/Hud.cs:173 game/scripts/Hud.cs:189
 msgid "Insel"
 msgstr ""
 
-#: game/scripts/Hud.cs:169
+#: game/scripts/Hud.cs:173
 msgid "Inseln"
 msgstr ""
 
-#: game/scripts/Hud.cs:171
+#: game/scripts/Hud.cs:175
 msgid ""
 "\n"
 "Keine feste Oberfläche"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:187
+#: game/scripts/Hud.cs:191
 msgid ""
 "\n"
 "Gelände: {0}\n"
@@ -2808,14 +2911,14 @@ msgid ""
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:187
+#: game/scripts/Hud.cs:191
 msgid ""
 "\n"
 "Tiefe: {0:N0} m"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Hud.cs:187
+#: game/scripts/Hud.cs:191
 msgid ""
 "\n"
 "Höhe: {0:N0} m"
@@ -2852,6 +2955,40 @@ msgstr ""
 
 #: game/scripts/Intro.cs:123
 msgid "Taste oder Klick: überspringen"
+msgstr ""
+
+#: game/scripts/LexiconWindow.cs:71
+msgid "Begriff suchen …"
+msgstr ""
+
+#: game/scripts/LexiconWindow.cs:73 game/scripts/MainMenu.cs:473 game/scripts/MainMenu.cs:514 game/scripts/MainMenu.cs:560 game/scripts/MainMenu.cs:745 game/scripts/MainMenu.cs:835 game/scripts/MainMenu.cs:855 game/scripts/MainMenu.cs:955 game/scripts/MainMenu.cs:1073 game/scripts/MainMenu.cs:1084
+msgid "Zurück"
+msgstr ""
+
+#: game/scripts/LexiconWindow.cs:73
+msgid "Zum vorher gezeigten Begriff"
+msgstr ""
+
+#: game/scripts/LexiconWindow.cs:95
+msgid "F1 öffnet und schließt das Lexikon, Esc schließt. Das Spiel ist pausiert, solange dieses Fenster offen ist."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/LexiconWindow.cs:121
+msgid "{0} Treffer"
+msgid_plural "{0} Treffer"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/LexiconWindow.cs:121
+msgid "{0} Begriff"
+msgid_plural "{0} Begriffe"
+msgstr[0] ""
+msgstr[1] ""
+
+#: game/scripts/LexiconWindow.cs:212
+msgid "Siehe auch"
 msgstr ""
 
 #: game/scripts/LoadingScreen.cs:23
@@ -2932,6 +3069,10 @@ msgstr ""
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
 #: game/scripts/Main.Loading.cs:75
 msgid "Die Welt konnte nicht erzeugt werden: {0}"
+msgstr ""
+
+#: game/scripts/Main.MapModes.cs:36
+msgid "Dieser Kartenmodus zeigt Daten der Partie und geht erst nach der Landung."
 msgstr ""
 
 #: game/scripts/Main.Multiplayer.cs:50
@@ -3022,7 +3163,7 @@ msgstr ""
 msgid "Abweichung vom Gastgeber erkannt, der Spielstand wird neu abgeglichen."
 msgstr ""
 
-#: game/scripts/Main.Multiplayer.cs:145 game/scripts/MainMenu.cs:244 game/scripts/MainMenu.cs:788
+#: game/scripts/Main.Multiplayer.cs:145 game/scripts/MainMenu.cs:244 game/scripts/MainMenu.cs:790
 msgid "Mehrspieler"
 msgstr ""
 
@@ -3070,7 +3211,7 @@ msgstr ""
 msgid "Partie verlassen"
 msgstr ""
 
-#: game/scripts/Main.Multiplayer.cs:219 game/scripts/Main.cs:729
+#: game/scripts/Main.Multiplayer.cs:219 game/scripts/Main.cs:732
 msgid " · Enter: Vorschlag übernehmen"
 msgstr ""
 
@@ -3132,91 +3273,91 @@ msgid "Ich lande im Norden, lasst mir die Bucht frei!"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:134 game/scripts/MainMenu.cs:544
+#: game/scripts/Main.cs:136 game/scripts/MainMenu.cs:544
 msgid "Gespeichert als „{0}“."
 msgstr ""
 
-#: game/scripts/Main.cs:136 game/scripts/MainMenu.cs:521 game/scripts/SaveStore.cs:114
+#: game/scripts/Main.cs:138 game/scripts/MainMenu.cs:521 game/scripts/SaveStore.cs:114
 msgid "Spielstand"
 msgstr ""
 
-#: game/scripts/Main.cs:237 game/scripts/Main.cs:243
+#: game/scripts/Main.cs:241 game/scripts/Main.cs:247
 msgid "Eine neue Welt wird kartiert"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:260
+#: game/scripts/Main.cs:264
 msgid "System {0} mit {1} Welten. Heimatwelt {2}: {3} Landregionen, davon {4} an der Küste."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:334
+#: game/scripts/Main.cs:338
 msgid "Erzeuge {0} …"
 msgstr ""
 
-#: game/scripts/Main.cs:359
+#: game/scripts/Main.cs:363
 msgid "unbekannter Fehler"
 msgstr ""
 
-#: game/scripts/Main.cs:375
+#: game/scripts/Main.cs:379
 msgid "Klick: auswählen · Ziehen: drehen · Mausrad/Q/E: Zoom · Leertaste: Pause · +/−: Tempo · F5/F9: Speichern/Laden · Druck/F10: Bildschirmfoto"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:426
+#: game/scripts/Main.cs:430
 msgid "Bildschirmfoto gespeichert: {0}"
 msgstr ""
 
-#: game/scripts/Main.cs:459
+#: game/scripts/Main.cs:463
 msgid "Tag und Nacht aus: Licht folgt der Kamera"
 msgstr ""
 
-#: game/scripts/Main.cs:459
+#: game/scripts/Main.cs:463
 msgid "Tag und Nacht an"
 msgstr ""
 
-#: game/scripts/Main.cs:683
+#: game/scripts/Main.cs:686
 msgid "Spielstand geladen."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:690
+#: game/scripts/Main.cs:693
 msgid "Laden fehlgeschlagen: {0}"
 msgstr ""
 
-#: game/scripts/Main.cs:710
+#: game/scripts/Main.cs:713
 msgid "Wähle eine gelb markierte Küstenprovinz für die Landung · Enter: Vorschlag übernehmen"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:907
+#: game/scripts/Main.cs:910
 msgid "Automatisch gespeichert ({0})."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:918
+#: game/scripts/Main.cs:921
 msgid "Schnell gespeichert ({0})."
 msgstr ""
 
-#: game/scripts/Main.cs:928
+#: game/scripts/Main.cs:931
 msgid "Kein Schnellspeicherstand vorhanden (F5 speichert)."
 msgstr ""
 
-#: game/scripts/Main.cs:954 game/scripts/Main.cs:961
+#: game/scripts/Main.cs:957 game/scripts/Main.cs:964
 msgid "Spielstand wird geladen"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:982
+#: game/scripts/Main.cs:985
 msgid "Seed: {0}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:982
+#: game/scripts/Main.cs:985
 msgid "Phase: {0}"
 msgstr ""
 
-#: game/scripts/Main.cs:1014
+#: game/scripts/Main.cs:1017
 msgid ""
 "Worldfounders wurde beim letzten Mal unerwartet beendet.\n"
 "Was hast du kurz davor gemacht?\n"
@@ -3224,27 +3365,27 @@ msgid ""
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/Main.cs:1219
+#: game/scripts/Main.cs:1222
 msgid "Umgebung {0}: {1} Schleifen, {2}"
 msgstr ""
 
-#: game/scripts/Main.cs:1464
+#: game/scripts/Main.cs:1467
 msgid "Kap der Ankunft"
 msgstr ""
 
-#: game/scripts/Main.cs:1594
+#: game/scripts/Main.cs:1597
 msgid "Autotest: kurze Rückmeldung zu einer eigenen Aktion"
 msgstr ""
 
-#: game/scripts/Main.cs:1970
+#: game/scripts/Main.cs:1978
 msgid "Autotest: Erz wird früh knapp."
 msgstr ""
 
-#: game/scripts/Main.cs:1974
+#: game/scripts/Main.cs:1982
 msgid "Autotest"
 msgstr ""
 
-#: game/scripts/Main.cs:1985
+#: game/scripts/Main.cs:1993
 msgid "Erz wird früh knapp, Tuch fehlt. "
 msgstr ""
 
@@ -3295,15 +3436,15 @@ msgstr ""
 msgid "Über das Spiel"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:252 game/scripts/MainMenu.cs:920
+#: game/scripts/MainMenu.cs:252 game/scripts/MainMenu.cs:922
 msgid "Mitwirkende"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:253 game/scripts/MainMenu.cs:899
+#: game/scripts/MainMenu.cs:253 game/scripts/MainMenu.cs:901
 msgid "Was ist neu"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:262 game/scripts/MainMenu.cs:868
+#: game/scripts/MainMenu.cs:262 game/scripts/MainMenu.cs:870
 msgid "Beenden"
 msgstr ""
 
@@ -3327,7 +3468,7 @@ msgstr ""
 msgid "Laden"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:287 game/scripts/MainMenu.cs:839
+#: game/scripts/MainMenu.cs:287 game/scripts/MainMenu.cs:841
 msgid "Mitspieler einladen"
 msgstr ""
 
@@ -3485,10 +3626,6 @@ msgstr ""
 
 #: game/scripts/MainMenu.cs:459
 msgid "Bitte einen Seed eingeben."
-msgstr ""
-
-#: game/scripts/MainMenu.cs:473 game/scripts/MainMenu.cs:514 game/scripts/MainMenu.cs:560 game/scripts/MainMenu.cs:743 game/scripts/MainMenu.cs:833 game/scripts/MainMenu.cs:853 game/scripts/MainMenu.cs:953 game/scripts/MainMenu.cs:1071 game/scripts/MainMenu.cs:1082
-msgid "Zurück"
 msgstr ""
 
 #: game/scripts/MainMenu.cs:511
@@ -3695,450 +3832,544 @@ msgstr ""
 msgid "Rückblick alle zehn Jahre"
 msgstr ""
 
+#: game/scripts/MainMenu.cs:700
+msgid "Ratgeber für den Einstieg"
+msgstr ""
+
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:702
+#: game/scripts/MainMenu.cs:703
 msgid "Automatisch ({0})"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:708
+#: game/scripts/MainMenu.cs:709
 msgid "Community-Übersetzungen werden von Spielerinnen und Spielern erstellt und können unvollständig sein. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:709 game/scripts/MainMenu.cs:997
+#: game/scripts/MainMenu.cs:710 game/scripts/MainMenu.cs:999
 msgid "Sprache"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:712
+#: game/scripts/MainMenu.cs:713
 msgid "Steuerung"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:715
+#: game/scripts/MainMenu.cs:716
 msgid "Linksklick"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:715
+#: game/scripts/MainMenu.cs:716
 msgid "Region, Siedlung oder Einheit auswählen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:716
+#: game/scripts/MainMenu.cs:717
 msgid "Rechtsklick"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:716
+#: game/scripts/MainMenu.cs:717
 msgid "Ausgewählte Einheit bewegen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:717
+#: game/scripts/MainMenu.cs:718
 msgid "Ziehen / WASD / Pfeiltasten"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:717
+#: game/scripts/MainMenu.cs:718
 msgid "Globus drehen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:718
+#: game/scripts/MainMenu.cs:719
 msgid "Zoomen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:719
+#: game/scripts/MainMenu.cs:720
 msgid "Doppelklick"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:719
+#: game/scripts/MainMenu.cs:720
 msgid "Auf Region zentrieren"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:720
+#: game/scripts/MainMenu.cs:721
 msgid "Leertaste"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:720
+#: game/scripts/MainMenu.cs:721
 msgid "Pause / weiter"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:721
+#: game/scripts/MainMenu.cs:722
 msgid "+ / − (auch Ziffernblock)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:721
+#: game/scripts/MainMenu.cs:722
 msgid "Spielgeschwindigkeit schneller / langsamer"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:722
+#: game/scripts/MainMenu.cs:723
 msgid "Esc"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:722
+#: game/scripts/MainMenu.cs:723
 msgid "Auswahl aufheben, dann Spielmenü"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:723
-msgid "Schnellspeichern / Schnellladen"
+#: game/scripts/MainMenu.cs:724
+msgid "Lexikon aller Spielbegriffe"
 msgstr ""
 
 #: game/scripts/MainMenu.cs:725
+msgid "Schnellspeichern / Schnellladen"
+msgstr ""
+
+#: game/scripts/MainMenu.cs:727
 msgid "Tag und Nacht an/aus (aus: Licht folgt der Kamera)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:726
+#: game/scripts/MainMenu.cs:728
 msgid "Bildschirmfoto (Ordner „screenshots“ in den Spieldaten)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:743
+#: game/scripts/MainMenu.cs:745
 msgid "Änderungen verwerfen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:744
+#: game/scripts/MainMenu.cs:746
 msgid "Alle Einstellungen zurücksetzen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:789
+#: game/scripts/MainMenu.cs:791
 msgid "Spielt eine Partie gemeinsam, ohne Server: Einer ist Gastgeber, die anderen verbinden sich mit seinem Rechner. Jeder führt seinen eigenen Staat, die NPC-Staaten bleiben dabei. Das Tempo bestimmt der Gastgeber."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:792 game/scripts/MainMenu.cs:843
+#: game/scripts/MainMenu.cs:794 game/scripts/MainMenu.cs:845
 msgid "Dein Spielername"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:797
+#: game/scripts/MainMenu.cs:799
 msgid "Einer Partie beitreten"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:798
+#: game/scripts/MainMenu.cs:800
 msgid "Adresse des Gastgebers: Rechnername oder IP, optional mit Port (Vorgabe 24650)."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:804
+#: game/scripts/MainMenu.cs:806
 msgid "Bitte die Adresse des Gastgebers eingeben."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:814
+#: game/scripts/MainMenu.cs:816
 msgid "Kennwort"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:814
+#: game/scripts/MainMenu.cs:816
 msgid "Verbinden"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:817
+#: game/scripts/MainMenu.cs:819
 msgid "Gastgeber sein"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:818
+#: game/scripts/MainMenu.cs:820
 msgid "Starte eine neue Partie oder lade eine gespeicherte. Sie wird nach dem Start für Mitspieler geöffnet. Eine laufende Partie öffnest du jederzeit im Spielmenü (Esc) über „Mitspieler einladen“."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:821 game/scripts/MainMenu.cs:848
+#: game/scripts/MainMenu.cs:823 game/scripts/MainMenu.cs:850
 msgid "Kennwort für Mitspieler"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:830
+#: game/scripts/MainMenu.cs:832
 msgid "Neue Partie hosten"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:830
+#: game/scripts/MainMenu.cs:832
 msgid "Gespeicherte Partie hosten"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:840
+#: game/scripts/MainMenu.cs:842
 msgid "Öffnet diese Partie für bis zu sieben Mitspieler. Wer beitritt, landet mit einem eigenen Staat an einer freien Küste oder übernimmt einen Staat ohne Spieler. Solange jemand seinen Landeplatz wählt, wartet die Partie."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:846
+#: game/scripts/MainMenu.cs:848
 msgid "Port (UDP)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:849
+#: game/scripts/MainMenu.cs:851
 msgid "Gib Adresse und Kennwort an deine Mitspieler weiter. Ohne Kennwort kann jeder beitreten, der die Adresse kennt."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:853
+#: game/scripts/MainMenu.cs:855
 msgid "Partie öffnen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:866
+#: game/scripts/MainMenu.cs:868
 msgid "Mehrspieler beenden?"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:867
+#: game/scripts/MainMenu.cs:869
 msgid "Die Verbindung wird getrennt. Du spielst die Partie allein weiter; die Staaten der anderen bleiben ohne Spieler bestehen."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:879
+#: game/scripts/MainMenu.cs:881
 msgid "Spielername: "
 msgstr ""
 
-#: game/scripts/MainMenu.cs:892
+#: game/scripts/MainMenu.cs:894
 msgid "Keine Netzwerkadresse gefunden."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:892
+#: game/scripts/MainMenu.cs:894
 msgid "Deine Adressen im lokalen Netz: {0}"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:893
+#: game/scripts/MainMenu.cs:895
 msgid "Im selben Netz (LAN) reicht diese Adresse. Über das Internet braucht der Gastgeber eine Portweiterleitung (UDP) im Router oder ihr nutzt gemeinsam ein virtuelles LAN-Programm. Die Windows-Firewall fragt beim ersten Öffnen nach."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:900
+#: game/scripts/MainMenu.cs:902
 msgid "{0} · zuletzt umgesetzt"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:930
+#: game/scripts/MainMenu.cs:932
 msgid "Noch keine Einträge. Du testest mit? Schick deinen GitHub-Namen an ptest@robkas-playable.com, dann erscheinst du hier."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:952
+#: game/scripts/MainMenu.cs:954
 msgid "Mitmachen als Tester: ptest@robkas-playable.com · Content Creator: pcontent@robkas-playable.com"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:961
+#: game/scripts/MainMenu.cs:963
 msgid "Über Worldfounders"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:970
+#: game/scripts/MainMenu.cs:972
 msgid "{0} · Prototyp 5 „Bevölkerung und Gesundheit“"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:971
+#: game/scripts/MainMenu.cs:973
 msgid "Arbeitstitel · © 2026 Robkas Playable Studio"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:977
+#: game/scripts/MainMenu.cs:979
 msgid "Das Spiel"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:979
+#: game/scripts/MainMenu.cs:981
 msgid "Worldfounders ist eine Aufbau- und Staatensimulation auf einem 3D-Globus. Ab dem Jahr 1650 landen eure Pioniere auf einer unbekannten, unbewohnten Welt, nur mit dem, was ihre Schiffe tragen. Ihr erkundet das Land, besiedelt Region um Region, baut Siedlungen zu Städten aus und formt aus der Kolonie einen eigenen Staat, über die Epochen hinweg bis ins frühe Raumzeitalter."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:983
+#: game/scripts/MainMenu.cs:985
 msgid "Dieser Prototyp enthält: Welt- und Sternsystem-Generator, Staatsgründung mit eigenem Namen und Wappen, Landung, automatische Erkundung, selbstständige Besiedlung durch die Siedler, Bevölkerung mit Alterspyramide, Geburten und Sterbefällen, Gesundheitswesen und Seuchen, Landwirtschaft, Rohstoffe mit verborgenen Lagerstätten und Werkstätten als Güterkette, Ausbau der Siedlungen mit Statthalter, Forschung mit {0} Erkenntnissen in drei Epochen, Wetter und Katastrophen, Volkswirtschaft mit Haushalt und Kennzahlen, Bevölkerungsgruppen mit Forderungen und Unruhen, Gesetze, Verfassungen und Wahlen, Gliedstaaten, Staatenbünde, NPC-Siedlerstaaten mit Diplomatie, Verträgen und Handel mit Fracht und Zöllen, Heere, Kriege und Friedensschlüsse, Punktestand und Siegbedingungen, Siedlungsstufen sowie Spielstände und Einstellungen."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:986
+#: game/scripts/MainMenu.cs:988
 msgid "Entwicklung"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:987
+#: game/scripts/MainMenu.cs:989
 msgid "Studio"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:987
+#: game/scripts/MainMenu.cs:989
 msgid "Robkas Playable Studio"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:988 game/scripts/MainMenu.cs:996
+#: game/scripts/MainMenu.cs:990 game/scripts/MainMenu.cs:998
 msgid "Engine"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:988
+#: game/scripts/MainMenu.cs:990
 msgid "Godot Engine {0} (.NET-Version)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:989
+#: game/scripts/MainMenu.cs:991
 msgid "Programmiersprache"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:989
+#: game/scripts/MainMenu.cs:991
 msgid "C# auf .NET {0}"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:990
+#: game/scripts/MainMenu.cs:992
 msgid "Renderer"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:991
+#: game/scripts/MainMenu.cs:993
 msgid "System"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:993
+#: game/scripts/MainMenu.cs:995
 msgid "Eingesetzte Technologien"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:996
+#: game/scripts/MainMenu.cs:998
 msgid "Godot 4.8 (MIT-Lizenz)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:997
+#: game/scripts/MainMenu.cs:999
 msgid "C# auf .NET 10"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:998
+#: game/scripts/MainMenu.cs:1000
 msgid "Plattformen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:998
+#: game/scripts/MainMenu.cs:1000
 msgid "Windows und Linux, 64 Bit (Steam geplant)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:999
+#: game/scripts/MainMenu.cs:1001
 msgid "Simulation"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:999
+#: game/scripts/MainMenu.cs:1001
 msgid "eigene Simulationsbibliothek mit automatischen Tests"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1000
+#: game/scripts/MainMenu.cs:1002
 msgid "Forward+ (Vulkan / Direct3D 12) mit eigenen Shadern"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1001 game/scripts/MainMenu.cs:1036
+#: game/scripts/MainMenu.cs:1003 game/scripts/MainMenu.cs:1038
 msgid "Musik und Klänge"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1001
+#: game/scripts/MainMenu.cs:1003
 msgid "Kowalski Special · www.kowalski-special.com, synthetisch erzeugt"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1002 game/scripts/MainMenu.cs:1049
+#: game/scripts/MainMenu.cs:1004 game/scripts/MainMenu.cs:1051
 msgid "Datenschutz"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1002
+#: game/scripts/MainMenu.cs:1004
 msgid "kein Tracking; die anonyme Spielerzählung ist freiwillig"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1006
+#: game/scripts/MainMenu.cs:1008
 msgid "Systemanforderungen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1007
+#: game/scripts/MainMenu.cs:1009
 msgid "Minimum"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1007
+#: game/scripts/MainMenu.cs:1009
 msgid "Windows 10 64 Bit oder Linux (z. B. Ubuntu 22.04) · Zweikern-Prozessor ab etwa 2 GHz · 4 GB RAM · Grafik mit Vulkan 1.0 oder DirectX 12 (z. B. Intel UHD 620) · 500 MB Speicher · 1280×720"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1009
+#: game/scripts/MainMenu.cs:1011
 msgid "Empfohlen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1009
+#: game/scripts/MainMenu.cs:1011
 msgid "Windows 11 64 Bit oder aktuelles Linux · Vierkern-Prozessor ab etwa 3 GHz · 8 GB RAM · Grafikkarte mit 2 GB (z. B. GTX 1050 oder RX 560) · 1 GB Speicher · 1920×1080"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1011
+#: game/scripts/MainMenu.cs:1013
 msgid "Internet"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1011
+#: game/scripts/MainMenu.cs:1013
 msgid "nicht nötig (nur für Update-Prüfung und Feedback)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1013
+#: game/scripts/MainMenu.cs:1015
 msgid "Updates und Feedback"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1014
+#: game/scripts/MainMenu.cs:1016
 msgid "Noch nicht geprüft."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1014 game/scripts/TesterServices.cs:202
+#: game/scripts/MainMenu.cs:1016 game/scripts/TesterServices.cs:202
 msgid "Keine Update-Quelle eingestellt."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1017
+#: game/scripts/MainMenu.cs:1019
 msgid "Nach Updates suchen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1018
+#: game/scripts/MainMenu.cs:1020
 msgid "Feedback geben"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1019
+#: game/scripts/MainMenu.cs:1021
 msgid "Feedback-Ordner öffnen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1020
+#: game/scripts/MainMenu.cs:1022
 msgid "Protokolle öffnen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1024
+#: game/scripts/MainMenu.cs:1026
 msgid "Beim Start automatisch nach Updates suchen (fragt GitHub, dabei wird deine IP-Adresse übertragen)"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1031
+#: game/scripts/MainMenu.cs:1033
 msgid "Anonym als aktiver Spieler mitzählen (höchstens eine Meldung am Tag, ohne Kennung)"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:1038
+#: game/scripts/MainMenu.cs:1040
 msgid "{0}, „Kartenzimmer“ (Ladebildschirm) sowie alle Klänge und Umgebungsgeräusche: Kowalski Special · www.kowalski-special.com. Alles ist eigens für Worldfounders komponiert und vollständig synthetisch erzeugt, ohne Samples oder fremde Aufnahmen. © 2026 Kowalski Special."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1040
+#: game/scripts/MainMenu.cs:1042
 msgid "Hinweis zur Entwicklung"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1041
+#: game/scripts/MainMenu.cs:1043
 msgid "Bei der Entwicklung von Worldfounders kommen KI-gestützte Werkzeuge zum Einsatz."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1042
+#: game/scripts/MainMenu.cs:1044
 msgid "AI-assisted tools are used in the development of Worldfounders."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1044
+#: game/scripts/MainMenu.cs:1046
 msgid "Rechtliches"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:1045
+#: game/scripts/MainMenu.cs:1047
 msgid "Nutzungsbedingungen Fassung {0}{1}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MainMenu.cs:1045
+#: game/scripts/MainMenu.cs:1047
 msgid ", zugestimmt (Fassung {0})"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1047 game/scripts/MainMenu.cs:1079 game/scripts/Terms.cs:97
+#: game/scripts/MainMenu.cs:1049 game/scripts/MainMenu.cs:1081 game/scripts/Terms.cs:97
 msgid "Nutzungsbedingungen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1048
+#: game/scripts/MainMenu.cs:1050
 msgid "Creator-Richtlinie"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1050
+#: game/scripts/MainMenu.cs:1052
 msgid "Sicherheit"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1052
+#: game/scripts/MainMenu.cs:1054
 msgid "Lizenzen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1053
+#: game/scripts/MainMenu.cs:1055
 msgid "Dieses Spiel verwendet die Godot Engine, verfügbar unter der MIT-Lizenz. Copyright (c) 2014-present Godot Engine contributors; (c) 2007-2014 Juan Linietsky, Ariel Manzur. Godot-Logo von Andrea Calabró, lizenziert unter CC BY 4.0."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1056
+#: game/scripts/MainMenu.cs:1058
 msgid "Schriften für Chinesisch, Japanisch und Koreanisch: Noto Sans CJK von Adobe und Google, lizenziert unter der SIL Open Font License 1.1."
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1057
+#: game/scripts/MainMenu.cs:1059
 msgid "Übersetzungen: Robkas Playable Studio und die Community. Mitmachen: github.com/robka87owl/worldfounders-translations"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1061 game/scripts/MainMenu.cs:1065
+#: game/scripts/MainMenu.cs:1063 game/scripts/MainMenu.cs:1067
 msgid "Lizenztext der Godot Engine anzeigen"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1065
+#: game/scripts/MainMenu.cs:1067
 msgid "Lizenztext ausblenden"
 msgstr ""
 
-#: game/scripts/MainMenu.cs:1082 game/scripts/Terms.cs:113
+#: game/scripts/MainMenu.cs:1084 game/scripts/Terms.cs:113
 msgid "Im Browser öffnen"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:57 game/scripts/StateWindow.cs:35
+msgid "Bevölkerung"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:58
+msgid "Wohlstand"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:59 game/scripts/StateWindow.cs:263
+msgid "Stimmung"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:60 src/Worldfounders.Core/Simulation/Situations.cs:247
+msgid "Handel"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:61
+msgid "Wetter"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:93
+msgid "Tasten 1 bis 9 wechseln den Kartenmodus."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:302
+msgid "Tasten 1–9"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:321
+msgid "Einwohner je Siedlung, logarithmisch. Umland heller."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:322
+msgid "Wertschöpfung je Einwohner und Tag in Talern, wie sie ins BIP eingeht."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:323
+msgid "Innere Ordnung des Staates, 0 bis 100. Schraffiert: außer Reichweite der Verwaltung."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:324
+msgid "Handel des letzten Jahres in Talern auf seinen Wegen über Land und See."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:325
+msgid "Wetter heute in jeder erkundeten Region. Schraffiert: Sturm."
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:338
+msgid "noch kein Handel"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:349
+msgid "{0:N0} Einw."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:350
+msgid "{0:0.000} T/Kopf"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:351
+msgid "{0:0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:352
+msgid "{0:N0} T/Jahr"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:364
+msgid "{0}: {1}, {2:0} °C, {3:0.0} mm Regen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MapOverlay.cs:369
+msgid "{0} (Umland von {1}): {2}"
+msgstr ""
+
+#: game/scripts/MapOverlay.cs:370
+msgid "außer Reichweite der Verwaltung"
 msgstr ""
 
 #: game/scripts/MilitaryWindow.cs:20
@@ -4760,15 +4991,11 @@ msgstr ""
 msgid "Staat · {0}"
 msgstr ""
 
-#: game/scripts/StateWindow.cs:35
-msgid "Bevölkerung"
-msgstr ""
-
 #: game/scripts/StateWindow.cs:36
 msgid "Stände"
 msgstr ""
 
-#: game/scripts/StateWindow.cs:37
+#: game/scripts/StateWindow.cs:37 src/Worldfounders.Core/Simulation/Lexicon.cs:63
 msgid "Gesetze"
 msgstr ""
 
@@ -4987,10 +5214,6 @@ msgid "Anteil (geschätzt)"
 msgstr ""
 
 #: game/scripts/StateWindow.cs:263
-msgid "Stimmung"
-msgstr ""
-
-#: game/scripts/StateWindow.cs:263
 msgid "Einfluss"
 msgstr ""
 
@@ -5072,7 +5295,7 @@ msgstr ""
 msgid "Erfüllen"
 msgstr ""
 
-#: game/scripts/StateWindow.cs:336 src/Worldfounders.Core/Simulation/Situations.cs:250
+#: game/scripts/StateWindow.cs:336 src/Worldfounders.Core/Simulation/Breakdown.cs:150 src/Worldfounders.Core/Simulation/Situations.cs:250
 msgid "Geburten"
 msgstr ""
 
@@ -5523,6 +5746,152 @@ msgstr ""
 
 #: game/scripts/TrafficTab.cs:93
 msgid "Land"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WarningBar.cs:97
+msgid "+{0}"
+msgstr ""
+
+#: game/scripts/WarningBar.cs:100
+msgid "Klick: hinsehen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:75
+msgid "{0:N0} Einwohner in {1} {2}."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:76
+msgid "Details unter „Staat › Bevölkerung“."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:78
+msgid "Geburten und Todesfälle zählt erst, wer Kirchenbücher führt (Forschung)."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:83
+msgid "Natürliche Entwicklung seit Beginn der Zählung ({0} Monate): {1}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:84
+msgid "Natürliche Entwicklung der letzten zwölf Monate: {0}"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:85
+msgid "Ohne Ab- und Zuwanderung und ohne Siedlerzüge."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:92
+msgid "Noch ist kein Monat abgeschlossen."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:94
+msgid "Aufs Jahr gerechnet: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:95
+msgid "Letzter Monat: {0}"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:96
+msgid "Details unter „Wirtschaft“."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:107
+msgid "Lager: {0:N0} Nahrung."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:108
+msgid "Lager: {0:N0} Nahrung, reicht {1:0.#} Monate."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:109
+msgid "Nahrung im letzten Monat: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:120
+msgid ""
+"Gelehrte arbeiten an „{0}“ ({1}).\n"
+"{2}{3}\n"
+"{4} von {5} Erkenntnissen gewonnen. Details unter „Forschung“."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:120
+msgid ""
+"\n"
+"Voraussichtlich in {0} Monat (Durchbrüche kommen mal früher, mal später)."
+msgid_plural ""
+"\n"
+"Voraussichtlich in {0} Monaten (Durchbrüche kommen mal früher, mal später)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:124
+msgid "Forschungstempo: etwa {0:0.#} Punkte im Monat"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:125
+msgid " (letzter Monat {0:0.#})"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:126
+msgid "Unruhen der Gelehrten: Schulen und Etat bringen nur 60 %."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:135
+msgid "Stimmung der Siedler: Durchschnitt aller Bevölkerungsgruppen nach ihrer Größe. Unter 30 % sinken die Steuereinnahmen."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:136
+msgid "Nach Gruppen (Anteil an der Bevölkerung × Stimmung): {0:0} %"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:142
+msgid "{0}  {1}: {2} ({3:0})"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:143
+msgid " · UNRUHEN"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:146
+msgid "Was die Stimmung bewegt (Ziel {0:0} %, sie folgt jeden Monat ein Stück):"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:148
+msgid "Details unter „Staat“."
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:155
+msgid "Innere Ordnung: Stimmung der Gruppen nach ihrem Einfluss (je nach Verfassung), Schulden, Versorgung, Unruhen und Reichweite der Verwaltung. Unter 30 wachsen Siedlungen langsamer."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/WhyTooltips.cs:156
+msgid "Zielwert {0:0} (die Ordnung bewegt sich jeden Monat um 15 % des Abstands darauf zu):"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:170
+msgid "übrige"
+msgstr ""
+
+#: game/scripts/WhyTooltips.cs:171
+msgid "(keine nennenswerten Einflüsse)"
 msgstr ""
 
 #: src/Worldfounders.Core/Heraldry/Emblem.cs:100
@@ -5990,6 +6359,91 @@ msgstr ""
 msgid "50.000 Einwohner"
 msgstr ""
 
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:108
+msgid "Stimmung der Gruppen nach ihrem Einfluss"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:109
+msgid "Grundwert"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:110
+msgid "Schulden über 60 % des BIP"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:111
+msgid "Hunger im letzten Monat"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:112
+msgid "Gesetze, Lagen und Großbauten"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:113
+msgid "Gruppen in Unruhe"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:114
+msgid "Siedlungen außer Reichweite der Verwaltung"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:115
+msgid "fehlende Gliedstaaten für die Verfassung"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:116 src/Worldfounders.Core/Simulation/GameSession.Society.cs:447
+msgid "Kriegsmüdigkeit"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:117
+msgid "Überdehnung des Staates"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:118
+msgid "Wachen und Ordnungskräfte"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:152
+msgid "Todesfälle: {0}"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:180
+msgid "Grundforschung der Bevölkerung"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:181
+msgid "Gelehrte in Schulen und Akademien"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:182 src/Worldfounders.Core/Simulation/GameSession.Society.cs:419
+msgid "Forschungsetat"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:184
+msgid "Papier und Glas für die Gelehrten"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:185 src/Worldfounders.Core/Simulation/Diplomacy.cs:36
+msgid "Forschungsabkommen"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:210
+msgid "Erzeugung"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:211
+msgid "Verbrauch"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:212
+msgid "Zukäufe der Magazine"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Breakdown.cs:213 src/Worldfounders.Core/Simulation/Economy.cs:171
+msgid "Verkäufe der Magazine"
+msgstr ""
+
 #: src/Worldfounders.Core/Simulation/Buildings.cs:67
 msgid "Gutshof"
 msgstr ""
@@ -6323,10 +6777,6 @@ msgstr ""
 msgid "Geologenaustausch"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/Diplomacy.cs:36
-msgid "Forschungsabkommen"
-msgstr ""
-
 #: src/Worldfounders.Core/Simulation/Diplomacy.cs:37
 msgid "Nichtangriffspakt"
 msgstr ""
@@ -6639,10 +7089,6 @@ msgstr ""
 msgid "Steuern"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/Economy.cs:171
-msgid "Verkäufe der Magazine"
-msgstr ""
-
 #: src/Worldfounders.Core/Simulation/Economy.cs:173
 msgid "Einheiten"
 msgstr ""
@@ -6938,7 +7384,7 @@ msgid "Im Krieg gibt es keine Abkommen; erst Frieden schließen."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:323 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:409 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:57 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:31 src/Worldfounders.Core/Simulation/GameSession.Society.cs:67 src/Worldfounders.Core/Simulation/GameSession.Society.cs:97 src/Worldfounders.Core/Simulation/GameSession.Society.cs:168 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:539
+#: src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:323 src/Worldfounders.Core/Simulation/GameSession.Commerce.cs:409 src/Worldfounders.Core/Simulation/GameSession.Industry.cs:57 src/Worldfounders.Core/Simulation/GameSession.Leagues.cs:31 src/Worldfounders.Core/Simulation/GameSession.Society.cs:67 src/Worldfounders.Core/Simulation/GameSession.Society.cs:97 src/Worldfounders.Core/Simulation/GameSession.Society.cs:168 src/Worldfounders.Core/Simulation/GameSession.Ways.cs:539 src/Worldfounders.Core/Simulation/Lexicon.cs:224 src/Worldfounders.Core/Simulation/Lexicon.cs:308
 msgid "Braucht die Erkenntnis „{0}“."
 msgstr ""
 
@@ -7202,12 +7648,12 @@ msgid "{0}: Die Staatskasse ist leer, der Kolonierat nimmt einen Kredit auf."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:170
+#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:189
 msgid "Erstkontakt mit {0} ({1}er Siedlerstaat). Diplomatische Anfragen folgen; mit einem Handelsabkommen handeln die Magazine automatisch miteinander."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:337
+#: src/Worldfounders.Core/Simulation/GameSession.Economy.cs:356
 msgid "Der Kämmerer meldet: Die Staatskasse reicht für {0} Jahre Ausgaben. Niedrigere Steuern heben die Zustimmung, Gesetze zu Armenpflege, Bildung und Gesundheit verbessern die Versorgung."
 msgstr ""
 
@@ -7484,12 +7930,12 @@ msgid "{0}: {1} ist bereit (du hast jetzt {2} {3})."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:451
+#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:482
 msgid " Neu baubar: {0}."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:452
+#: src/Worldfounders.Core/Simulation/GameSession.Industry.cs:483
 msgid "Erkenntnis gewonnen: {0}. {1}{2}"
 msgstr ""
 
@@ -7999,210 +8445,202 @@ msgstr ""
 msgid "Ohne genug Gliedstaaten fehlt der {0} die Grundlage: Die Ordnung leidet, bis wieder Gliedstaaten bestehen."
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:399
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:395
 msgid "Lebenslage (Nahrung, Tuch, Arbeit, Preise, Abgaben)"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:400
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:396
 msgid "Größe des Staates"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:404
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:400
 msgid "Abgaben auf die Ernte"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:405
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:401
 msgid "volle Kornspeicher"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:408
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:404
 msgid "Werkzeug vorhanden"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:408
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:404
 msgid "kein Werkzeug"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:410 src/Worldfounders.Core/Simulation/GameSession.Society.cs:417
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:406 src/Worldfounders.Core/Simulation/GameSession.Society.cs:413
 msgid "Außenzoll des Staatenbunds"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:415
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:411
 msgid "keine Handelspartner"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:415
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:411
 msgid "{0} Handelspartner"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:416
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:412
 msgid "gemeinsamer Markt im Staatenbund"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:423
-msgid "Forschungsetat"
-msgstr ""
-
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:424
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:420
 msgid "Schulen und Akademien"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:424
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:420
 msgid "keine Schulen"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:428
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:424
 msgid "Abgaben (sie zahlen am meisten)"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:429
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:425
 msgid "Ruhe und Ordnung"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:429
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:425
 msgid "unsichere Ordnung"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:437
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:433
 msgid "Versorgung {0} ({1:0} %)"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:441
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:437
 msgid "Verfassung ({0})"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:445
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:441
 msgid "Gesetz: {0}"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:447
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:443
 msgid "Entscheidungen der Regierung (dafür)"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:447
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:443
 msgid "Entscheidungen der Regierung (dagegen)"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:448
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:444
 msgid "erfüllte Forderungen"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:448
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:444
 msgid "übergangene Forderungen"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:451
-msgid "Kriegsmüdigkeit"
-msgstr ""
-
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:452
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:448
 msgid "Männer unter Waffen"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:453
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:449
 msgid "Krieg stört den Handel"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:454
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:450
 msgid "Offiziersstellen im Krieg"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:469
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:465
 msgid "{0}: Die {1} beruhigen sich wieder."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:479
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:475
 msgid "Unruhen in {0}: Die {1} sind aufgebracht. {2}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:530
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:526
 msgid "{0:N0} Siedler aus {1} zieht zu uns: Bei uns lebt es sich besser."
 msgid_plural "{0:N0} Siedler aus {1} ziehen zu uns: Bei uns lebt es sich besser."
 msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:531
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:527
 msgid "{0:N0} Siedler wandert nach {1} aus, wo die Menschen zufriedener sind."
 msgid_plural "{0:N0} Siedler wandern nach {1} aus, wo die Menschen zufriedener sind."
 msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:533
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:529
 msgid "{0:N0} unzufriedener Siedler verlässt das Land."
 msgid_plural "{0:N0} unzufriedene Siedler verlassen das Land."
 msgstr[0] ""
 msgstr[1] ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:544
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:540
 msgid "{0}: Regierung mit {1:0} % Zustimmung bestätigt."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:546
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:542
 msgid "Wahlen in {0}: Die Regierung wird bestätigt."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:557
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:553
 msgid " Die neue Regierung beschließt: {0}."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:559
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:555
 msgid "{0}: Regierung abgewählt ({1:0} % Zustimmung).{2}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:560
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:556
 msgid "Wahlen in {0}: Die Regierung wird abgewählt.{1}"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:597
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:593
 msgid "Senkung der Abgaben um {0:0} Prozentpunkte"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:624
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:620
 msgid "Die {0} fordern: {1}."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:637
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:633
 msgid "Forderung der {0} erfüllt: {1}."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:643
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:639
 msgid "Die Forderung der {0} ({1}) blieb unbeantwortet. Sie fühlen sich übergangen."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:644
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:640
 msgid "Forderung der {0} abgelehnt ({1}). Ihre Stimmung sinkt."
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:686
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:682
 msgid "{0}: „{1}“ {2} und {3} Erkenntnisse der {4} ({5} gewonnen)"
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:686
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:682
 msgid "fehlt"
 msgstr ""
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:697
+#: src/Worldfounders.Core/Simulation/GameSession.Society.cs:693
 msgid "{0} tritt in die {1} ein. {2}"
 msgstr ""
 
@@ -8697,6 +9135,338 @@ msgstr ""
 
 #: src/Worldfounders.Core/Simulation/Leagues.cs:109
 msgid "Gemeinsamer Außenzoll: Mitglieder kaufen bei Staaten außerhalb des Bundes nur noch, wenn wirklich Mangel herrscht. Das schützt das Handwerk der Mitglieder."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:60
+msgid "Güter"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:64
+msgid "Regierungsformen"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:65
+msgid "Bevölkerungsgruppen"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:66
+msgid "Krankheiten"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:67
+msgid "Epochen"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:103
+msgid "Getreide, Fisch und Fleisch: der Grundbedarf aller Einwohner. Wer satt ist, gründet Familien; bei Hunger sterben Menschen und die Bevölkerung schrumpft."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:104
+msgid "Bau- und Brennholz vom freien Land und aus Holzfällereien. Rohstoff für Baustoffe, Werkzeug, Hausrat, Glas und Papier."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:105
+msgid "Eisenerz aus Bergland und Bergwerken. Schmieden machen daraus Werkzeug, Eisenhütten Stahl."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:106
+msgid "Wolle und Flachs aus Schäfereien. Webereien verarbeiten sie zu Tuch."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:107
+msgid "Balken, Bretter und Ziegel aus der Sägemühle. Jeder Bau, jede neue Siedlung und der Unterhalt der Orte brauchen sie."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:108
+msgid "Äxte, Pflüge und Hämmer aus der Schmiede. Mit Werkzeug arbeiten alle Siedler ergiebiger; es nutzt sich ab und muss nachkommen."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:109
+msgid "Stoff für Kleidung aus der Weberei. Tuch macht die Siedler zufriedener, Lumpen gehen in die Papiermühle."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:110
+msgid "Zum Pökeln und für die Glashütten. Kommt nur aus einem entdeckten Salzvorkommen."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:111
+msgid "Rotes Metall für Kessel und Pfannen. Kommt nur aus einem entdeckten Kupfervorkommen; die Kupferschmiede macht daraus Hausrat."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:112
+msgid "Edelmetall für Münzen und den Handel. Kommt nur aus einem entdeckten Silbervorkommen; die Münzstätte prägt daraus Taler."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:113
+msgid "Steinkohle aus entdeckten Flözen. Heißeres Feuer für Schmieden und Glashütten, unverzichtbar für Eisenhütten und Maschinenfabriken."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:114
+msgid "Kessel, Pfannen und Lampen aus der Kupferschmiede. Ein Konsumgut, das die Siedler zufriedener macht."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:115
+msgid "Aus Getreide gebraut. Bier macht die Siedler zufriedener und verkauft sich gut."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:116
+msgid "Fensterglas für die Städte, Linsen und Gefäße für die Gelehrten. Kommt aus der Glashütte."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:117
+msgid "Aus Lumpen und Holz gestampft. Mit Papier forschen die Gelehrten schneller und die Verwaltung arbeitet billiger."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:118
+msgid "Aus Erz und Kohle in der Eisenhütte. Grundstoff für Maschinen und Eisenbahnen der Dampfzeit."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:119
+msgid "Dampfmaschinen aus der Maschinenfabrik. Mit ihnen arbeiten alle Werkstätten bis zu 30 % mehr; sie verschleißen und müssen ersetzt werden."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:120
+msgid "Das Geld der Staatskasse. Es kommt aus Steuern, Handel und Münzstätten und bezahlt Bauten, Verwaltung, Gesetze und das Heer."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:189
+msgid "Geld, ohne Lagergrenze."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:190
+msgid "Rohgut (kommt vom Land oder aus einem Vorkommen)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:190
+msgid "Verarbeitetes Gut (kommt aus einer Werkstatt)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:191
+msgid "Auch Siedler auf dem freien Land erzeugen etwas davon."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:196
+msgid "Vorkommen: {0}. Erkennbar mit „{1}“."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:199
+msgid "Hergestellt in: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:200
+msgid "Verbraucht in: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:214
+msgid "Bereich: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:215
+msgid "Kosten Stufe 1: {0} · Bauzeit {1} Tage"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:216
+msgid "Arbeiter je Stufe: {0} · höchste Stufe: {1}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:218
+msgid "Erst ab Ortsgröße: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:219
+msgid "Verbraucht: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:220
+msgid "Stellt her: {0}"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:227
+msgid "Von Anfang an baubar."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:240
+msgid "Feld: {0} · Epoche: {1}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:241
+msgid "Grundkosten: {0:N0} Forschungspunkte"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:243 src/Worldfounders.Core/Simulation/Lexicon.cs:303
+msgid "Wirkung: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:244
+msgid "Eröffnet: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:248
+msgid "Voraussetzung: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:254
+msgid "Schlüsselerkenntnis für die {0}."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:263
+msgid "Führt zu: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:280
+msgid "({0})"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:284
+msgid "Braucht: {0}."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:287
+msgid "Eine Änderung kostet Taler (mindestens {0:N0}) und ist frühestens nach {1} Monaten wieder möglich."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:300
+msgid "Gesetzesbereiche: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:304
+msgid "Wahlen alle {0} Jahre."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:311
+msgid "Braucht mindestens {0} Gliedstaat."
+msgid_plural "Braucht mindestens {0} Gliedstaaten."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:313
+msgid "Eine Verfassung ist ab {0:N0} Einwohnern und {1} Siedlungen möglich, danach höchstens alle {2} Jahre ein Wechsel."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:326
+msgid "Unter {0:0} Zufriedenheit stellt die Gruppe Forderungen, drei Monate unter {1:0} erhebt sie sich."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:327
+msgid "Unruhe: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:341
+msgid "Übertragung: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:342
+msgid "Wo: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:343
+msgid "Gefahr: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:344
+msgid "Was hilft: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:346
+msgid "Ein Ausbruch dauert etwa {0} Monat."
+msgid_plural "Ein Ausbruch dauert etwa {0} Monate."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:347
+msgid "Überlebende sind {0} Jahr lang geschützt."
+msgid_plural "Überlebende sind {0} Jahre lang geschützt."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:348
+msgid "Tritt in dieser Fassung des Spiels noch nicht auf."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:352
+msgid "Eine Krankheit dieser Welt, übertragen durch {0}."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:366
+msgid "Beginnt mit der Schlüsselerkenntnis „{0}“ und {1} weiteren Erkenntnissen der vorigen Epoche."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:369
+msgid "Jede Partie beginnt in dieser Epoche."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:370
+msgid "{0} Erkenntnis gehört zu dieser Epoche."
+msgid_plural "{0} Erkenntnisse gehören zu dieser Epoche."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:372
+msgid "Großbauten: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:385
+msgid "Ab der {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:386
+msgid "Kosten: {0:N0} Taler und {1:N0} Baustoffe, Bauzeit mindestens {2} Monate"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:388
+msgid "Nur einmal auf der Welt: Wer zuerst fertig ist, gewinnt; die anderen bekommen die Hälfte der Taler zurück. Bausiedlung mit mindestens {0:N0} Einwohnern."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:390
+msgid "Nur in einer Küstensiedlung."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:401
+msgid "Wirkung für den Staat, dem die Region gehört: {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Lexicon.cs:402
+msgid "Wird beim Erkunden entdeckt; der erste Entdecker gewinnt {0:N0} Ansehen."
 msgstr ""
 
 #: src/Worldfounders.Core/Simulation/Military.cs:183
@@ -9923,7 +10693,7 @@ msgstr ""
 msgid "Spielstand ist beschädigt oder wurde verändert."
 msgstr ""
 
-#: src/Worldfounders.Core/Simulation/Situations.cs:125
+#: src/Worldfounders.Core/Simulation/Situations.cs:125 src/Worldfounders.Core/Simulation/Warnings.cs:103
 msgid "Seuche"
 msgstr ""
 
@@ -10174,10 +10944,6 @@ msgstr ""
 
 #: src/Worldfounders.Core/Simulation/Situations.cs:245
 msgid "Ernten"
-msgstr ""
-
-#: src/Worldfounders.Core/Simulation/Situations.cs:247
-msgid "Handel"
 msgstr ""
 
 #: src/Worldfounders.Core/Simulation/Situations.cs:253
@@ -10743,6 +11509,93 @@ msgstr ""
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
 #: src/Worldfounders.Core/Simulation/StartOptions.cs:105
 msgid ", Ende {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:79
+msgid "Die Nahrung in den Magazinen reicht nur noch {0:0.0} Monate. Mehr Höfe und Fischerei bauen (Wirtschaft › Ausbau), Handelsabkommen für Zukäufe schließen oder die Abgaben senken."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:85
+msgid "Geldnot"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:87
+msgid "Schulden von {0} und kaum Reserve. Der Kolonierat leiht weiter zu 0,4 % Zinsen im Monat. Steuern anheben, Unterhalt senken oder Bauaufträge zurückstellen (Wirtschaft › Haushalt)."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:88
+msgid "Die Jahresbilanz ist {0}; die Schatzkammer ({1}) reicht so kein Jahr mehr. Steuern, Unterhalt und Heer prüfen (Wirtschaft › Haushalt)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:93
+msgid "Unruhen"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:94
+msgid "In Unruhe: {0}. Unruhen kosten Ordnung und Steuern. Forderungen der Gruppe erfüllen oder Gesetze ändern (Staat › Stände)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:97
+msgid "Ordnung niedrig"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:98
+msgid "Ordnung {0:0}/100: Siedlungen wachsen langsamer. Ursachen sind unzufriedene Gruppen, Schulden, schlechte Versorgung und zu viele Siedlungen für die Verwaltung."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:104
+msgid "{0} in {1}. Heilstube, Brunnen, Spital und Quarantäne helfen (Staat › Versorgung & Gesundheit)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:111
+msgid "Forschung ruht"
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:112
+msgid "Die Gelehrten haben kein Ziel. Im Fenster „Forschung“ eine Erkenntnis wählen."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:116
+msgid "Verwaltung überlastet"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:117
+msgid "{0} Siedlungen mehr, als die Verwaltung trägt (Grenze {1}): weniger Steuern und Ordnung. Gliedstaaten bilden (Staat › Gliedstaaten) oder Verwaltungs-Erkenntnisse erforschen."
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:123
+msgid "Krieg mit {0}"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:124
+msgid "Kriegsstand {0:+0;-0;0} aus deiner Sicht, {1} Schlachten. Heeren Ziele geben oder Frieden anbieten (Heer)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:128
+msgid "Großbau stockt"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:129
+msgid "„{0}“ kommt seit {1} Monaten nicht voran: Es fehlen Taler oder Baustoffe (Ruhm › Großbauten)."
+msgstr ""
+
+#: src/Worldfounders.Core/Simulation/Warnings.cs:134
+msgid "Lager voll"
+msgstr ""
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: src/Worldfounders.Core/Simulation/Warnings.cs:135
+msgid "{0}: Die Lager sind voll (Grenze {1:N0}), was darüber hinausgeht, verdirbt. Lagerhäuser bauen oder Überschuss verkaufen (Wirtschaft › Lager & Handel)."
 msgstr ""
 
 #: src/Worldfounders.Core/Simulation/Ways.cs:144
