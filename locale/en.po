@@ -348,11 +348,11 @@ msgstr "Accept and pay {0}"
 msgid "Annehmen"
 msgstr "Accept"
 
-#: game/scripts/DiplomacyWindow.cs:24 game/scripts/DiplomacyWindow.cs:89 game/scripts/DiplomacyWindow.cs:98 game/scripts/DiplomacyWindow.cs:201 game/scripts/EconomyWindow.cs:307 game/scripts/GameUi.cs:658 game/scripts/MilitaryWindow.cs:59 game/scripts/MilitaryWindow.cs:355 game/scripts/StateWindow.cs:321 src/Worldfounders.Core/Simulation/Situations.cs:156 src/Worldfounders.Core/Simulation/Situations.cs:189
+#: game/scripts/DiplomacyWindow.cs:24 game/scripts/DiplomacyWindow.cs:89 game/scripts/DiplomacyWindow.cs:98 game/scripts/DiplomacyWindow.cs:201 game/scripts/EconomyWindow.cs:307 game/scripts/GameUi.cs:658 game/scripts/MilitaryWindow.cs:59 game/scripts/MilitaryWindow.cs:357 game/scripts/StateWindow.cs:321 src/Worldfounders.Core/Simulation/Situations.cs:156 src/Worldfounders.Core/Simulation/Situations.cs:189
 msgid "Ablehnen"
 msgstr "Decline"
 
-#: game/scripts/DiplomacyWindow.cs:25 game/scripts/GameUi.cs:624 game/scripts/GameUi.cs:633 game/scripts/GameUi.cs:644 game/scripts/GameUi.cs:659 game/scripts/MilitaryWindow.cs:356
+#: game/scripts/DiplomacyWindow.cs:25 game/scripts/GameUi.cs:624 game/scripts/GameUi.cs:633 game/scripts/GameUi.cs:644 game/scripts/GameUi.cs:659 game/scripts/MilitaryWindow.cs:358
 msgid "Später entscheiden"
 msgstr "Decide later"
 
@@ -675,7 +675,7 @@ msgstr " · already in a league"
 msgid "Gründen"
 msgstr "Found"
 
-#: game/scripts/DiplomacyWindow.cs:292 game/scripts/EmblemEditor.cs:102 game/scripts/Feedback.cs:221 game/scripts/MainMenu.cs:365 game/scripts/MainMenu.cs:870 game/scripts/MilitaryWindow.cs:338 game/scripts/NameDialog.cs:40
+#: game/scripts/DiplomacyWindow.cs:292 game/scripts/EmblemEditor.cs:102 game/scripts/Feedback.cs:221 game/scripts/MainMenu.cs:365 game/scripts/MainMenu.cs:870 game/scripts/MilitaryWindow.cs:340 game/scripts/NameDialog.cs:40
 msgid "Abbrechen"
 msgstr "Cancel"
 
@@ -2745,7 +2745,7 @@ msgstr ", siege: day {0:0} of about {1:0}"
 msgid "Befehl: {0}"
 msgstr "Order: {0}"
 
-#: game/scripts/GameUi.cs:1220 game/scripts/GameUi.cs:1238 game/scripts/MilitaryWindow.cs:180 game/scripts/MilitaryWindow.cs:250
+#: game/scripts/GameUi.cs:1220 game/scripts/GameUi.cs:1238 game/scripts/MilitaryWindow.cs:180 game/scripts/MilitaryWindow.cs:252
 msgid "Selbstständig"
 msgstr "On its own"
 
@@ -2781,7 +2781,7 @@ msgid_plural ", Ankunft in etwa {0} Tagen"
 msgstr[0] ", arriving in about {0} day"
 msgstr[1] ", arriving in about {0} days"
 
-#: game/scripts/GameUi.cs:1238 game/scripts/MilitaryWindow.cs:250
+#: game/scripts/GameUi.cs:1238 game/scripts/MilitaryWindow.cs:252
 msgid "Der Admiral bleibt im Frieden im Hafen, vertreibt im Krieg feindliche Flotten vor unserer Küste und sperrt Häfen des Gegners, wenn wir stärker sind."
 msgstr "In peacetime the admiral stays in port; in war they drive enemy fleets from our coast and blockade the enemy’s ports when we are stronger."
 
@@ -2789,11 +2789,11 @@ msgstr "In peacetime the admiral stays in port; in war they drive enemy fleets f
 msgid "Die Flotte handelt schon selbstständig."
 msgstr "The fleet already acts on its own."
 
-#: game/scripts/GameUi.cs:1240 game/scripts/MilitaryWindow.cs:251
+#: game/scripts/GameUi.cs:1240 game/scripts/MilitaryWindow.cs:253
 msgid "In den Hafen"
 msgstr "To port"
 
-#: game/scripts/GameUi.cs:1240 game/scripts/MilitaryWindow.cs:251
+#: game/scripts/GameUi.cs:1240 game/scripts/MilitaryWindow.cs:253
 msgid "Die Flotte bleibt geschützt im Heimathafen, wird repariert und wartet."
 msgstr "The fleet stays protected in its home port, is repaired and waits."
 
@@ -3523,7 +3523,7 @@ msgstr "TEST VERSION {0} · unfinished, bugs possible · F8 for feedback"
 msgid "Weiterspielen · {0}"
 msgstr "Continue · {0}"
 
-#: game/scripts/MainMenu.cs:236 game/scripts/MilitaryWindow.cs:371
+#: game/scripts/MainMenu.cs:236 game/scripts/MilitaryWindow.cs:373
 msgid "Weiterspielen"
 msgstr "Continue game"
 
@@ -4552,7 +4552,7 @@ msgid "Bedingungen: {0}. Sie würden wohl ablehnen."
 msgstr "Terms: {0}. They would probably refuse."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:110 game/scripts/MilitaryWindow.cs:348
+#: game/scripts/MilitaryWindow.cs:110 game/scripts/MilitaryWindow.cs:350
 msgid "Bedingungen: {0}."
 msgstr "Terms: {0}."
 
@@ -4623,7 +4623,7 @@ msgid "auf See, Ziel {0}"
 msgstr "at sea, destination {0}"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:175 game/scripts/MilitaryWindow.cs:263
+#: game/scripts/MilitaryWindow.cs:175 game/scripts/MilitaryWindow.cs:265
 msgid "unterwegs nach {0}"
 msgstr "on the way to {0}"
 
@@ -4701,165 +4701,170 @@ msgid "Kriegsschiffe: {0:0.#} von {1} ({2}, Kampfkraft je Schiff {3:0.0}) · {4:
 msgstr "Warships: {0:0.#} of {1} ({2}, combat strength per ship {3:0.0}) · {4:N0} sailors · latest cost {5} per month"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:229
+#: game/scripts/MilitaryWindow.cs:230
+msgid "Kriegsschiffe bemannt das Land erst ab {0} Einwohnern."
+msgstr "The country can only man warships from {0} inhabitants."
+
+#. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
+#: game/scripts/MilitaryWindow.cs:231
 msgid "Handelsschiffe: {0} von {1}, für die es Ladung gibt · Seefracht −{2:P0} · Handelsvolumen +{3:0} je Gut · Schiffsraum für {4:N0} Soldaten"
 msgstr "Merchant ships: {0} of {1} for which there is cargo · sea freight −{2:P0} · trade volume +{3:0} per good · shipping space for {4:N0} soldiers"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:231
+#: game/scripts/MilitaryWindow.cs:233
 msgid "{0} (Stufe {1})"
 msgstr "{0} (level {1})"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:233
+#: game/scripts/MilitaryWindow.cs:235
 msgid "Noch keine Werft. Der Statthalter baut sie an der Küste, sobald „{0}“ erforscht ist und ein Ort die Stufe Siedlung hat; du kannst sie dort auch selbst in Auftrag geben."
 msgstr "No shipyard yet. The governor builds one on the coast as soon as “{0}” has been researched and a place has reached the Settlement level; you can also order it there yourself."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:234
+#: game/scripts/MilitaryWindow.cs:236
 msgid "Werften: {0}. Zusammen {1:0.0} Kriegsschiffe oder {2:0.0} Handelsschiffe im Jahr. Ein Kriegsschiff kostet {3}."
 msgstr "Shipyards: {0}. Together {1:0.0} warships or {2:0.0} merchant ships per year. A warship costs {3}."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:239
+#: game/scripts/MilitaryWindow.cs:241
 msgid "{0}: {1:0.#} Schiffe, Zustand {2:P0}, Stärke {3:0.0}, {4}. Befehl: {5}"
 msgstr "{0}: {1:0.#} ships, condition {2:P0}, strength {3:0.0}, {4}. Order: {5}"
 
-#: game/scripts/MilitaryWindow.cs:253
+#: game/scripts/MilitaryWindow.cs:255
 msgid "Ziele gibst du auf der Karte: Flotte anklicken, dann Rechtsklick auf das Meer (Seegebiet halten) oder auf Land (Hafen). Eine Flotte, die im Krieg ein Seegebiet hält, sperrt dort die Häfen des Gegners, bringt Handelsschiffe auf und fängt Truppentransporte ab. Heere fahren von selbst über See, wenn der Schiffsraum reicht."
 msgstr "You give targets on the map: click a fleet, then right-click on the sea (hold a sea zone) or on land (port). A fleet holding a sea zone in war blockades the enemy’s ports there, captures merchant ships and intercepts troop transports. Armies cross the sea on their own if there is enough shipping space."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:260
+#: game/scripts/MilitaryWindow.cs:262
 msgid "in einer Seeschlacht ({0})"
 msgstr "in a naval battle ({0})"
 
-#: game/scripts/MilitaryWindow.cs:261
+#: game/scripts/MilitaryWindow.cs:263
 msgid "geschlagen, auf dem Weg in den Hafen"
 msgstr "beaten, on the way to port"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:262
+#: game/scripts/MilitaryWindow.cs:264
 msgid "im Hafen von {0}"
 msgstr "in the port of {0}"
 
-#: game/scripts/MilitaryWindow.cs:262
+#: game/scripts/MilitaryWindow.cs:264
 msgid "im Hafen"
 msgstr "in port"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:264
+#: game/scripts/MilitaryWindow.cs:266
 msgid "hält das Seegebiet {0}"
 msgstr "holding the sea zone {0}"
 
-#: game/scripts/MilitaryWindow.cs:271
+#: game/scripts/MilitaryWindow.cs:273
 msgid "Rangliste"
 msgstr "Ranking"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:276
+#: game/scripts/MilitaryWindow.cs:278
 msgid "Die Partie endet {0}: Dann gewinnt ein Staatenbund mit mindestens der Hälfte aller Einwohner gemeinsam, sonst der Staat mit den meisten Punkten. Wer vorher {1:P0} aller Einwohner vereint, gewinnt sofort (Hegemonie)."
 msgstr "The game ends in {0}: then a confederation with at least half of all inhabitants wins together, otherwise the state with the most points. Whoever unites {1:P0} of all inhabitants before that wins at once (hegemony)."
 
-#: game/scripts/MilitaryWindow.cs:277
+#: game/scripts/MilitaryWindow.cs:279
 msgid "Offene Partie ohne Ende und Siegbedingungen; die Punkte zeigen nur, wo du stehst."
 msgstr "Open game without an end or victory conditions; the points only show where you stand."
 
-#: game/scripts/MilitaryWindow.cs:278
+#: game/scripts/MilitaryWindow.cs:280
 msgid "Punkte (zusammen 1000): Anteile an Einwohnern, Land, Wirtschaftsleistung, Erkenntnissen und Ansehen aller Staaten (Gewichte 40, 25, 20, 15 und 15, sobald jemand Ansehen hat). Ansehen bringen erreichte Staatsvorhaben und gewonnene Wettläufe."
 msgstr "Points (1000 in total): shares of the inhabitants, land, economic output, insights and prestige of all states (weights 40, 25, 20, 15 and 15 once anyone has prestige). Prestige comes from achieved national ambitions and won races."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:284
+#: game/scripts/MilitaryWindow.cs:286
 msgid "{0}. {1}: {2}{3}"
 msgstr "{0}. {1}: {2}{3}"
 
-#: game/scripts/MilitaryWindow.cs:284
+#: game/scripts/MilitaryWindow.cs:286
 msgid "unbekannter Staat"
 msgstr "unknown state"
 
-#: game/scripts/MilitaryWindow.cs:284
+#: game/scripts/MilitaryWindow.cs:286
 msgid " · im Krieg mit uns"
 msgstr " · at war with us"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:290
+#: game/scripts/MilitaryWindow.cs:292
 msgid "{0} Punkt"
 msgid_plural "{0} Punkte"
 msgstr[0] "{0} point"
 msgstr[1] "{0} points"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:297
+#: game/scripts/MilitaryWindow.cs:299
 msgid "{0}: Wir haben gewonnen ({1}), gemeinsam mit: {2}."
 msgstr "{0}: We have won ({1}), together with: {2}."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:298
+#: game/scripts/MilitaryWindow.cs:300
 msgid "{0}: {1} hat gewonnen ({2})."
 msgstr "{0}: {1} has won ({2})."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:307
+#: game/scripts/MilitaryWindow.cs:309
 msgid "Krieg gegen {0} erklären"
 msgstr "Declare war on {0}"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:309
+#: game/scripts/MilitaryWindow.cs:311
 msgid "Unsere Heere: Stärke {0:N0}. {1}: Stärke {2:N0}. Ein Krieg beendet alle Verträge und den Handel mit diesem Staat, verschlechtert die Beziehung stark und kostet Ansehen bei allen Staaten (mehr, wenn ein Nichtangriffspakt gebrochen wird)."
 msgstr "Our armies: strength {0:N0}. {1}: strength {2:N0}. A war ends all treaties and trade with this state, badly worsens relations and costs reputation with all states (more if a non-aggression pact is broken)."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:311
+#: game/scripts/MilitaryWindow.cs:313
 msgid "Zur See: unsere Flotten Stärke {0:0.0}, {1}: {2:0.0}. Liegt der Gegner jenseits des Meeres, brauchen unsere Heere Schiffsraum (jetzt für {3:N0} Mann) und Schutz durch die Flotte."
 msgstr "At sea: our fleets’ strength {0:0.0}, {1}: {2:0.0}. If the enemy lies across the sea, our armies need shipping space (now for {3:N0} men) and protection by the navy."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:313
+#: game/scripts/MilitaryWindow.cs:315
 msgid "Kriegsziele (höchstens {0}): Siedlungen, die du im Frieden fordern willst. Gehaltene Kriegsziele verbessern die Kriegslage."
 msgstr "War goals (at most {0}): settlements you want to demand in the peace. War goals you hold improve the war situation."
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:321
+#: game/scripts/MilitaryWindow.cs:323
 msgid "{0} ({1:N0} Einwohner)"
 msgstr "{0} ({1:N0} inhabitants)"
 
-#: game/scripts/MilitaryWindow.cs:329
+#: game/scripts/MilitaryWindow.cs:331
 msgid "Krieg erklären"
 msgstr "Declare war"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:347
+#: game/scripts/MilitaryWindow.cs:349
 msgid "Friedensangebot von {0}"
 msgstr "Peace offer from {0}"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:350
+#: game/scripts/MilitaryWindow.cs:352
 msgid "Kriegslage: {0:+0;−0;0}. Kriegsmüdigkeit bei uns {1:0}, bei {2} {3:0}. Ohne Antwort verfällt das Angebot nach {4} Tagen."
 msgstr "War situation: {0:+0;−0;0}. War weariness: ours {1:0}, {2}’s {3:0}. Without an answer the offer expires after {4} days."
 
-#: game/scripts/MilitaryWindow.cs:352
+#: game/scripts/MilitaryWindow.cs:354
 msgid "Frieden schließen"
 msgstr "Make peace"
 
-#: game/scripts/MilitaryWindow.cs:356
+#: game/scripts/MilitaryWindow.cs:358
 msgid "Das Angebot bleibt unter „Heer“ offen."
 msgstr "The offer stays open under “Army”."
 
-#: game/scripts/MilitaryWindow.cs:365
+#: game/scripts/MilitaryWindow.cs:367
 msgid "Sieg!"
 msgstr "Victory!"
 
-#: game/scripts/MilitaryWindow.cs:365
+#: game/scripts/MilitaryWindow.cs:367
 msgid "Die Partie ist entschieden"
 msgstr "The game is decided"
 
 #. Platzhalter {0}, {1} ... unverändert übernehmen / keep placeholders {0}, {1} ... unchanged
-#: game/scripts/MilitaryWindow.cs:369
+#: game/scripts/MilitaryWindow.cs:371
 msgid "{0}. {1}: {2}"
 msgstr "{0}. {1}: {2}"
 
-#: game/scripts/MilitaryWindow.cs:370
+#: game/scripts/MilitaryWindow.cs:372
 msgid "Du kannst weiterspielen; die Wertung bleibt bestehen."
 msgstr "You can keep playing; the result stands."
 
