@@ -10,7 +10,7 @@ Robkas Playable Studio. Jede und jeder kann mithelfen. Wer mitmacht, wird im Spi
 
 <!-- Pflege: bei jedem Abgleich mit einer neuen Spielversion die folgende Zeile anpassen
      (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
-**Abgeglichen mit Spielversion 0.10.0** (Prototyp 10 „Verstehen und Durchblick“). Die neuen Texte aus 0.6.1 bis 0.10.0 sind ins Englische übersetzt, in den Community-Sprachen noch offen (rund 1.020 je Sprache). Neue Texte einer Spielversion kommen als
+**Abgeglichen mit Spielversion 0.11.0** (Prototyp 11 „Seefahrt und Flotten“). Die neuen Texte aus 0.6.1 bis 0.11.0 sind ins Englische übersetzt, in den Community-Sprachen noch offen (rund 1.100 je Sprache). Neue Texte einer Spielversion kommen als
 eigener Commit „Abgleich mit Spielversion …“ hierher.
 
 | Sprache | Datei | Status |
@@ -87,6 +87,6 @@ every contributor is credited by name in the game under “About”.
 - Use the terms in [GLOSSAR.md](GLOSSAR.md) consistently.
 - By contributing you accept the [contribution terms](BEITRAGSBEDINGUNGEN.md).
 
-The texts match game version **0.10.0** (prototype 10 “Understanding and overview”). About 1,020 new texts per community language are still untranslated.
+The texts match game version **0.11.0** (prototype 11 “Seafaring and Fleets”). About 1,100 new texts per community language are still untranslated.
 
 Open a pull request; an automatic check reports broken placeholders.
